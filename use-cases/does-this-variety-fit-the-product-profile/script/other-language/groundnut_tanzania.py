@@ -219,7 +219,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 14, "axes.spines
 
 def relplot(df, fname, title=None):
     df = df.sort_values("reliability")
-    fig, ax = plt.subplots(figsize=(7, 6.2))
+    fig, ax = plt.subplots(figsize=(7, 7.6))
     col = [RDBU["pos"] if r - s > 0.5 else (RDBU["neg"] if r + s < 0.5 else "#878787")
            for r, s in zip(df.reliability, df.se)]
     ax.errorbar(df.reliability, range(len(df)), xerr=df.se, fmt="none", ecolor="#878787", capsize=3, lw=1)
@@ -230,7 +230,9 @@ def relplot(df, fname, title=None):
     if title: ax.set_title(title, loc="left", fontsize=11)
     fig.tight_layout(); fig.savefig(fname, dpi=200); plt.close(fig)
 
-relplot(rel[(rel.season == "pooled") & (rel.genotype != CHECK)], f"{OUT}/reliability-pooled.png")
+n_ov = collections.Counter(g for o in ov.values() for g in o)
+relplot(rel[(rel.season == "pooled") & (rel.genotype != CHECK) & rel.genotype.map(lambda g: n_ov[g] >= 50)],
+        f"{OUT}/reliability-pooled.png")
 
 fig, ax = plt.subplots(figsize=(7, 6))
 k = kt.sort_values("kendall_tau")
@@ -256,7 +258,7 @@ fig.tight_layout(); fig.savefig(f"{OUT}/zones.png", dpi=200); plt.close(fig)
 
 n_ov = collections.Counter(g for o in ov.values() for g in o)
 g1 = gate[(gate.tpp_id == "TPP00420") & gate.genotype.map(lambda g: n_ov[g] >= N_MIN)].sort_values("index_farmer")
-fig, ax = plt.subplots(figsize=(7, 6.2))
+fig, ax = plt.subplots(figsize=(7, 7.6))
 ax.scatter(g1.index_profile, range(len(g1)), marker="s", s=40, color=SET1[3], label="Profile weights", zorder=3)
 ax.scatter(g1.index_farmer, range(len(g1)), marker="o", s=45,
            color=[{"passes": RDBU["pos"], "fails": RDBU["neg"]}.get(v, "#bababa") for v in g1.verdict],
