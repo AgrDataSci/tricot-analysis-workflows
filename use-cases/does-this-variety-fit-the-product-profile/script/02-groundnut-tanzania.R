@@ -71,9 +71,11 @@ ids = rownames(mo)[zone[rownames(mo)] %in% c("Central", "Southern highlands", "S
 R = as_rankings(mo[ids, ])
 G = PlackettLuce::group(R, index = seq_along(ids))
 cov = data.frame(G = G, season = factor(season[ids]), zone = factor(zone[ids]))
-tree = PlackettLuce::pltree(G ~ season + zone, data = cov, npseudo = 0.5,
-                            alpha = 0.05, bonferroni = TRUE,
-                            minsize = ceiling(0.1 * length(ids)))
+# pltree evaluates its control arguments in the caller's frame, so pass
+# values with do.call() to keep the script runnable through source()
+tree = do.call(PlackettLuce::pltree,
+               list(G ~ season + zone, data = cov, npseudo = 0.5, alpha = 0.05,
+                    bonferroni = TRUE, minsize = ceiling(0.1 * length(ids))))
 nodes = length(partykit::nodeids(tree, terminal = TRUE))
 capture.output(print(tree), file = file.path(out, "tree.txt"))
 write.csv(data.frame(n_sites = length(ids), terminal_nodes = nodes),
