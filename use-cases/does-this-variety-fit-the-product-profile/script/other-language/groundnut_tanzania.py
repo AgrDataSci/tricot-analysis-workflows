@@ -214,7 +214,7 @@ gate.round(4).to_csv(f"{OUT}/gate-and-index.csv", index=False)
 json.dump({**res, "climate": clim}, open(f"{OUT}/summary.json", "w"), indent=1, default=float)
 
 # ---- figures ---------------------------------------------------------------
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "axes.spines.top": False,
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 14, "axes.spines.top": False,
                      "axes.spines.right": False})
 
 def relplot(df, fname, title=None):
@@ -240,7 +240,7 @@ fig.tight_layout(); fig.savefig(f"{OUT}/kendall-tau.png", dpi=200); plt.close(fi
 
 # worth in each season and climate group, for the five most preferred entries pooled
 top = rel[(rel.season == "pooled") & (rel.genotype != CHECK)].sort_values("reliability", ascending=False).genotype.head(5).tolist()
-fig, axes = plt.subplots(1, 3, figsize=(12, 4.4), sharey=True)
+fig, axes = plt.subplots(1, 3, figsize=(13, 4.6), sharey=True)
 for ax, gname in zip(axes, ["season", "rainfall", "temperature"]):
     sub = grp[(grp.grouping == gname) & (grp.genotype.isin(top))]
     levels = sorted(sub.group.unique())
@@ -250,21 +250,22 @@ for ax, gname in zip(axes, ["season", "rainfall", "temperature"]):
     ax.axhline(0.5, color="#4d4d4d", lw=1)
     ax.set_xticks([0, 1]); ax.set_xticklabels(levels); ax.set_xlim(-0.3, 1.3)
     ax.set_title(gname.capitalize(), loc="left", fontsize=11)
-axes[0].set_ylabel(f"Probability of being preferred over {CHECK}")
-axes[2].legend(frameon=False, fontsize=9, loc="center left", bbox_to_anchor=(1, 0.5))
+axes[0].set_ylabel(f"P(preferred over {CHECK})")
+axes[2].legend(frameon=False, fontsize=12, loc="center left", bbox_to_anchor=(1, 0.5))
 fig.tight_layout(); fig.savefig(f"{OUT}/stability.png", dpi=200); plt.close(fig)
 
 g1 = gate[gate.tpp_id == "TPP00420"].sort_values("index_farmer")
 fig, ax = plt.subplots(figsize=(7, 6.2))
 ax.scatter(g1.index_profile, range(len(g1)), marker="s", s=40, color=SET1[3], label="Profile weights", zorder=3)
 ax.scatter(g1.index_farmer, range(len(g1)), marker="o", s=45,
-           color=[RDBU["pos"] if p else RDBU["neg"] for p in g1.passes], label="Farmer weights, blue passes the gate, red fails", zorder=3)
+           color=[RDBU["pos"] if p else RDBU["neg"] for p in g1.passes], label="Farmer weights (blue passes the gate)", zorder=3)
 for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
     ax.plot([a, b], [i, i], color="#bababa", lw=1, zorder=1)
 ax.axvline(0.5, color="#4d4d4d", lw=1)
 ax.set_yticks(range(len(g1))); ax.set_yticklabels(g1.genotype)
 ax.set_xlabel(f"Selection index (0.5 = {CHECK})")
-ax.legend(frameon=False, loc="lower right", fontsize=9)
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.4, -0.11), ncol=2, fontsize=11)
+ax.set_xticks([0.40, 0.45, 0.50, 0.55])
 fig.tight_layout(); fig.savefig(f"{OUT}/index.png", dpi=200); plt.close(fig)
 
 print(json.dumps({**res, "climate": clim}, indent=1, default=float))

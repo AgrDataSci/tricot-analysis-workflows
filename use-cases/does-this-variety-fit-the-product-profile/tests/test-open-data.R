@@ -4,6 +4,12 @@
 library("testthat")
 
 test_that("the groundnut example runs and agrees with the Python reference", {
+  # testthat runs each file from the tests folder, the scripts from the
+  # use-case folder
+  if (basename(getwd()) == "tests") {
+    old = setwd("..")
+    on.exit(setwd(old), add = TRUE)
+  }
   skip_if_not(file.exists("data/groundnut-tza-rankings.csv"))
   source("script/02-groundnut-tanzania.R", local = new.env())
   r = read.csv("output/groundnut-tanzania-R/reliability-overall.csv")
