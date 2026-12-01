@@ -1,0 +1,2806 @@
+site_id,region,zone,source,distance_km
+6cb1e0412309-1,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-2,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-3,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-4,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-5,Mwanza,Lake,nearest site,1.1
+6cb1e0412309-6,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-7,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-8,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-9,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-10,Mwanza,Lake,nearest site,0.0
+6cb1e0412309-11,Tabora,Central,nearest site,1.1
+6cb1e0412309-12,Tabora,Central,nearest site,1.1
+6cb1e0412309-13,Tabora,Central,nearest site,0.0
+6cb1e0412309-14,Tabora,Central,nearest site,0.0
+6cb1e0412309-15,Tabora,Central,nearest site,0.0
+6cb1e0412309-16,Tabora,Central,nearest site,0.0
+6cb1e0412309-18,Tabora,Central,nearest site,0.0
+6cb1e0412309-19,Tabora,Central,nearest site,6.7
+6cb1e0412309-20,Tabora,Central,nearest site,2.5
+6cb1e0412309-21,Tabora,Central,nearest site,5.0
+6cb1e0412309-22,Tabora,Central,nearest site,1.1
+6cb1e0412309-23,Tabora,Central,nearest site,1.1
+6cb1e0412309-24,Tabora,Central,nearest site,0.0
+6cb1e0412309-25,Tabora,Central,nearest site,21.2
+6cb1e0412309-26,Tabora,Central,nearest site,21.2
+6cb1e0412309-27,Tabora,Central,nearest site,21.2
+6cb1e0412309-28,Tabora,Central,nearest site,22.3
+6cb1e0412309-29,Tabora,Central,nearest site,21.2
+6cb1e0412309-30,Tabora,Central,nearest site,21.2
+6cb1e0412309-31,Tabora,Central,nearest site,28.0
+6cb1e0412309-32,Tabora,Central,nearest site,28.0
+6cb1e0412309-33,Tabora,Central,nearest site,28.0
+6cb1e0412309-34,Tabora,Central,nearest site,37.8
+6cb1e0412309-35,Tabora,Central,nearest site,28.0
+6cb1e0412309-36,Katavi,Southern highlands,nearest site,3.5
+6cb1e0412309-37,Katavi,Southern highlands,nearest site,2.5
+6cb1e0412309-38,Katavi,Southern highlands,nearest site,2.5
+6cb1e0412309-39,Katavi,Southern highlands,nearest site,3.5
+6cb1e0412309-40,Katavi,Southern highlands,nearest site,4.0
+6cb1e0412309-41,Katavi,Southern highlands,nearest site,1.1
+6cb1e0412309-42,Katavi,Southern highlands,nearest site,1.1
+6cb1e0412309-43,Katavi,Southern highlands,nearest site,1.1
+6cb1e0412309-44,Katavi,Southern highlands,nearest site,1.1
+6cb1e0412309-45,Katavi,Southern highlands,nearest site,0.0
+6cb1e0412309-46,Kigoma,Western,nearest site,0.0
+6cb1e0412309-47,Kigoma,Western,nearest site,1.1
+6cb1e0412309-48,Kigoma,Western,nearest site,0.0
+6cb1e0412309-49,Kigoma,Western,nearest site,1.6
+6cb1e0412309-50,Kigoma,Western,nearest site,4.0
+6cb1e0412309-51,Kigoma,Western,nearest site,2.5
+6cb1e0412309-52,Kigoma,Western,nearest site,3.1
+6cb1e0412309-53,Kigoma,Western,nearest site,3.5
+6cb1e0412309-54,Kigoma,Western,nearest site,2.2
+6cb1e0412309-55,Kigoma,Western,nearest site,3.5
+6cb1e0412309-56,Geita,Lake,nearest site,1.1
+6cb1e0412309-57,Geita,Lake,nearest site,1.1
+6cb1e0412309-58,Geita,Lake,nearest site,0.0
+6cb1e0412309-59,Geita,Lake,nearest site,0.0
+6cb1e0412309-60,Shinyanga,Western,nearest site,27.9
+6cb1e0412309-61,Shinyanga,Western,nearest site,27.9
+6cb1e0412309-62,Shinyanga,Western,nearest site,27.9
+6cb1e0412309-63,Shinyanga,Western,nearest site,27.9
+6cb1e0412309-64,Shinyanga,Western,nearest site,27.9
+6cb1e0412309-65,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-66,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-67,Shinyanga,Western,nearest site,1.6
+6cb1e0412309-68,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-69,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-70,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-71,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-72,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-73,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-74,Shinyanga,Western,nearest site,0.0
+6cb1e0412309-75,Tabora,Central,nearest site,0.0
+6cb1e0412309-76,Tabora,Central,nearest site,0.0
+6cb1e0412309-77,Tabora,Central,nearest site,0.0
+6cb1e0412309-78,Tabora,Central,nearest site,1.1
+6cb1e0412309-79,Tabora,Central,nearest site,0.0
+6cb1e0412309-80,Tabora,Central,nearest site,19.2
+6cb1e0412309-81,Lindi,Southern,nearest site,0.0
+6cb1e0412309-82,Lindi,Southern,nearest site,0.0
+6cb1e0412309-83,Lindi,Southern,nearest site,0.0
+6cb1e0412309-84,Lindi,Southern,nearest site,0.0
+6cb1e0412309-85,Lindi,Southern,nearest site,0.0
+6cb1e0412309-86,Lindi,Southern,nearest site,0.0
+6cb1e0412309-87,Lindi,Southern,nearest site,0.0
+6cb1e0412309-88,Lindi,Southern,nearest site,0.0
+6cb1e0412309-89,Lindi,Southern,nearest site,0.0
+6cb1e0412309-90,Lindi,Southern,nearest site,0.0
+6cb1e0412309-91,Mtwara,Southern,nearest site,4.0
+6cb1e0412309-92,Mtwara,Southern,nearest site,2.5
+6cb1e0412309-93,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-94,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-95,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-96,Mtwara,Southern,nearest site,2.5
+6cb1e0412309-97,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-98,Mtwara,Southern,nearest site,0.0
+6cb1e0412309-99,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-100,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-101,Mtwara,Southern,nearest site,0.0
+6cb1e0412309-102,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-103,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-104,Mtwara,Southern,nearest site,0.0
+6cb1e0412309-105,Mtwara,Southern,nearest site,1.6
+6cb1e0412309-106,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-107,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-108,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-109,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-110,Mtwara,Southern,nearest site,1.1
+6cb1e0412309-111,Ruvuma,Southern,nearest site,2.2
+6cb1e0412309-112,Ruvuma,Southern,nearest site,2.5
+6cb1e0412309-113,Ruvuma,Southern,nearest site,2.5
+6cb1e0412309-114,Ruvuma,Southern,nearest site,2.5
+6cb1e0412309-115,Ruvuma,Southern,nearest site,2.5
+6cb1e0412309-116,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-117,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-118,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-119,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-120,Songwe,Southern highlands,nearest site,2.2
+6cb1e0412309-121,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-122,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-123,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-124,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-125,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-126,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-127,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-128,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-129,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-130,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-131,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-132,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-133,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-134,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-135,Songwe,Southern highlands,nearest site,3.1
+6cb1e0412309-136,Songwe,Southern highlands,nearest site,26.0
+6cb1e0412309-137,Songwe,Southern highlands,nearest site,7.8
+6cb1e0412309-138,Songwe,Southern highlands,nearest site,7.9
+6cb1e0412309-139,Songwe,Southern highlands,nearest site,7.8
+6cb1e0412309-140,Songwe,Southern highlands,nearest site,7.8
+6cb1e0412309-141,Songwe,Southern highlands,nearest site,6.6
+6cb1e0412309-142,Songwe,Southern highlands,nearest site,7.9
+6cb1e0412309-143,Songwe,Southern highlands,nearest site,7.8
+6cb1e0412309-144,Songwe,Southern highlands,nearest site,7.0
+6cb1e0412309-145,Songwe,Southern highlands,nearest site,1.1
+6cb1e0412309-146,Songwe,Southern highlands,nearest site,6.7
+6cb1e0412309-147,Songwe,Southern highlands,nearest site,7.0
+6cb1e0412309-148,Songwe,Southern highlands,nearest site,6.7
+6cb1e0412309-149,Songwe,Southern highlands,nearest site,8.0
+6cb1e0412309-150,Songwe,Southern highlands,nearest site,6.7
+6cb1e0412309-151,Dodoma,Central,nearest site,60.2
+6cb1e0412309-152,Dodoma,Central,nearest site,61.3
+6cb1e0412309-153,Dodoma,Central,nearest site,1.1
+6cb1e0412309-154,Dodoma,Central,nearest site,0.0
+6cb1e0412309-155,Dodoma,Central,nearest site,0.0
+6cb1e0412309-156,Dodoma,Central,nearest site,1.1
+6cb1e0412309-157,Dodoma,Central,nearest site,1.6
+6cb1e0412309-158,Dodoma,Central,nearest site,7.0
+6cb1e0412309-159,Dodoma,Central,nearest site,1.1
+6cb1e0412309-160,Dodoma,Central,nearest site,0.0
+6cb1e0412309-161,Dodoma,Central,nearest site,0.0
+6cb1e0412309-162,Dodoma,Central,nearest site,0.0
+6cb1e0412309-163,Dodoma,Central,nearest site,0.0
+6cb1e0412309-164,Dodoma,Central,nearest site,0.0
+6cb1e0412309-165,Dodoma,Central,nearest site,0.0
+6cb1e0412309-166,Dodoma,Central,nearest site,0.0
+6cb1e0412309-167,Dodoma,Central,nearest site,14.4
+6cb1e0412309-168,Dodoma,Central,nearest site,1.1
+6cb1e0412309-169,Dodoma,Central,nearest site,14.9
+6cb1e0412309-170,Dodoma,Central,nearest site,0.0
+6cb1e0412309-171,Dodoma,Central,nearest site,1.1
+6cb1e0412309-172,Dodoma,Central,nearest site,1.6
+6cb1e0412309-173,Dodoma,Central,nearest site,6.8
+6cb1e0412309-174,Dodoma,Central,nearest site,1.1
+6cb1e0412309-175,Dodoma,Central,nearest site,6.8
+6cb1e0412309-176,Dodoma,Central,nearest site,1.6
+6cb1e0412309-177,Dodoma,Central,nearest site,1.1
+6cb1e0412309-178,Dodoma,Central,nearest site,0.0
+6cb1e0412309-179,Dodoma,Central,nearest site,1.1
+6cb1e0412309-180,Dodoma,Central,nearest site,1.1
+7525d0c24f31-1,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-2,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-3,Katavi,Southern highlands,nearest site,14.8
+7525d0c24f31-4,Katavi,Southern highlands,nearest site,9.5
+7525d0c24f31-5,Katavi,Southern highlands,nearest site,17.9
+7525d0c24f31-6,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-7,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-8,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-9,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-10,Katavi,Southern highlands,nearest site,19.0
+7525d0c24f31-11,Katavi,Southern highlands,nearest site,9.5
+7525d0c24f31-12,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-13,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-14,Katavi,Southern highlands,nearest site,17.6
+7525d0c24f31-15,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-16,Katavi,Southern highlands,nearest site,3.5
+7525d0c24f31-17,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-18,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-19,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-20,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-21,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-22,Katavi,Southern highlands,nearest site,3.1
+7525d0c24f31-23,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-24,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-25,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-26,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-27,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-28,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-29,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-30,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-31,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-32,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-33,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-34,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-35,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-36,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-37,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-38,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-39,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-40,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-41,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-42,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-43,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-44,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-45,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-46,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-47,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-48,Katavi,Southern highlands,nearest site,2.2
+7525d0c24f31-49,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-50,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-51,Geita,Lake,nearest site,1.1
+7525d0c24f31-52,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-53,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-54,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-55,Katavi,Southern highlands,nearest site,2.2
+7525d0c24f31-56,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-57,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-58,Katavi,Southern highlands,nearest site,5.5
+7525d0c24f31-59,Katavi,Southern highlands,nearest site,5.5
+7525d0c24f31-60,Katavi,Southern highlands,nearest site,4.6
+7525d0c24f31-61,Katavi,Southern highlands,nearest site,5.5
+7525d0c24f31-62,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-63,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-64,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-65,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-66,Katavi,Southern highlands,nearest site,4.6
+7525d0c24f31-67,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-68,Katavi,Southern highlands,nearest site,5.5
+7525d0c24f31-69,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-70,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-71,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-72,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-73,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-74,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-75,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-76,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-77,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-78,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-79,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-80,Katavi,Southern highlands,nearest site,5.5
+7525d0c24f31-81,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-82,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-83,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-84,Katavi,Southern highlands,nearest site,2.2
+7525d0c24f31-85,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-86,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-87,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-88,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-89,Katavi,Southern highlands,nearest site,4.6
+7525d0c24f31-90,Katavi,Southern highlands,nearest site,1.6
+7525d0c24f31-91,Katavi,Southern highlands,nearest site,4.6
+7525d0c24f31-92,Katavi,Southern highlands,nearest site,4.6
+7525d0c24f31-93,Katavi,Southern highlands,nearest site,4.6
+7525d0c24f31-94,Katavi,Southern highlands,nearest site,5.0
+7525d0c24f31-95,Katavi,Southern highlands,nearest site,5.6
+7525d0c24f31-96,Katavi,Southern highlands,nearest site,4.9
+7525d0c24f31-97,Katavi,Southern highlands,nearest site,5.6
+7525d0c24f31-98,Katavi,Southern highlands,nearest site,4.9
+7525d0c24f31-99,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-100,Katavi,Southern highlands,nearest site,3.1
+7525d0c24f31-101,Katavi,Southern highlands,nearest site,1.1
+7525d0c24f31-102,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-103,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-104,Katavi,Southern highlands,nearest site,2.5
+7525d0c24f31-105,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-106,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-107,Katavi,Southern highlands,nearest site,0.0
+7525d0c24f31-108,Tabora,Central,nearest site,0.0
+7525d0c24f31-109,Tabora,Central,nearest site,0.0
+7525d0c24f31-110,Tabora,Central,nearest site,0.0
+7525d0c24f31-111,Tabora,Central,nearest site,0.0
+7525d0c24f31-112,Tabora,Central,nearest site,0.0
+7525d0c24f31-113,Tabora,Central,nearest site,0.0
+7525d0c24f31-114,Tabora,Central,nearest site,0.0
+7525d0c24f31-115,Tabora,Central,nearest site,10.2
+7525d0c24f31-116,Tabora,Central,nearest site,21.2
+7525d0c24f31-117,Tabora,Central,nearest site,21.2
+7525d0c24f31-118,Tabora,Central,nearest site,14.6
+7525d0c24f31-119,Tabora,Central,nearest site,21.2
+7525d0c24f31-120,Tabora,Central,nearest site,21.2
+7525d0c24f31-121,Kigoma,Western,nearest site,0.0
+7525d0c24f31-122,Kigoma,Western,nearest site,0.0
+7525d0c24f31-123,Kigoma,Western,nearest site,0.0
+7525d0c24f31-124,Kigoma,Western,nearest site,0.0
+7525d0c24f31-125,Kigoma,Western,nearest site,0.0
+7525d0c24f31-126,Geita,Lake,nearest site,1.1
+7525d0c24f31-127,Kigoma,Western,nearest site,0.0
+7525d0c24f31-128,Kigoma,Western,nearest site,0.0
+7525d0c24f31-129,Kigoma,Western,nearest site,0.0
+7525d0c24f31-130,Kigoma,Western,nearest site,0.0
+7525d0c24f31-131,Kigoma,Western,nearest site,0.0
+7525d0c24f31-132,Kigoma,Western,nearest site,1.1
+7525d0c24f31-133,Kigoma,Western,nearest site,2.5
+7525d0c24f31-134,Kigoma,Western,nearest site,0.0
+7525d0c24f31-135,Kigoma,Western,nearest site,0.0
+7525d0c24f31-136,Kigoma,Western,nearest site,0.0
+7525d0c24f31-137,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-138,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-139,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-140,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-141,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-142,Geita,Lake,nearest site,1.1
+7525d0c24f31-143,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-144,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-145,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-146,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-147,Mwanza,Lake,nearest site,0.0
+7525d0c24f31-148,Mara,Lake,nearest site,23.4
+7525d0c24f31-149,Mara,Lake,nearest site,22.5
+7525d0c24f31-150,Geita,Lake,nearest site,1.1
+7525d0c24f31-151,Mara,Lake,nearest site,23.3
+7525d0c24f31-152,Mara,Lake,nearest site,22.3
+7525d0c24f31-153,Mara,Lake,nearest site,22.5
+7525d0c24f31-154,Mara,Lake,nearest site,22.5
+7525d0c24f31-155,Mara,Lake,nearest site,22.3
+7525d0c24f31-156,Mara,Lake,nearest site,22.5
+7525d0c24f31-157,Mara,Lake,nearest site,22.5
+7525d0c24f31-158,Mara,Lake,nearest site,22.3
+7525d0c24f31-159,Mara,Lake,nearest site,21.2
+7525d0c24f31-160,Mara,Lake,nearest site,23.4
+7525d0c24f31-161,Mara,Lake,nearest site,21.2
+7525d0c24f31-162,Mara,Lake,nearest site,22.3
+7525d0c24f31-163,Simiyu,Western,nearest site,0.0
+7525d0c24f31-164,Simiyu,Western,nearest site,0.0
+7525d0c24f31-165,Simiyu,Western,nearest site,0.0
+7525d0c24f31-166,Simiyu,Western,nearest site,0.0
+7525d0c24f31-167,Simiyu,Western,nearest site,0.0
+7525d0c24f31-168,Simiyu,Western,nearest site,1.6
+7525d0c24f31-169,Simiyu,Western,nearest site,0.0
+7525d0c24f31-170,Simiyu,Western,nearest site,2.2
+7525d0c24f31-171,Simiyu,Western,nearest site,1.6
+7525d0c24f31-172,Simiyu,Western,nearest site,0.0
+7525d0c24f31-173,Simiyu,Western,nearest site,2.2
+7525d0c24f31-174,Geita,Lake,nearest site,1.1
+7525d0c24f31-175,Geita,Lake,nearest site,1.1
+7525d0c24f31-176,Geita,Lake,nearest site,3.1
+7525d0c24f31-177,Geita,Lake,nearest site,3.1
+7525d0c24f31-178,Geita,Lake,nearest site,3.1
+7525d0c24f31-179,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-180,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-181,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-182,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-183,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-184,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-185,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-186,Shinyanga,Western,nearest site,10.5
+7525d0c24f31-187,Shinyanga,Western,nearest site,0.0
+7525d0c24f31-188,Tabora,Central,nearest site,0.0
+7525d0c24f31-189,Tabora,Central,nearest site,0.0
+7525d0c24f31-190,Tabora,Central,nearest site,0.0
+7525d0c24f31-191,Tabora,Central,nearest site,0.0
+7525d0c24f31-192,Tabora,Central,nearest site,0.0
+7525d0c24f31-193,Tabora,Central,nearest site,0.0
+7525d0c24f31-194,Tabora,Central,nearest site,0.0
+7525d0c24f31-195,Tabora,Central,nearest site,0.0
+7525d0c24f31-196,Tabora,Central,nearest site,1.1
+7525d0c24f31-197,Tabora,Central,nearest site,0.0
+7525d0c24f31-198,Tabora,Central,nearest site,0.0
+7525d0c24f31-199,Tabora,Central,nearest site,0.0
+7525d0c24f31-200,Tabora,Central,nearest site,0.0
+7525d0c24f31-201,Dodoma,Central,nearest site,16.5
+7525d0c24f31-202,Lindi,Southern,nearest site,0.0
+7525d0c24f31-203,Lindi,Southern,nearest site,0.0
+7525d0c24f31-204,Lindi,Southern,nearest site,0.0
+7525d0c24f31-205,Lindi,Southern,nearest site,0.0
+7525d0c24f31-206,Lindi,Southern,nearest site,1.1
+7525d0c24f31-207,Lindi,Southern,nearest site,0.0
+7525d0c24f31-208,Lindi,Southern,nearest site,0.0
+7525d0c24f31-209,Lindi,Southern,nearest site,1.1
+7525d0c24f31-210,Lindi,Southern,nearest site,0.0
+7525d0c24f31-211,Lindi,Southern,nearest site,1.1
+7525d0c24f31-212,Lindi,Southern,nearest site,1.1
+7525d0c24f31-213,Lindi,Southern,nearest site,1.1
+7525d0c24f31-214,Lindi,Southern,nearest site,2.2
+7525d0c24f31-215,Lindi,Southern,nearest site,1.1
+7525d0c24f31-216,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-217,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-218,Mtwara,Southern,nearest site,3.1
+7525d0c24f31-219,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-220,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-221,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-222,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-223,Ruvuma,Southern,nearest site,131.2
+7525d0c24f31-224,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-225,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-226,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-227,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-228,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-229,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-230,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-231,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-232,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-233,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-234,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-235,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-236,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-237,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-238,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-239,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-240,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-243,Lindi,Southern,nearest site,1.1
+7525d0c24f31-244,Lindi,Southern,nearest site,1.1
+7525d0c24f31-245,Lindi,Southern,nearest site,1.1
+7525d0c24f31-246,Lindi,Southern,nearest site,1.1
+7525d0c24f31-247,Lindi,Southern,nearest site,1.1
+7525d0c24f31-249,Lindi,Southern,nearest site,1.1
+7525d0c24f31-250,Lindi,Southern,nearest site,1.1
+7525d0c24f31-251,Lindi,Southern,nearest site,1.1
+7525d0c24f31-252,Lindi,Southern,nearest site,1.1
+7525d0c24f31-253,Lindi,Southern,nearest site,1.1
+7525d0c24f31-254,Lindi,Southern,nearest site,1.1
+7525d0c24f31-255,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-256,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-257,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-258,Mtwara,Southern,nearest site,3.1
+7525d0c24f31-259,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-260,Mtwara,Southern,nearest site,3.3
+7525d0c24f31-261,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-262,Mtwara,Southern,nearest site,3.1
+7525d0c24f31-263,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-264,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-265,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-266,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-267,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-268,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-269,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-270,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-271,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-272,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-273,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-274,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-275,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-276,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-277,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-278,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-279,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-280,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-281,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-282,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-283,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-284,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-285,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-286,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-287,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-288,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-289,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-290,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-291,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-292,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-293,Mtwara,Southern,nearest site,2.5
+7525d0c24f31-294,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-295,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-296,Ruvuma,Southern,nearest site,3.5
+7525d0c24f31-297,Ruvuma,Southern,nearest site,4.5
+7525d0c24f31-298,Ruvuma,Southern,nearest site,3.5
+7525d0c24f31-299,Ruvuma,Southern,nearest site,4.5
+7525d0c24f31-300,Ruvuma,Southern,nearest site,3.5
+7525d0c24f31-301,Mtwara,Southern,nearest site,25.7
+7525d0c24f31-302,Mtwara,Southern,nearest site,25.8
+7525d0c24f31-303,Mtwara,Southern,nearest site,27.0
+7525d0c24f31-304,Mtwara,Southern,nearest site,23.8
+7525d0c24f31-305,Mtwara,Southern,nearest site,25.7
+7525d0c24f31-306,Mtwara,Southern,nearest site,25.7
+7525d0c24f31-307,Mtwara,Southern,nearest site,25.7
+7525d0c24f31-308,Mtwara,Southern,nearest site,25.7
+7525d0c24f31-309,Mtwara,Southern,nearest site,24.2
+7525d0c24f31-310,Mtwara,Southern,nearest site,25.7
+7525d0c24f31-311,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-312,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-313,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-314,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-315,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-316,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-317,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-318,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-319,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-320,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-321,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-322,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-323,Ruvuma,Southern,nearest site,131.2
+7525d0c24f31-324,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-325,Ruvuma,Southern,nearest site,131.2
+7525d0c24f31-326,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-327,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-329,Ruvuma,Southern,nearest site,131.2
+7525d0c24f31-330,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-331,Ruvuma,Southern,nearest site,29.1
+7525d0c24f31-332,Ruvuma,Southern,nearest site,30.3
+7525d0c24f31-333,Ruvuma,Southern,nearest site,29.1
+7525d0c24f31-334,Ruvuma,Southern,nearest site,17.5
+7525d0c24f31-335,Ruvuma,Southern,nearest site,32.3
+7525d0c24f31-336,Ruvuma,Southern,nearest site,29.1
+7525d0c24f31-337,Ruvuma,Southern,nearest site,30.3
+7525d0c24f31-338,Ruvuma,Southern,nearest site,30.3
+7525d0c24f31-339,Ruvuma,Southern,nearest site,30.3
+7525d0c24f31-340,Ruvuma,Southern,nearest site,30.3
+7525d0c24f31-341,Ruvuma,Southern,nearest site,131.4
+7525d0c24f31-342,Ruvuma,Southern,nearest site,131.4
+7525d0c24f31-343,Ruvuma,Southern,nearest site,130.9
+7525d0c24f31-344,Ruvuma,Southern,nearest site,131.4
+7525d0c24f31-345,Ruvuma,Southern,nearest site,131.4
+7525d0c24f31-346,Ruvuma,Southern,nearest site,130.4
+7525d0c24f31-347,Ruvuma,Southern,nearest site,131.4
+7525d0c24f31-348,Ruvuma,Southern,nearest site,130.4
+7525d0c24f31-349,Ruvuma,Southern,nearest site,130.4
+7525d0c24f31-350,Ruvuma,Southern,nearest site,130.4
+7525d0c24f31-351,Ruvuma,Southern,nearest site,129.5
+7525d0c24f31-352,Ruvuma,Southern,nearest site,123.3
+7525d0c24f31-354,Ruvuma,Southern,nearest site,126.7
+7525d0c24f31-355,Ruvuma,Southern,nearest site,129.8
+7525d0c24f31-356,Ruvuma,Southern,nearest site,131.6
+7525d0c24f31-357,Ruvuma,Southern,nearest site,128.2
+7525d0c24f31-358,Ruvuma,Southern,nearest site,130.6
+7525d0c24f31-359,Ruvuma,Southern,nearest site,123.3
+7525d0c24f31-360,Ruvuma,Southern,nearest site,122.6
+7525d0c24f31-361,Ruvuma,Southern,nearest site,128.2
+7525d0c24f31-362,Ruvuma,Southern,nearest site,125.1
+7525d0c24f31-363,Ruvuma,Southern,nearest site,125.1
+7525d0c24f31-364,Ruvuma,Southern,nearest site,125.1
+7525d0c24f31-365,Ruvuma,Southern,nearest site,125.1
+7525d0c24f31-366,Ruvuma,Southern,nearest site,128.2
+7525d0c24f31-367,Ruvuma,Southern,nearest site,131.1
+7525d0c24f31-368,Ruvuma,Southern,nearest site,128.2
+7525d0c24f31-369,Ruvuma,Southern,nearest site,128.2
+7525d0c24f31-370,Ruvuma,Southern,nearest site,122.7
+7525d0c24f31-371,Ruvuma,Southern,nearest site,131.6
+7525d0c24f31-372,Ruvuma,Southern,nearest site,128.2
+7525d0c24f31-373,Ruvuma,Southern,nearest site,130.9
+7525d0c24f31-374,Ruvuma,Southern,nearest site,125.1
+7525d0c24f31-375,Ruvuma,Southern,nearest site,125.1
+7525d0c24f31-376,Ruvuma,Southern,nearest site,129.9
+7525d0c24f31-377,Ruvuma,Southern,nearest site,124.6
+7525d0c24f31-378,Ruvuma,Southern,nearest site,130.5
+7525d0c24f31-379,Ruvuma,Southern,nearest site,125.8
+7525d0c24f31-380,Ruvuma,Southern,nearest site,128.7
+7525d0c24f31-381,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-382,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-383,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-384,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-385,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-386,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-387,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-388,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-389,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-390,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-391,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-392,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-393,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-394,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-395,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-396,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-397,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-398,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-399,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-400,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-401,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-402,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-403,Songwe,Southern highlands,nearest site,2.2
+7525d0c24f31-404,Songwe,Southern highlands,nearest site,2.2
+7525d0c24f31-405,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-406,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-407,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-408,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-409,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-410,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-411,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-412,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-413,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-414,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-415,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-416,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-417,Songwe,Southern highlands,nearest site,17.9
+7525d0c24f31-418,Songwe,Southern highlands,nearest site,19.0
+7525d0c24f31-419,Songwe,Southern highlands,nearest site,20.1
+7525d0c24f31-420,Songwe,Southern highlands,nearest site,19.0
+7525d0c24f31-421,Songwe,Southern highlands,nearest site,19.0
+7525d0c24f31-422,Songwe,Southern highlands,nearest site,18.1
+7525d0c24f31-423,Songwe,Southern highlands,nearest site,17.9
+7525d0c24f31-424,Songwe,Southern highlands,nearest site,19.0
+7525d0c24f31-425,Songwe,Southern highlands,nearest site,19.0
+7525d0c24f31-426,Songwe,Southern highlands,nearest site,17.9
+7525d0c24f31-427,Songwe,Southern highlands,nearest site,19.2
+7525d0c24f31-428,Songwe,Southern highlands,nearest site,19.2
+7525d0c24f31-429,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-430,Songwe,Southern highlands,nearest site,19.0
+7525d0c24f31-431,Songwe,Southern highlands,nearest site,20.1
+7525d0c24f31-432,Songwe,Southern highlands,nearest site,18.1
+7525d0c24f31-433,Songwe,Southern highlands,nearest site,17.9
+7525d0c24f31-434,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-435,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-436,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-437,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-438,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-439,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-440,Songwe,Southern highlands,nearest site,2.5
+7525d0c24f31-441,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-442,Songwe,Southern highlands,nearest site,2.2
+7525d0c24f31-443,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-444,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-445,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-446,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-447,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-448,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-449,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-450,Songwe,Southern highlands,nearest site,3.1
+7525d0c24f31-451,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-452,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-453,Songwe,Southern highlands,nearest site,2.2
+7525d0c24f31-454,Songwe,Southern highlands,nearest site,2.2
+7525d0c24f31-455,Songwe,Southern highlands,nearest site,4.0
+7525d0c24f31-456,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-457,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-458,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-459,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-460,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-461,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-462,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-463,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-464,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-465,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-466,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-467,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-468,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-469,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-470,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-471,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-472,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-473,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-474,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-475,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-476,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-477,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-478,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-479,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-480,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-501,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-502,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-503,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-504,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-505,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-506,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-507,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-508,Songwe,Southern highlands,nearest site,4.5
+7525d0c24f31-509,Songwe,Southern highlands,nearest site,2.2
+7525d0c24f31-510,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-511,Songwe,Southern highlands,nearest site,2.5
+7525d0c24f31-512,Songwe,Southern highlands,nearest site,4.4
+7525d0c24f31-513,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-514,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-515,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-516,Songwe,Southern highlands,nearest site,1.6
+7525d0c24f31-517,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-518,Songwe,Southern highlands,nearest site,1.1
+7525d0c24f31-519,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-520,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-521,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-522,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-523,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-524,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-525,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-526,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-527,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-528,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-529,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-530,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-531,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-532,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-533,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-534,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-535,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-536,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-537,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-538,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-539,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-540,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-541,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-542,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-543,Songwe,Southern highlands,nearest site,6.7
+7525d0c24f31-544,Songwe,Southern highlands,nearest site,6.7
+7525d0c24f31-545,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-546,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-547,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-548,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-549,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-550,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-551,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-552,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-553,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-554,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-555,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-556,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-557,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-559,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-560,Songwe,Southern highlands,nearest site,5.7
+7525d0c24f31-561,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-562,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-563,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-564,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-565,Songwe,Southern highlands,nearest site,5.7
+7525d0c24f31-566,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-567,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-568,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-569,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-570,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-571,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-572,Songwe,Southern highlands,nearest site,5.6
+7525d0c24f31-573,Songwe,Southern highlands,nearest site,6.8
+7525d0c24f31-574,Songwe,Southern highlands,nearest site,5.7
+7525d0c24f31-575,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-576,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-577,Songwe,Southern highlands,nearest site,7.9
+7525d0c24f31-578,Songwe,Southern highlands,nearest site,4.0
+7525d0c24f31-579,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-580,Songwe,Southern highlands,nearest site,7.8
+7525d0c24f31-581,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-582,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-583,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-584,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-585,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-586,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-587,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-588,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-589,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-590,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-591,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-592,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-593,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-594,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-595,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-596,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-597,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-598,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-599,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-600,Songwe,Southern highlands,nearest site,0.0
+7525d0c24f31-601,Iringa,Southern highlands,nearest site,3.1
+7525d0c24f31-602,Iringa,Southern highlands,nearest site,3.1
+7525d0c24f31-603,Iringa,Southern highlands,nearest site,1.1
+7525d0c24f31-604,Iringa,Southern highlands,nearest site,3.5
+7525d0c24f31-605,Iringa,Southern highlands,nearest site,3.3
+7525d0c24f31-606,Iringa,Southern highlands,nearest site,0.0
+7525d0c24f31-607,Iringa,Southern highlands,nearest site,4.9
+7525d0c24f31-608,Iringa,Southern highlands,nearest site,2.5
+7525d0c24f31-609,Iringa,Southern highlands,nearest site,3.1
+7525d0c24f31-610,Iringa,Southern highlands,nearest site,3.5
+7525d0c24f31-611,Iringa,Southern highlands,nearest site,1.6
+7525d0c24f31-612,Iringa,Southern highlands,nearest site,1.6
+7525d0c24f31-613,Iringa,Southern highlands,nearest site,1.6
+7525d0c24f31-614,Iringa,Southern highlands,nearest site,7.4
+7525d0c24f31-615,Iringa,Southern highlands,nearest site,1.1
+7525d0c24f31-616,Iringa,Southern highlands,nearest site,2.5
+7525d0c24f31-617,Iringa,Southern highlands,nearest site,2.5
+7525d0c24f31-618,Iringa,Southern highlands,nearest site,5.0
+7525d0c24f31-619,Iringa,Southern highlands,nearest site,1.6
+7525d0c24f31-620,Iringa,Southern highlands,nearest site,0.0
+7525d0c24f31-621,Dodoma,Central,nearest site,1.1
+7525d0c24f31-622,Dodoma,Central,nearest site,0.0
+7525d0c24f31-623,Dodoma,Central,nearest site,0.0
+7525d0c24f31-624,Dodoma,Central,nearest site,0.0
+7525d0c24f31-625,Dodoma,Central,nearest site,0.0
+7525d0c24f31-626,Dodoma,Central,nearest site,0.0
+7525d0c24f31-627,Dodoma,Central,nearest site,0.0
+7525d0c24f31-628,Dodoma,Central,nearest site,1.1
+7525d0c24f31-629,Dodoma,Central,nearest site,1.1
+7525d0c24f31-630,Dodoma,Central,nearest site,1.1
+7525d0c24f31-631,Dodoma,Central,nearest site,0.0
+7525d0c24f31-632,Dodoma,Central,nearest site,0.0
+7525d0c24f31-633,Dodoma,Central,nearest site,1.6
+7525d0c24f31-634,Dodoma,Central,nearest site,0.0
+7525d0c24f31-635,Dodoma,Central,nearest site,0.0
+7525d0c24f31-636,Dodoma,Central,nearest site,0.0
+7525d0c24f31-637,Dodoma,Central,nearest site,0.0
+7525d0c24f31-638,Dodoma,Central,nearest site,1.1
+7525d0c24f31-639,Dodoma,Central,nearest site,0.0
+7525d0c24f31-640,Dodoma,Central,nearest site,0.0
+7525d0c24f31-641,Dodoma,Central,nearest site,0.0
+7525d0c24f31-642,Dodoma,Central,nearest site,14.5
+7525d0c24f31-643,Dodoma,Central,nearest site,14.5
+7525d0c24f31-644,Dodoma,Central,nearest site,14.5
+7525d0c24f31-645,Dodoma,Central,nearest site,13.3
+7525d0c24f31-646,Dodoma,Central,nearest site,19.2
+7525d0c24f31-647,Dodoma,Central,nearest site,13.3
+7525d0c24f31-648,Dodoma,Central,nearest site,13.3
+7525d0c24f31-649,Dodoma,Central,nearest site,13.3
+7525d0c24f31-650,Dodoma,Central,nearest site,16.8
+7525d0c24f31-651,Dodoma,Central,nearest site,19.2
+7525d0c24f31-652,Dodoma,Central,nearest site,19.2
+7525d0c24f31-653,Dodoma,Central,nearest site,19.2
+7525d0c24f31-654,Dodoma,Central,nearest site,14.5
+7525d0c24f31-655,Dodoma,Central,nearest site,14.5
+7525d0c24f31-656,Dodoma,Central,nearest site,19.2
+7525d0c24f31-657,Dodoma,Central,nearest site,0.0
+7525d0c24f31-658,Dodoma,Central,nearest site,1.1
+7525d0c24f31-659,Dodoma,Central,nearest site,1.6
+7525d0c24f31-660,Dodoma,Central,nearest site,0.0
+7525d0c24f31-661,Dodoma,Central,nearest site,2.2
+7525d0c24f31-662,Dodoma,Central,nearest site,1.1
+7525d0c24f31-663,Dodoma,Central,nearest site,2.5
+7525d0c24f31-664,Dodoma,Central,nearest site,1.1
+7525d0c24f31-665,Dodoma,Central,nearest site,1.1
+7525d0c24f31-666,Dodoma,Central,nearest site,0.0
+7525d0c24f31-667,Dodoma,Central,nearest site,0.0
+7525d0c24f31-668,Dodoma,Central,nearest site,0.0
+7525d0c24f31-669,Dodoma,Central,nearest site,59.2
+7525d0c24f31-670,Dodoma,Central,nearest site,59.2
+7525d0c24f31-671,Dodoma,Central,nearest site,1.6
+7525d0c24f31-672,Dodoma,Central,nearest site,1.1
+7525d0c24f31-673,Dodoma,Central,nearest site,1.1
+7525d0c24f31-674,Dodoma,Central,nearest site,0.0
+7525d0c24f31-675,Dodoma,Central,nearest site,0.0
+7525d0c24f31-676,Dodoma,Central,nearest site,0.0
+7525d0c24f31-677,Dodoma,Central,nearest site,1.1
+7525d0c24f31-678,Dodoma,Central,nearest site,1.1
+7525d0c24f31-679,Dodoma,Central,nearest site,0.0
+7525d0c24f31-680,Dodoma,Central,nearest site,0.0
+7525d0c24f31-681,Dodoma,Central,nearest site,0.0
+7525d0c24f31-682,Dodoma,Central,nearest site,1.1
+7525d0c24f31-683,Dodoma,Central,nearest site,0.0
+7525d0c24f31-684,Dodoma,Central,nearest site,6.5
+7525d0c24f31-685,Dodoma,Central,nearest site,6.0
+7525d0c24f31-686,Dodoma,Central,nearest site,6.5
+7525d0c24f31-687,Dodoma,Central,nearest site,6.0
+7525d0c24f31-688,Dodoma,Central,nearest site,6.0
+7525d0c24f31-689,Dodoma,Central,nearest site,1.1
+7525d0c24f31-690,Dodoma,Central,nearest site,2.5
+7525d0c24f31-691,Dodoma,Central,nearest site,0.0
+7525d0c24f31-692,Dodoma,Central,nearest site,1.1
+7525d0c24f31-693,Dodoma,Central,nearest site,2.5
+7525d0c24f31-694,Dodoma,Central,nearest site,1.1
+7525d0c24f31-695,Dodoma,Central,nearest site,0.0
+7525d0c24f31-696,Dodoma,Central,nearest site,1.1
+7525d0c24f31-697,Dodoma,Central,nearest site,2.5
+7525d0c24f31-699,Dodoma,Central,nearest site,5.7
+7525d0c24f31-700,Dodoma,Central,nearest site,2.5
+7525d0c24f31-701,Dodoma,Central,nearest site,6.0
+7525d0c24f31-702,Dodoma,Central,nearest site,6.0
+7525d0c24f31-703,Dodoma,Central,nearest site,6.0
+7525d0c24f31-704,Dodoma,Central,nearest site,6.0
+7525d0c24f31-705,Dodoma,Central,nearest site,0.0
+7525d0c24f31-706,Dodoma,Central,nearest site,6.0
+7525d0c24f31-707,Dodoma,Central,nearest site,5.5
+7525d0c24f31-708,Dodoma,Central,nearest site,0.0
+7525d0c24f31-709,Dodoma,Central,nearest site,2.5
+7525d0c24f31-710,Dodoma,Central,nearest site,6.0
+7525d0c24f31-711,Dodoma,Central,nearest site,0.0
+7525d0c24f31-712,Dodoma,Central,nearest site,0.0
+7525d0c24f31-713,Dodoma,Central,nearest site,0.0
+7525d0c24f31-714,Dodoma,Central,nearest site,1.1
+7525d0c24f31-715,Dodoma,Central,nearest site,0.0
+7525d0c24f31-716,Dodoma,Central,nearest site,0.0
+7525d0c24f31-717,Dodoma,Central,nearest site,0.0
+7525d0c24f31-718,Dodoma,Central,nearest site,0.0
+7525d0c24f31-719,Dodoma,Central,nearest site,0.0
+7525d0c24f31-720,Dodoma,Central,nearest site,0.0
+7525d0c24f31-721,Dodoma,Central,nearest site,0.0
+7525d0c24f31-722,Dodoma,Central,nearest site,0.0
+7525d0c24f31-723,Dodoma,Central,nearest site,0.0
+7525d0c24f31-724,Dodoma,Central,nearest site,0.0
+7525d0c24f31-725,Dodoma,Central,nearest site,1.1
+7525d0c24f31-726,Dodoma,Central,nearest site,0.0
+7525d0c24f31-727,Dodoma,Central,nearest site,0.0
+7525d0c24f31-728,Dodoma,Central,nearest site,1.1
+7525d0c24f31-729,Dodoma,Central,nearest site,0.0
+7525d0c24f31-730,Dodoma,Central,nearest site,0.0
+7525d0c24f31-731,Dodoma,Central,nearest site,1.1
+7525d0c24f31-732,Dodoma,Central,nearest site,0.0
+7525d0c24f31-733,Dodoma,Central,nearest site,0.0
+7525d0c24f31-734,Dodoma,Central,nearest site,1.1
+7525d0c24f31-735,Dodoma,Central,nearest site,1.1
+7525d0c24f31-736,Dodoma,Central,nearest site,0.0
+7525d0c24f31-737,Dodoma,Central,nearest site,0.0
+7525d0c24f31-738,Dodoma,Central,nearest site,0.0
+7525d0c24f31-739,Dodoma,Central,nearest site,0.0
+7525d0c24f31-740,Dodoma,Central,nearest site,0.0
+7525d0c24f31-741,Dodoma,Central,nearest site,0.0
+7525d0c24f31-742,Dodoma,Central,nearest site,0.0
+7525d0c24f31-743,Dodoma,Central,nearest site,0.0
+7525d0c24f31-744,Dodoma,Central,nearest site,0.0
+7525d0c24f31-745,Dodoma,Central,nearest site,0.0
+7525d0c24f31-746,Dodoma,Central,nearest site,0.0
+7525d0c24f31-747,Dodoma,Central,nearest site,0.0
+7525d0c24f31-748,Dodoma,Central,nearest site,0.0
+7525d0c24f31-749,Dodoma,Central,nearest site,0.0
+7525d0c24f31-750,Dodoma,Central,nearest site,0.0
+7525d0c24f31-751,Dodoma,Central,nearest site,4.0
+7525d0c24f31-752,Dodoma,Central,nearest site,3.5
+7525d0c24f31-753,Dodoma,Central,nearest site,4.6
+7525d0c24f31-754,Dodoma,Central,nearest site,4.6
+7525d0c24f31-755,Dodoma,Central,nearest site,5.0
+7525d0c24f31-756,Dodoma,Central,nearest site,4.0
+7525d0c24f31-757,Dodoma,Central,nearest site,4.6
+7525d0c24f31-758,Dodoma,Central,nearest site,4.6
+7525d0c24f31-759,Dodoma,Central,nearest site,7.0
+7525d0c24f31-760,Dodoma,Central,nearest site,1.6
+7525d0c24f31-761,Dodoma,Central,nearest site,1.1
+7525d0c24f31-762,Dodoma,Central,nearest site,1.6
+7525d0c24f31-763,Dodoma,Central,nearest site,1.6
+7525d0c24f31-764,Dodoma,Central,nearest site,1.6
+7525d0c24f31-765,Dodoma,Central,nearest site,1.6
+7525d0c24f31-766,Dodoma,Central,nearest site,1.1
+7525d0c24f31-767,Dodoma,Central,nearest site,1.6
+7525d0c24f31-768,Dodoma,Central,nearest site,1.1
+7525d0c24f31-769,Dodoma,Central,nearest site,13.0
+7525d0c24f31-770,Dodoma,Central,nearest site,13.0
+7525d0c24f31-771,Dodoma,Central,nearest site,14.1
+7525d0c24f31-772,Dodoma,Central,nearest site,14.1
+7525d0c24f31-773,Dodoma,Central,nearest site,14.4
+7525d0c24f31-774,Dodoma,Central,nearest site,13.4
+7525d0c24f31-775,Dodoma,Central,nearest site,13.0
+7525d0c24f31-776,Dodoma,Central,nearest site,14.4
+7525d0c24f31-777,Dodoma,Central,nearest site,14.4
+7525d0c24f31-778,Dodoma,Central,nearest site,14.4
+7525d0c24f31-779,Dodoma,Central,nearest site,15.7
+7525d0c24f31-780,Dodoma,Central,nearest site,14.9
+7525d0c24f31-781,Dodoma,Central,nearest site,15.7
+7525d0c24f31-782,Dodoma,Central,nearest site,14.9
+7525d0c24f31-783,Dodoma,Central,nearest site,14.9
+7525d0c24f31-784,Dodoma,Central,nearest site,15.7
+7525d0c24f31-785,Dodoma,Central,nearest site,15.7
+7525d0c24f31-786,Dodoma,Central,nearest site,15.7
+7525d0c24f31-787,Dodoma,Central,nearest site,17.3
+7525d0c24f31-788,Dodoma,Central,nearest site,18.1
+7525d0c24f31-789,Dodoma,Central,nearest site,15.7
+7525d0c24f31-790,Dodoma,Central,nearest site,12.6
+7525d0c24f31-791,Dodoma,Central,nearest site,12.6
+7525d0c24f31-792,Dodoma,Central,nearest site,12.6
+7525d0c24f31-793,Dodoma,Central,nearest site,21.5
+7525d0c24f31-794,Dodoma,Central,nearest site,20.0
+7525d0c24f31-795,Dodoma,Central,nearest site,21.5
+7525d0c24f31-796,Dodoma,Central,nearest site,19.1
+7525d0c24f31-797,Dodoma,Central,nearest site,23.4
+7525d0c24f31-798,Dodoma,Central,nearest site,24.0
+7525d0c24f31-799,Dodoma,Central,nearest site,21.5
+7525d0c24f31-800,Dodoma,Central,nearest site,21.5
+7525d0c24f31-801,Dodoma,Central,nearest site,21.5
+7525d0c24f31-802,Dodoma,Central,nearest site,21.5
+7525d0c24f31-803,Dodoma,Central,nearest site,21.5
+7525d0c24f31-804,Dodoma,Central,nearest site,21.5
+7525d0c24f31-805,Dodoma,Central,nearest site,20.6
+7525d0c24f31-806,Dodoma,Central,nearest site,20.0
+7525d0c24f31-807,Dodoma,Central,nearest site,23.0
+7525d0c24f31-808,Dodoma,Central,nearest site,23.0
+7525d0c24f31-809,Dodoma,Central,nearest site,21.5
+7525d0c24f31-810,Dodoma,Central,nearest site,1.1
+7525d0c24f31-811,Dodoma,Central,nearest site,0.0
+7525d0c24f31-812,Dodoma,Central,nearest site,3.3
+7525d0c24f31-813,Dodoma,Central,nearest site,2.2
+7525d0c24f31-814,Dodoma,Central,nearest site,1.1
+7525d0c24f31-815,Dodoma,Central,nearest site,2.2
+7525d0c24f31-816,Dodoma,Central,nearest site,0.0
+7525d0c24f31-817,Dodoma,Central,nearest site,0.0
+7525d0c24f31-818,Dodoma,Central,nearest site,1.1
+7525d0c24f31-819,Dodoma,Central,nearest site,0.0
+7525d0c24f31-820,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-821,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-822,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-823,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-824,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-825,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-826,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-827,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-828,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-829,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-830,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-831,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-832,Morogoro,Eastern,nearest site,8.1
+7525d0c24f31-833,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-834,Morogoro,Eastern,nearest site,0.0
+7525d0c24f31-835,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-836,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-837,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-838,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-839,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-840,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-841,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-842,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-843,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-844,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-845,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-846,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-847,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-848,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-849,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-850,Dar es Salaam,Eastern,nearest site,0.0
+7525d0c24f31-851,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-852,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-853,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-854,Dodoma,Central,nearest site,0.0
+7525d0c24f31-855,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-856,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-857,Mtwara,Southern,nearest site,2.5
+7525d0c24f31-858,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-859,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-860,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-861,Mtwara,Southern,nearest site,2.5
+7525d0c24f31-862,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-863,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-864,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-865,Mtwara,Southern,nearest site,2.5
+7525d0c24f31-866,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-867,Mtwara,Southern,nearest site,1.1
+7525d0c24f31-868,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-869,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-870,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-871,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-872,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-873,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-874,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-875,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-876,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-877,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-878,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-879,Mtwara,Southern,nearest site,1.6
+7525d0c24f31-880,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-881,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-882,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-883,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-884,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-885,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-886,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-887,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-888,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-889,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-890,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-891,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-892,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-893,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-894,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-895,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-896,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-897,Mtwara,Southern,nearest site,2.2
+7525d0c24f31-898,Mtwara,Southern,nearest site,0.0
+7525d0c24f31-899,Mtwara,Southern,nearest site,16.7
+7525d0c24f31-900,Mtwara,Southern,nearest site,0.0
+b22faa486952-1,Songwe,Southern highlands,nearest site,5.6
+b22faa486952-2,Songwe,Southern highlands,nearest site,5.6
+b22faa486952-3,Songwe,Southern highlands,nearest site,5.6
+b22faa486952-4,Songwe,Southern highlands,nearest site,5.6
+b22faa486952-5,Songwe,Southern highlands,nearest site,5.6
+b22faa486952-6,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-7,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-8,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-9,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-10,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-11,Dodoma,Central,nearest site,18.8
+b22faa486952-12,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-13,Songwe,Southern highlands,nearest site,7.9
+b22faa486952-14,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-15,Songwe,Southern highlands,nearest site,7.8
+b22faa486952-16,Ruvuma,Southern,nearest site,3.5
+b22faa486952-17,Songwe,Southern highlands,nearest site,0.0
+b22faa486952-18,Songwe,Southern highlands,nearest site,0.0
+b22faa486952-19,Songwe,Southern highlands,nearest site,0.0
+b22faa486952-20,Songwe,Southern highlands,nearest site,1.1
+b22faa486952-21,Songwe,Southern highlands,nearest site,1.1
+b22faa486952-22,Dodoma,Central,nearest site,18.8
+b22faa486952-23,Songwe,Southern highlands,nearest site,1.1
+b22faa486952-24,Songwe,Southern highlands,nearest site,1.1
+b22faa486952-25,Songwe,Southern highlands,nearest site,1.1
+b22faa486952-26,Songwe,Southern highlands,nearest site,1.6
+b22faa486952-27,Songwe,Southern highlands,nearest site,1.1
+b22faa486952-28,Songwe,Southern highlands,nearest site,3.1
+b22faa486952-29,Songwe,Southern highlands,nearest site,3.1
+b22faa486952-30,Songwe,Southern highlands,nearest site,2.2
+b22faa486952-31,Songwe,Southern highlands,nearest site,3.1
+b22faa486952-32,Songwe,Southern highlands,nearest site,3.1
+b22faa486952-33,Dodoma,Central,nearest site,18.8
+b22faa486952-34,Songwe,Southern highlands,nearest site,2.2
+b22faa486952-35,Songwe,Southern highlands,nearest site,2.2
+b22faa486952-36,Songwe,Southern highlands,nearest site,2.2
+b22faa486952-37,Songwe,Southern highlands,nearest site,2.2
+b22faa486952-38,,,no coordinates,
+b22faa486952-39,Ruvuma,Southern,nearest site,3.5
+b22faa486952-40,Ruvuma,Southern,nearest site,3.5
+b22faa486952-41,Ruvuma,Southern,nearest site,4.5
+b22faa486952-42,Mtwara,Southern,nearest site,0.0
+b22faa486952-43,Ruvuma,Southern,nearest site,3.5
+b22faa486952-44,Dodoma,Central,nearest site,18.8
+b22faa486952-45,Mtwara,Southern,nearest site,1.1
+b22faa486952-46,Mtwara,Southern,nearest site,0.0
+b22faa486952-47,Mtwara,Southern,nearest site,0.0
+b22faa486952-48,Mtwara,Southern,nearest site,0.0
+b22faa486952-49,Mtwara,Southern,nearest site,1.1
+b22faa486952-50,Mtwara,Southern,nearest site,0.0
+b22faa486952-51,Mtwara,Southern,nearest site,1.1
+b22faa486952-52,Mtwara,Southern,nearest site,1.1
+b22faa486952-53,Mtwara,Southern,nearest site,0.0
+b22faa486952-54,Mtwara,Southern,nearest site,0.0
+b22faa486952-55,Dodoma,Central,nearest site,18.8
+b22faa486952-56,Mtwara,Southern,nearest site,1.6
+b22faa486952-57,Mtwara,Southern,nearest site,1.6
+b22faa486952-58,Mtwara,Southern,nearest site,0.0
+b22faa486952-59,Mtwara,Southern,nearest site,1.1
+b22faa486952-60,Dodoma,Central,nearest site,18.8
+b22faa486952-61,Dodoma,Central,nearest site,9.9
+b22faa486952-62,Dodoma,Central,nearest site,9.9
+b22faa486952-63,Dodoma,Central,nearest site,9.9
+b22faa486952-64,Dodoma,Central,nearest site,11.4
+b22faa486952-65,Songwe,Southern highlands,nearest site,6.8
+b22faa486952-66,Dodoma,Central,nearest site,18.8
+b22faa486952-67,Dodoma,Central,nearest site,9.9
+b22faa486952-68,Dodoma,Central,nearest site,11.4
+b22faa486952-69,Dodoma,Central,nearest site,11.4
+b22faa486952-70,Dodoma,Central,nearest site,9.9
+b22faa486952-71,Dodoma,Central,nearest site,11.4
+b22faa486952-72,Dodoma,Central,nearest site,11.4
+b22faa486952-73,Dodoma,Central,nearest site,11.4
+b22faa486952-74,Dodoma,Central,nearest site,11.4
+b22faa486952-75,Dodoma,Central,nearest site,10.5
+b22faa486952-76,Dodoma,Central,nearest site,6.8
+b22faa486952-77,Dodoma,Central,nearest site,18.8
+b22faa486952-78,Dodoma,Central,nearest site,11.2
+b22faa486952-79,Dodoma,Central,nearest site,11.3
+b22faa486952-80,Tabora,Central,nearest site,31.2
+b22faa486952-81,Tabora,Central,nearest site,30.1
+b22faa486952-82,Tabora,Central,nearest site,30.5
+b22faa486952-83,Tabora,Central,nearest site,30.1
+b22faa486952-84,Tabora,Central,nearest site,28.8
+b22faa486952-85,Tabora,Central,nearest site,5.5
+b22faa486952-86,Tabora,Central,nearest site,5.5
+b22faa486952-87,Tabora,Central,nearest site,5.5
+b22faa486952-88,Dodoma,Central,nearest site,18.8
+b22faa486952-89,,,no coordinates,
+b22faa486952-90,Tabora,Central,nearest site,5.5
+b22faa486952-91,Tabora,Central,nearest site,5.5
+b22faa486952-92,Tabora,Central,nearest site,5.5
+b22faa486952-93,Tabora,Central,nearest site,5.5
+b22faa486952-94,Tabora,Central,nearest site,5.5
+b22faa486952-95,Tabora,Central,nearest site,5.5
+b22faa486952-96,Tabora,Central,nearest site,5.5
+b22faa486952-97,Tabora,Central,nearest site,5.5
+b22faa486952-98,Tabora,Central,nearest site,5.5
+b22faa486952-99,Dodoma,Central,nearest site,18.8
+b22faa486952-100,Tabora,Central,nearest site,6.7
+b22faa486952-101,Tabora,Central,nearest site,6.7
+b22faa486952-102,Tabora,Central,nearest site,1.1
+b22faa486952-103,Tabora,Central,nearest site,1.1
+b22faa486952-104,Tabora,Central,nearest site,1.1
+b22faa486952-105,Tabora,Central,nearest site,0.0
+b22faa486952-106,Tabora,Central,nearest site,0.0
+b22faa486952-107,Tabora,Central,nearest site,1.1
+b22faa486952-108,Tabora,Central,nearest site,1.1
+b22faa486952-109,Tabora,Central,nearest site,0.0
+b22faa486952-110,,,no coordinates,
+b22faa486952-111,Tabora,Central,nearest site,0.0
+b22faa486952-112,Tabora,Central,nearest site,1.1
+b22faa486952-113,Tabora,Central,nearest site,0.0
+b22faa486952-114,Tabora,Central,nearest site,0.0
+b22faa486952-115,Tabora,Central,nearest site,0.0
+b22faa486952-116,Shinyanga,Western,nearest site,2.2
+b22faa486952-117,Shinyanga,Western,nearest site,1.1
+b22faa486952-118,Shinyanga,Western,nearest site,2.2
+b22faa486952-119,Shinyanga,Western,nearest site,2.5
+b22faa486952-120,Shinyanga,Western,nearest site,1.6
+b22faa486952-121,Dodoma,Central,nearest site,34.4
+b22faa486952-122,Shinyanga,Western,nearest site,2.5
+b22faa486952-123,Shinyanga,Western,nearest site,2.2
+b22faa486952-124,,,no coordinates,
+b22faa486952-125,Shinyanga,Western,nearest site,1.6
+b22faa486952-126,Shinyanga,Western,nearest site,2.5
+b22faa486952-127,Shinyanga,Western,nearest site,2.5
+b22faa486952-128,,,no coordinates,
+b22faa486952-129,Shinyanga,Western,nearest site,2.5
+b22faa486952-130,,,no coordinates,
+b22faa486952-131,,,no coordinates,
+b22faa486952-132,Dodoma,Central,nearest site,18.8
+b22faa486952-133,,,no coordinates,
+b22faa486952-134,Shinyanga,Western,nearest site,2.5
+b22faa486952-135,,,no coordinates,
+b22faa486952-136,,,no coordinates,
+b22faa486952-137,Songwe,Southern highlands,nearest site,6.7
+b22faa486952-138,Mwanza,Lake,nearest site,0.0
+b22faa486952-139,Mwanza,Lake,nearest site,1.1
+b22faa486952-140,Mwanza,Lake,nearest site,0.0
+b22faa486952-141,Mwanza,Lake,nearest site,1.1
+b22faa486952-142,Kigoma,Western,nearest site,4.6
+b22faa486952-143,Dodoma,Central,nearest site,18.8
+b22faa486952-144,Kigoma,Western,nearest site,4.7
+b22faa486952-145,Kigoma,Western,nearest site,3.5
+b22faa486952-146,Kigoma,Western,nearest site,4.0
+b22faa486952-147,Kigoma,Western,nearest site,2.5
+b22faa486952-148,Kigoma,Western,nearest site,1.6
+b22faa486952-149,Kigoma,Western,nearest site,1.6
+b22faa486952-150,Kigoma,Western,nearest site,1.1
+b22faa486952-151,Kigoma,Western,nearest site,2.2
+b22faa486952-152,Songwe,Southern highlands,nearest site,6.7
+b22faa486952-153,Songwe,Southern highlands,nearest site,6.7
+b22faa486952-154,Dodoma,Central,nearest site,18.8
+c3c46a31b5cb-1,Tabora,Central,recorded,0
+c3c46a31b5cb-2,Tabora,Central,recorded,0
+c3c46a31b5cb-3,Tabora,Central,recorded,0
+c3c46a31b5cb-4,Tabora,Central,recorded,0
+c3c46a31b5cb-5,Tabora,Central,recorded,0
+c3c46a31b5cb-6,Tabora,Central,recorded,0
+c3c46a31b5cb-7,Tabora,Central,recorded,0
+c3c46a31b5cb-8,Tabora,Central,recorded,0
+c3c46a31b5cb-9,Tabora,Central,recorded,0
+c3c46a31b5cb-10,Tabora,Central,recorded,0
+c3c46a31b5cb-11,Tabora,Central,recorded,0
+c3c46a31b5cb-12,Tabora,Central,recorded,0
+c3c46a31b5cb-13,Tabora,Central,recorded,0
+c3c46a31b5cb-14,Tabora,Central,recorded,0
+c3c46a31b5cb-15,Tabora,Central,recorded,0
+c3c46a31b5cb-16,Tabora,Central,recorded,0
+c3c46a31b5cb-17,Tabora,Central,recorded,0
+c3c46a31b5cb-18,Tabora,Central,recorded,0
+c3c46a31b5cb-19,Tabora,Central,recorded,0
+c3c46a31b5cb-20,Tabora,Central,recorded,0
+c3c46a31b5cb-21,Tabora,Central,recorded,0
+c3c46a31b5cb-22,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-23,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-24,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-25,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-26,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-27,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-28,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-29,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-30,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-31,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-32,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-33,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-34,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-35,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-36,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-37,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-38,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-39,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-40,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-41,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-42,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-43,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-44,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-45,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-46,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-47,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-48,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-49,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-50,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-51,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-52,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-53,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-54,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-55,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-56,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-57,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-58,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-59,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-60,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-61,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-62,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-63,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-64,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-65,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-66,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-67,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-68,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-69,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-70,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-71,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-72,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-73,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-74,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-75,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-76,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-77,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-78,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-79,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-80,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-81,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-82,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-83,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-84,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-85,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-86,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-87,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-88,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-89,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-90,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-91,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-92,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-93,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-94,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-95,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-96,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-97,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-98,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-99,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-100,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-101,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-102,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-103,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-104,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-105,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-106,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-107,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-108,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-109,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-110,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-111,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-112,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-113,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-114,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-115,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-116,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-117,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-118,Katavi,Southern highlands,recorded,0
+c3c46a31b5cb-119,Kigoma,Western,recorded,0
+c3c46a31b5cb-120,Kigoma,Western,recorded,0
+c3c46a31b5cb-121,Kigoma,Western,recorded,0
+c3c46a31b5cb-122,Kigoma,Western,recorded,0
+c3c46a31b5cb-123,Kigoma,Western,recorded,0
+c3c46a31b5cb-124,Kigoma,Western,recorded,0
+c3c46a31b5cb-125,Kigoma,Western,recorded,0
+c3c46a31b5cb-126,Kigoma,Western,recorded,0
+c3c46a31b5cb-127,Kigoma,Western,recorded,0
+c3c46a31b5cb-128,Kigoma,Western,recorded,0
+c3c46a31b5cb-129,Kigoma,Western,recorded,0
+c3c46a31b5cb-130,Kigoma,Western,recorded,0
+c3c46a31b5cb-131,Kigoma,Western,recorded,0
+c3c46a31b5cb-132,Kigoma,Western,recorded,0
+c3c46a31b5cb-133,Kigoma,Western,recorded,0
+c3c46a31b5cb-134,Kigoma,Western,recorded,0
+c3c46a31b5cb-135,Kigoma,Western,recorded,0
+c3c46a31b5cb-136,Kigoma,Western,recorded,0
+c3c46a31b5cb-137,Kigoma,Western,recorded,0
+c3c46a31b5cb-138,Kigoma,Western,recorded,0
+c3c46a31b5cb-139,Kigoma,Western,recorded,0
+c3c46a31b5cb-140,Kigoma,Western,recorded,0
+c3c46a31b5cb-141,Kigoma,Western,recorded,0
+c3c46a31b5cb-142,Kigoma,Western,recorded,0
+c3c46a31b5cb-143,Kigoma,Western,recorded,0
+c3c46a31b5cb-144,Kigoma,Western,recorded,0
+c3c46a31b5cb-145,Kigoma,Western,recorded,0
+c3c46a31b5cb-146,Kigoma,Western,recorded,0
+c3c46a31b5cb-147,Kigoma,Western,recorded,0
+c3c46a31b5cb-148,Kigoma,Western,recorded,0
+c3c46a31b5cb-149,Kigoma,Western,recorded,0
+c3c46a31b5cb-150,Kigoma,Western,recorded,0
+c3c46a31b5cb-151,Kigoma,Western,recorded,0
+c3c46a31b5cb-152,Kigoma,Western,recorded,0
+c3c46a31b5cb-153,Kigoma,Western,recorded,0
+c3c46a31b5cb-154,Kigoma,Western,recorded,0
+c3c46a31b5cb-155,Kigoma,Western,recorded,0
+c3c46a31b5cb-156,Kigoma,Western,recorded,0
+c3c46a31b5cb-157,Kigoma,Western,recorded,0
+c3c46a31b5cb-158,Kigoma,Western,recorded,0
+c3c46a31b5cb-159,Kigoma,Western,recorded,0
+c3c46a31b5cb-160,Kigoma,Western,recorded,0
+c3c46a31b5cb-161,Kigoma,Western,recorded,0
+c3c46a31b5cb-162,Kigoma,Western,recorded,0
+c3c46a31b5cb-163,Kigoma,Western,recorded,0
+c3c46a31b5cb-164,Kigoma,Western,recorded,0
+c3c46a31b5cb-165,Kigoma,Western,recorded,0
+c3c46a31b5cb-166,Kigoma,Western,recorded,0
+c3c46a31b5cb-167,Kigoma,Western,recorded,0
+c3c46a31b5cb-168,Kigoma,Western,recorded,0
+c3c46a31b5cb-169,Kigoma,Western,recorded,0
+c3c46a31b5cb-170,Kigoma,Western,recorded,0
+c3c46a31b5cb-171,Kigoma,Western,recorded,0
+c3c46a31b5cb-172,Kigoma,Western,recorded,0
+c3c46a31b5cb-173,Kigoma,Western,recorded,0
+c3c46a31b5cb-174,Kigoma,Western,recorded,0
+c3c46a31b5cb-175,Kigoma,Western,recorded,0
+c3c46a31b5cb-176,Kigoma,Western,recorded,0
+c3c46a31b5cb-177,Kigoma,Western,recorded,0
+c3c46a31b5cb-178,Kigoma,Western,recorded,0
+c3c46a31b5cb-179,Kigoma,Western,recorded,0
+c3c46a31b5cb-180,Kigoma,Western,recorded,0
+c3c46a31b5cb-181,Kigoma,Western,recorded,0
+c3c46a31b5cb-182,Kigoma,Western,recorded,0
+c3c46a31b5cb-183,Kigoma,Western,recorded,0
+c3c46a31b5cb-184,Kigoma,Western,recorded,0
+c3c46a31b5cb-185,Kigoma,Western,recorded,0
+c3c46a31b5cb-186,Kigoma,Western,recorded,0
+c3c46a31b5cb-187,Kigoma,Western,recorded,0
+c3c46a31b5cb-188,Kigoma,Western,recorded,0
+c3c46a31b5cb-189,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-190,Geita,Lake,recorded,0
+c3c46a31b5cb-191,Geita,Lake,recorded,0
+c3c46a31b5cb-192,Geita,Lake,recorded,0
+c3c46a31b5cb-193,Geita,Lake,recorded,0
+c3c46a31b5cb-194,Geita,Lake,recorded,0
+c3c46a31b5cb-195,Geita,Lake,recorded,0
+c3c46a31b5cb-196,Geita,Lake,recorded,0
+c3c46a31b5cb-197,Geita,Lake,recorded,0
+c3c46a31b5cb-198,Geita,Lake,recorded,0
+c3c46a31b5cb-199,Geita,Lake,recorded,0
+c3c46a31b5cb-200,Geita,Lake,recorded,0
+c3c46a31b5cb-201,Geita,Lake,recorded,0
+c3c46a31b5cb-202,Geita,Lake,recorded,0
+c3c46a31b5cb-203,Geita,Lake,recorded,0
+c3c46a31b5cb-204,Geita,Lake,recorded,0
+c3c46a31b5cb-205,Geita,Lake,recorded,0
+c3c46a31b5cb-206,Geita,Lake,recorded,0
+c3c46a31b5cb-207,Geita,Lake,recorded,0
+c3c46a31b5cb-208,Geita,Lake,recorded,0
+c3c46a31b5cb-209,Geita,Lake,recorded,0
+c3c46a31b5cb-210,Geita,Lake,recorded,0
+c3c46a31b5cb-211,Geita,Lake,recorded,0
+c3c46a31b5cb-212,Geita,Lake,recorded,0
+c3c46a31b5cb-213,Geita,Lake,recorded,0
+c3c46a31b5cb-214,Geita,Lake,recorded,0
+c3c46a31b5cb-215,Geita,Lake,recorded,0
+c3c46a31b5cb-216,Geita,Lake,recorded,0
+c3c46a31b5cb-217,Geita,Lake,recorded,0
+c3c46a31b5cb-218,Geita,Lake,recorded,0
+c3c46a31b5cb-219,Geita,Lake,recorded,0
+c3c46a31b5cb-220,Geita,Lake,recorded,0
+c3c46a31b5cb-221,Geita,Lake,recorded,0
+c3c46a31b5cb-222,Geita,Lake,recorded,0
+c3c46a31b5cb-223,Geita,Lake,recorded,0
+c3c46a31b5cb-224,Mwanza,Lake,recorded,0
+c3c46a31b5cb-225,Mwanza,Lake,recorded,0
+c3c46a31b5cb-226,Mwanza,Lake,recorded,0
+c3c46a31b5cb-227,Mwanza,Lake,recorded,0
+c3c46a31b5cb-228,Mwanza,Lake,recorded,0
+c3c46a31b5cb-229,Mwanza,Lake,recorded,0
+c3c46a31b5cb-230,Mwanza,Lake,recorded,0
+c3c46a31b5cb-231,Mwanza,Lake,recorded,0
+c3c46a31b5cb-232,Mwanza,Lake,recorded,0
+c3c46a31b5cb-233,Mwanza,Lake,recorded,0
+c3c46a31b5cb-234,Mara,Lake,recorded,0
+c3c46a31b5cb-235,Mara,Lake,recorded,0
+c3c46a31b5cb-236,Mara,Lake,recorded,0
+c3c46a31b5cb-237,Mara,Lake,recorded,0
+c3c46a31b5cb-238,Mara,Lake,recorded,0
+c3c46a31b5cb-239,Mara,Lake,recorded,0
+c3c46a31b5cb-240,Mara,Lake,recorded,0
+c3c46a31b5cb-241,Mara,Lake,recorded,0
+c3c46a31b5cb-242,Mara,Lake,recorded,0
+c3c46a31b5cb-243,Mara,Lake,recorded,0
+c3c46a31b5cb-244,Mara,Lake,recorded,0
+c3c46a31b5cb-245,Mara,Lake,recorded,0
+c3c46a31b5cb-246,Mara,Lake,recorded,0
+c3c46a31b5cb-247,Mara,Lake,recorded,0
+c3c46a31b5cb-248,Mara,Lake,recorded,0
+c3c46a31b5cb-249,Simiyu,Western,recorded,0
+c3c46a31b5cb-250,Simiyu,Western,recorded,0
+c3c46a31b5cb-251,Simiyu,Western,recorded,0
+c3c46a31b5cb-252,Simiyu,Western,recorded,0
+c3c46a31b5cb-253,Simiyu,Western,recorded,0
+c3c46a31b5cb-254,Simiyu,Western,recorded,0
+c3c46a31b5cb-255,Simiyu,Western,recorded,0
+c3c46a31b5cb-256,Simiyu,Western,recorded,0
+c3c46a31b5cb-257,Simiyu,Western,recorded,0
+c3c46a31b5cb-258,Simiyu,Western,recorded,0
+c3c46a31b5cb-259,Simiyu,Western,recorded,0
+c3c46a31b5cb-260,Simiyu,Western,recorded,0
+c3c46a31b5cb-261,Simiyu,Western,recorded,0
+c3c46a31b5cb-262,Simiyu,Western,recorded,0
+c3c46a31b5cb-263,Simiyu,Western,recorded,0
+c3c46a31b5cb-264,Simiyu,Western,recorded,0
+c3c46a31b5cb-265,Simiyu,Western,recorded,0
+c3c46a31b5cb-266,Simiyu,Western,recorded,0
+c3c46a31b5cb-267,Simiyu,Western,recorded,0
+c3c46a31b5cb-268,Simiyu,Western,recorded,0
+c3c46a31b5cb-269,Simiyu,Western,recorded,0
+c3c46a31b5cb-270,Simiyu,Western,recorded,0
+c3c46a31b5cb-271,Simiyu,Western,recorded,0
+c3c46a31b5cb-272,Simiyu,Western,recorded,0
+c3c46a31b5cb-273,Simiyu,Western,recorded,0
+c3c46a31b5cb-274,Simiyu,Western,recorded,0
+c3c46a31b5cb-275,Simiyu,Western,recorded,0
+c3c46a31b5cb-276,Simiyu,Western,recorded,0
+c3c46a31b5cb-277,Simiyu,Western,recorded,0
+c3c46a31b5cb-278,Simiyu,Western,recorded,0
+c3c46a31b5cb-279,Shinyanga,Western,recorded,0
+c3c46a31b5cb-280,Shinyanga,Western,recorded,0
+c3c46a31b5cb-281,Shinyanga,Western,recorded,0
+c3c46a31b5cb-282,Shinyanga,Western,recorded,0
+c3c46a31b5cb-283,Shinyanga,Western,recorded,0
+c3c46a31b5cb-284,Shinyanga,Western,recorded,0
+c3c46a31b5cb-285,Shinyanga,Western,recorded,0
+c3c46a31b5cb-286,Shinyanga,Western,recorded,0
+c3c46a31b5cb-287,Shinyanga,Western,recorded,0
+c3c46a31b5cb-288,Shinyanga,Western,recorded,0
+c3c46a31b5cb-289,Shinyanga,Western,recorded,0
+c3c46a31b5cb-290,Shinyanga,Western,recorded,0
+c3c46a31b5cb-291,Shinyanga,Western,recorded,0
+c3c46a31b5cb-292,Shinyanga,Western,recorded,0
+c3c46a31b5cb-293,Shinyanga,Western,recorded,0
+c3c46a31b5cb-294,Tabora,Central,recorded,0
+c3c46a31b5cb-295,Tabora,Central,recorded,0
+c3c46a31b5cb-296,Tabora,Central,recorded,0
+c3c46a31b5cb-297,Tabora,Central,recorded,0
+c3c46a31b5cb-298,Tabora,Central,recorded,0
+c3c46a31b5cb-299,Tabora,Central,recorded,0
+c3c46a31b5cb-300,Tabora,Central,recorded,0
+c3c46a31b5cb-301,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-302,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-303,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-304,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-305,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-306,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-307,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-308,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-309,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-310,Dar es Salaam,Eastern,recorded,0
+c3c46a31b5cb-311,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-312,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-313,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-314,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-315,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-316,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-317,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-318,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-319,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-320,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-321,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-322,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-323,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-324,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-325,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-326,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-327,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-328,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-329,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-330,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-331,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-332,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-333,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-334,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-335,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-336,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-337,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-338,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-339,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-340,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-341,Morogoro,Eastern,recorded,0
+c3c46a31b5cb-342,Dodoma,Central,recorded,0
+c3c46a31b5cb-343,Dodoma,Central,recorded,0
+c3c46a31b5cb-344,Dodoma,Central,recorded,0
+c3c46a31b5cb-345,Dodoma,Central,recorded,0
+c3c46a31b5cb-346,Dodoma,Central,recorded,0
+c3c46a31b5cb-347,Dodoma,Central,recorded,0
+c3c46a31b5cb-348,Dodoma,Central,recorded,0
+c3c46a31b5cb-349,Dodoma,Central,recorded,0
+c3c46a31b5cb-350,Dodoma,Central,recorded,0
+c3c46a31b5cb-351,Dodoma,Central,recorded,0
+c3c46a31b5cb-352,Dodoma,Central,recorded,0
+c3c46a31b5cb-353,Dodoma,Central,recorded,0
+c3c46a31b5cb-354,Dodoma,Central,recorded,0
+c3c46a31b5cb-355,Dodoma,Central,recorded,0
+c3c46a31b5cb-356,Dodoma,Central,recorded,0
+c3c46a31b5cb-357,Dodoma,Central,recorded,0
+c3c46a31b5cb-358,Dodoma,Central,recorded,0
+c3c46a31b5cb-359,Dodoma,Central,recorded,0
+c3c46a31b5cb-360,Dodoma,Central,recorded,0
+c3c46a31b5cb-361,Dodoma,Central,recorded,0
+c3c46a31b5cb-362,Dodoma,Central,recorded,0
+c3c46a31b5cb-363,Dodoma,Central,recorded,0
+c3c46a31b5cb-364,Dodoma,Central,recorded,0
+c3c46a31b5cb-365,Dodoma,Central,recorded,0
+c3c46a31b5cb-366,Dodoma,Central,recorded,0
+c3c46a31b5cb-367,Dodoma,Central,recorded,0
+c3c46a31b5cb-368,Dodoma,Central,recorded,0
+c3c46a31b5cb-369,Dodoma,Central,recorded,0
+c3c46a31b5cb-370,Dodoma,Central,recorded,0
+c3c46a31b5cb-371,Dodoma,Central,recorded,0
+c3c46a31b5cb-372,Dodoma,Central,recorded,0
+c3c46a31b5cb-373,Dodoma,Central,recorded,0
+c3c46a31b5cb-374,Dodoma,Central,recorded,0
+c3c46a31b5cb-375,Dodoma,Central,recorded,0
+c3c46a31b5cb-376,Dodoma,Central,recorded,0
+c3c46a31b5cb-377,Dodoma,Central,recorded,0
+c3c46a31b5cb-378,Dodoma,Central,recorded,0
+c3c46a31b5cb-379,Dodoma,Central,recorded,0
+c3c46a31b5cb-380,Dodoma,Central,recorded,0
+c3c46a31b5cb-381,Dodoma,Central,recorded,0
+c3c46a31b5cb-382,Dodoma,Central,recorded,0
+c3c46a31b5cb-383,Dodoma,Central,recorded,0
+c3c46a31b5cb-384,Dodoma,Central,recorded,0
+c3c46a31b5cb-385,Dodoma,Central,recorded,0
+c3c46a31b5cb-386,Dodoma,Central,recorded,0
+c3c46a31b5cb-387,Dodoma,Central,recorded,0
+c3c46a31b5cb-388,Dodoma,Central,recorded,0
+c3c46a31b5cb-389,Dodoma,Central,recorded,0
+c3c46a31b5cb-390,Dodoma,Central,recorded,0
+c3c46a31b5cb-391,Dodoma,Central,recorded,0
+c3c46a31b5cb-392,Dodoma,Central,recorded,0
+c3c46a31b5cb-393,Dodoma,Central,recorded,0
+c3c46a31b5cb-394,Dodoma,Central,recorded,0
+c3c46a31b5cb-395,Dodoma,Central,recorded,0
+c3c46a31b5cb-396,Dodoma,Central,recorded,0
+c3c46a31b5cb-397,Dodoma,Central,recorded,0
+c3c46a31b5cb-398,Dodoma,Central,recorded,0
+c3c46a31b5cb-399,Dodoma,Central,recorded,0
+c3c46a31b5cb-400,Dodoma,Central,recorded,0
+c3c46a31b5cb-401,Dodoma,Central,recorded,0
+c3c46a31b5cb-402,Dodoma,Central,recorded,0
+c3c46a31b5cb-403,Dodoma,Central,recorded,0
+c3c46a31b5cb-404,Dodoma,Central,recorded,0
+c3c46a31b5cb-405,Dodoma,Central,recorded,0
+c3c46a31b5cb-406,Dodoma,Central,recorded,0
+c3c46a31b5cb-407,Dodoma,Central,recorded,0
+c3c46a31b5cb-408,Dodoma,Central,recorded,0
+c3c46a31b5cb-409,Dodoma,Central,recorded,0
+c3c46a31b5cb-410,Dodoma,Central,recorded,0
+c3c46a31b5cb-411,Dodoma,Central,recorded,0
+c3c46a31b5cb-412,Dodoma,Central,recorded,0
+c3c46a31b5cb-413,Dodoma,Central,recorded,0
+c3c46a31b5cb-414,Dodoma,Central,recorded,0
+c3c46a31b5cb-415,Dodoma,Central,recorded,0
+c3c46a31b5cb-416,Dodoma,Central,recorded,0
+c3c46a31b5cb-417,Dodoma,Central,recorded,0
+c3c46a31b5cb-418,Dodoma,Central,recorded,0
+c3c46a31b5cb-419,Dodoma,Central,recorded,0
+c3c46a31b5cb-420,Dodoma,Central,recorded,0
+c3c46a31b5cb-421,Dodoma,Central,recorded,0
+c3c46a31b5cb-422,Dodoma,Central,recorded,0
+c3c46a31b5cb-423,Dodoma,Central,recorded,0
+c3c46a31b5cb-424,Dodoma,Central,recorded,0
+c3c46a31b5cb-425,Dodoma,Central,recorded,0
+c3c46a31b5cb-426,Dodoma,Central,recorded,0
+c3c46a31b5cb-427,Dodoma,Central,recorded,0
+c3c46a31b5cb-428,Dodoma,Central,recorded,0
+c3c46a31b5cb-429,Dodoma,Central,recorded,0
+c3c46a31b5cb-430,Dodoma,Central,recorded,0
+c3c46a31b5cb-431,Dodoma,Central,recorded,0
+c3c46a31b5cb-432,Dodoma,Central,recorded,0
+c3c46a31b5cb-433,Dodoma,Central,recorded,0
+c3c46a31b5cb-434,Dodoma,Central,recorded,0
+c3c46a31b5cb-435,Dodoma,Central,recorded,0
+c3c46a31b5cb-436,Dodoma,Central,recorded,0
+c3c46a31b5cb-437,Dodoma,Central,recorded,0
+c3c46a31b5cb-438,Dodoma,Central,recorded,0
+c3c46a31b5cb-439,Dodoma,Central,recorded,0
+c3c46a31b5cb-440,Dodoma,Central,recorded,0
+c3c46a31b5cb-441,Dodoma,Central,recorded,0
+c3c46a31b5cb-442,Dodoma,Central,recorded,0
+c3c46a31b5cb-443,Dodoma,Central,recorded,0
+c3c46a31b5cb-444,Dodoma,Central,recorded,0
+c3c46a31b5cb-445,Dodoma,Central,recorded,0
+c3c46a31b5cb-446,Dodoma,Central,recorded,0
+c3c46a31b5cb-447,Dodoma,Central,recorded,0
+c3c46a31b5cb-448,Dodoma,Central,recorded,0
+c3c46a31b5cb-449,Dodoma,Central,recorded,0
+c3c46a31b5cb-450,Dodoma,Central,recorded,0
+c3c46a31b5cb-451,Dodoma,Central,recorded,0
+c3c46a31b5cb-452,Dodoma,Central,recorded,0
+c3c46a31b5cb-453,Dodoma,Central,recorded,0
+c3c46a31b5cb-454,Dodoma,Central,recorded,0
+c3c46a31b5cb-455,Dodoma,Central,recorded,0
+c3c46a31b5cb-456,Dodoma,Central,recorded,0
+c3c46a31b5cb-457,Dodoma,Central,recorded,0
+c3c46a31b5cb-458,Dodoma,Central,recorded,0
+c3c46a31b5cb-459,Dodoma,Central,recorded,0
+c3c46a31b5cb-460,Dodoma,Central,recorded,0
+c3c46a31b5cb-461,Dodoma,Central,recorded,0
+c3c46a31b5cb-462,Dodoma,Central,recorded,0
+c3c46a31b5cb-463,Dodoma,Central,recorded,0
+c3c46a31b5cb-464,Dodoma,Central,recorded,0
+c3c46a31b5cb-465,Dodoma,Central,recorded,0
+c3c46a31b5cb-466,Dodoma,Central,recorded,0
+c3c46a31b5cb-467,Dodoma,Central,recorded,0
+c3c46a31b5cb-468,Dodoma,Central,recorded,0
+c3c46a31b5cb-469,Dodoma,Central,recorded,0
+c3c46a31b5cb-470,Dodoma,Central,recorded,0
+c3c46a31b5cb-471,Dodoma,Central,recorded,0
+c3c46a31b5cb-472,Dodoma,Central,recorded,0
+c3c46a31b5cb-473,Dodoma,Central,recorded,0
+c3c46a31b5cb-474,Dodoma,Central,recorded,0
+c3c46a31b5cb-475,Dodoma,Central,recorded,0
+c3c46a31b5cb-476,Dodoma,Central,recorded,0
+c3c46a31b5cb-477,Dodoma,Central,recorded,0
+c3c46a31b5cb-478,Dodoma,Central,recorded,0
+c3c46a31b5cb-479,Dodoma,Central,recorded,0
+c3c46a31b5cb-480,Dodoma,Central,recorded,0
+c3c46a31b5cb-481,Dodoma,Central,recorded,0
+c3c46a31b5cb-482,Dodoma,Central,recorded,0
+c3c46a31b5cb-483,Dodoma,Central,recorded,0
+c3c46a31b5cb-484,Dodoma,Central,recorded,0
+c3c46a31b5cb-485,Dodoma,Central,recorded,0
+c3c46a31b5cb-486,Dodoma,Central,recorded,0
+c3c46a31b5cb-487,Dodoma,Central,recorded,0
+c3c46a31b5cb-488,Dodoma,Central,recorded,0
+c3c46a31b5cb-489,Dodoma,Central,recorded,0
+c3c46a31b5cb-490,Dodoma,Central,recorded,0
+c3c46a31b5cb-491,Dodoma,Central,recorded,0
+c3c46a31b5cb-492,Dodoma,Central,recorded,0
+c3c46a31b5cb-493,Dodoma,Central,recorded,0
+c3c46a31b5cb-494,Dodoma,Central,recorded,0
+c3c46a31b5cb-495,Dodoma,Central,recorded,0
+c3c46a31b5cb-496,Dodoma,Central,recorded,0
+c3c46a31b5cb-497,Dodoma,Central,recorded,0
+c3c46a31b5cb-498,Dodoma,Central,recorded,0
+c3c46a31b5cb-499,Dodoma,Central,recorded,0
+c3c46a31b5cb-500,Dodoma,Central,recorded,0
+c3c46a31b5cb-501,Dodoma,Central,recorded,0
+c3c46a31b5cb-502,Dodoma,Central,recorded,0
+c3c46a31b5cb-503,Dodoma,Central,recorded,0
+c3c46a31b5cb-504,Dodoma,Central,recorded,0
+c3c46a31b5cb-505,Dodoma,Central,recorded,0
+c3c46a31b5cb-506,Dodoma,Central,recorded,0
+c3c46a31b5cb-507,Dodoma,Central,recorded,0
+c3c46a31b5cb-508,Dodoma,Central,recorded,0
+c3c46a31b5cb-509,Dodoma,Central,recorded,0
+c3c46a31b5cb-510,Dodoma,Central,recorded,0
+c3c46a31b5cb-511,Dodoma,Central,recorded,0
+c3c46a31b5cb-512,Dodoma,Central,recorded,0
+c3c46a31b5cb-513,Dodoma,Central,recorded,0
+c3c46a31b5cb-514,Dodoma,Central,recorded,0
+c3c46a31b5cb-515,Dodoma,Central,recorded,0
+c3c46a31b5cb-516,Dodoma,Central,recorded,0
+c3c46a31b5cb-517,Dodoma,Central,recorded,0
+c3c46a31b5cb-518,Dodoma,Central,recorded,0
+c3c46a31b5cb-519,Dodoma,Central,recorded,0
+c3c46a31b5cb-520,Dodoma,Central,recorded,0
+c3c46a31b5cb-521,Dodoma,Central,recorded,0
+c3c46a31b5cb-522,Dodoma,Central,recorded,0
+c3c46a31b5cb-523,Dodoma,Central,recorded,0
+c3c46a31b5cb-524,Dodoma,Central,recorded,0
+c3c46a31b5cb-525,Dodoma,Central,recorded,0
+c3c46a31b5cb-526,Dodoma,Central,recorded,0
+c3c46a31b5cb-527,Dodoma,Central,recorded,0
+c3c46a31b5cb-528,Dodoma,Central,recorded,0
+c3c46a31b5cb-529,Dodoma,Central,recorded,0
+c3c46a31b5cb-530,Dodoma,Central,recorded,0
+c3c46a31b5cb-531,Dodoma,Central,recorded,0
+c3c46a31b5cb-532,Dodoma,Central,recorded,0
+c3c46a31b5cb-533,Dodoma,Central,recorded,0
+c3c46a31b5cb-534,Dodoma,Central,recorded,0
+c3c46a31b5cb-535,Dodoma,Central,recorded,0
+c3c46a31b5cb-536,Dodoma,Central,recorded,0
+c3c46a31b5cb-537,Dodoma,Central,recorded,0
+c3c46a31b5cb-538,Dodoma,Central,recorded,0
+c3c46a31b5cb-539,Dodoma,Central,recorded,0
+c3c46a31b5cb-540,Dodoma,Central,recorded,0
+c3c46a31b5cb-541,Dodoma,Central,recorded,0
+c3c46a31b5cb-542,Dodoma,Central,recorded,0
+c3c46a31b5cb-543,Dodoma,Central,recorded,0
+c3c46a31b5cb-544,Dodoma,Central,recorded,0
+c3c46a31b5cb-545,Dodoma,Central,recorded,0
+c3c46a31b5cb-546,Dodoma,Central,recorded,0
+c3c46a31b5cb-547,Dodoma,Central,recorded,0
+c3c46a31b5cb-548,Dodoma,Central,recorded,0
+c3c46a31b5cb-549,Dodoma,Central,recorded,0
+c3c46a31b5cb-550,Dodoma,Central,recorded,0
+c3c46a31b5cb-551,Dodoma,Central,recorded,0
+c3c46a31b5cb-552,Dodoma,Central,recorded,0
+c3c46a31b5cb-553,Dodoma,Central,recorded,0
+c3c46a31b5cb-554,Dodoma,Central,recorded,0
+c3c46a31b5cb-555,Dodoma,Central,recorded,0
+c3c46a31b5cb-556,Dodoma,Central,recorded,0
+c3c46a31b5cb-557,Dodoma,Central,recorded,0
+c3c46a31b5cb-558,Dodoma,Central,recorded,0
+c3c46a31b5cb-559,Dodoma,Central,recorded,0
+c3c46a31b5cb-560,Dodoma,Central,recorded,0
+c3c46a31b5cb-561,Dodoma,Central,recorded,0
+c3c46a31b5cb-562,Dodoma,Central,recorded,0
+c3c46a31b5cb-563,Dodoma,Central,recorded,0
+c3c46a31b5cb-564,Dodoma,Central,recorded,0
+c3c46a31b5cb-565,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-566,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-567,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-568,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-569,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-570,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-571,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-572,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-573,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-574,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-575,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-576,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-577,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-578,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-579,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-580,Iringa,Southern highlands,recorded,0
+c3c46a31b5cb-581,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-582,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-583,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-584,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-585,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-586,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-587,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-588,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-589,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-590,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-591,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-592,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-593,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-594,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-595,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-596,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-597,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-598,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-599,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-600,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-601,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-602,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-603,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-604,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-605,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-606,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-607,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-608,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-609,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-610,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-611,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-612,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-613,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-614,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-615,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-616,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-617,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-618,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-619,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-620,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-621,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-622,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-623,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-624,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-625,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-626,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-627,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-628,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-629,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-630,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-631,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-632,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-633,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-634,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-635,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-636,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-637,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-638,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-639,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-640,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-641,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-642,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-643,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-644,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-645,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-646,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-647,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-648,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-649,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-650,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-651,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-652,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-653,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-654,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-655,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-656,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-657,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-658,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-659,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-660,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-661,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-662,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-663,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-664,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-665,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-666,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-667,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-668,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-669,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-670,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-671,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-672,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-673,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-674,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-675,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-676,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-677,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-678,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-679,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-680,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-681,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-682,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-683,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-684,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-685,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-686,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-687,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-688,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-689,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-690,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-691,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-692,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-693,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-694,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-695,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-696,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-697,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-698,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-699,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-700,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-701,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-702,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-703,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-704,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-705,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-706,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-707,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-708,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-709,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-710,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-711,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-712,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-713,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-714,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-715,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-716,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-717,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-718,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-719,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-720,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-721,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-722,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-723,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-724,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-725,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-726,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-727,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-728,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-729,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-730,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-731,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-732,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-733,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-734,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-735,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-736,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-737,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-738,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-739,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-740,Songwe,Southern highlands,recorded,0
+c3c46a31b5cb-741,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-742,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-743,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-744,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-745,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-746,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-747,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-748,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-749,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-750,Ruvuma,Southern,recorded,0
+c3c46a31b5cb-751,Mtwara,Southern,recorded,0
+c3c46a31b5cb-752,Mtwara,Southern,recorded,0
+c3c46a31b5cb-753,Mtwara,Southern,recorded,0
+c3c46a31b5cb-754,Mtwara,Southern,recorded,0
+c3c46a31b5cb-755,Mtwara,Southern,recorded,0
+c3c46a31b5cb-756,Mtwara,Southern,recorded,0
+c3c46a31b5cb-757,Mtwara,Southern,recorded,0
+c3c46a31b5cb-758,Mtwara,Southern,recorded,0
+c3c46a31b5cb-759,Mtwara,Southern,recorded,0
+c3c46a31b5cb-760,Mtwara,Southern,recorded,0
+c3c46a31b5cb-761,Mtwara,Southern,recorded,0
+c3c46a31b5cb-762,Mtwara,Southern,recorded,0
+c3c46a31b5cb-763,Mtwara,Southern,recorded,0
+c3c46a31b5cb-764,Mtwara,Southern,recorded,0
+c3c46a31b5cb-765,Mtwara,Southern,recorded,0
+c3c46a31b5cb-766,Mtwara,Southern,recorded,0
+c3c46a31b5cb-767,Mtwara,Southern,recorded,0
+c3c46a31b5cb-768,Mtwara,Southern,recorded,0
+c3c46a31b5cb-769,Mtwara,Southern,recorded,0
+c3c46a31b5cb-770,Mtwara,Southern,recorded,0
+c3c46a31b5cb-771,Mtwara,Southern,recorded,0
+c3c46a31b5cb-772,Mtwara,Southern,recorded,0
+c3c46a31b5cb-773,Mtwara,Southern,recorded,0
+c3c46a31b5cb-774,Mtwara,Southern,recorded,0
+c3c46a31b5cb-775,Mtwara,Southern,recorded,0
+c3c46a31b5cb-776,Mtwara,Southern,recorded,0
+c3c46a31b5cb-777,Mtwara,Southern,recorded,0
+c3c46a31b5cb-778,Mtwara,Southern,recorded,0
+c3c46a31b5cb-779,Mtwara,Southern,recorded,0
+c3c46a31b5cb-780,Mtwara,Southern,recorded,0
+c3c46a31b5cb-781,Mtwara,Southern,recorded,0
+c3c46a31b5cb-782,Mtwara,Southern,recorded,0
+c3c46a31b5cb-783,Mtwara,Southern,recorded,0
+c3c46a31b5cb-784,Mtwara,Southern,recorded,0
+c3c46a31b5cb-785,Mtwara,Southern,recorded,0
+c3c46a31b5cb-786,Mtwara,Southern,recorded,0
+c3c46a31b5cb-787,Mtwara,Southern,recorded,0
+c3c46a31b5cb-788,Mtwara,Southern,recorded,0
+c3c46a31b5cb-789,Mtwara,Southern,recorded,0
+c3c46a31b5cb-790,Mtwara,Southern,recorded,0
+c3c46a31b5cb-791,Mtwara,Southern,recorded,0
+c3c46a31b5cb-792,Mtwara,Southern,recorded,0
+c3c46a31b5cb-793,Mtwara,Southern,recorded,0
+c3c46a31b5cb-794,Mtwara,Southern,recorded,0
+c3c46a31b5cb-795,Mtwara,Southern,recorded,0
+c3c46a31b5cb-796,Mtwara,Southern,recorded,0
+c3c46a31b5cb-797,Mtwara,Southern,recorded,0
+c3c46a31b5cb-798,Mtwara,Southern,recorded,0
+c3c46a31b5cb-799,Mtwara,Southern,recorded,0
+c3c46a31b5cb-800,Mtwara,Southern,recorded,0
+c3c46a31b5cb-801,Mtwara,Southern,recorded,0
+c3c46a31b5cb-802,Mtwara,Southern,recorded,0
+c3c46a31b5cb-803,Mtwara,Southern,recorded,0
+c3c46a31b5cb-804,Mtwara,Southern,recorded,0
+c3c46a31b5cb-805,Mtwara,Southern,recorded,0
+c3c46a31b5cb-806,Mtwara,Southern,recorded,0
+c3c46a31b5cb-807,Mtwara,Southern,recorded,0
+c3c46a31b5cb-808,Mtwara,Southern,recorded,0
+c3c46a31b5cb-809,Mtwara,Southern,recorded,0
+c3c46a31b5cb-810,Mtwara,Southern,recorded,0
+c3c46a31b5cb-811,Mtwara,Southern,recorded,0
+c3c46a31b5cb-812,Mtwara,Southern,recorded,0
+c3c46a31b5cb-813,Mtwara,Southern,recorded,0
+c3c46a31b5cb-814,Mtwara,Southern,recorded,0
+c3c46a31b5cb-815,Mtwara,Southern,recorded,0
+c3c46a31b5cb-816,Mtwara,Southern,recorded,0
+c3c46a31b5cb-817,Mtwara,Southern,recorded,0
+c3c46a31b5cb-818,Mtwara,Southern,recorded,0
+c3c46a31b5cb-819,Mtwara,Southern,recorded,0
+c3c46a31b5cb-820,Mtwara,Southern,recorded,0
+c3c46a31b5cb-821,Mtwara,Southern,recorded,0
+c3c46a31b5cb-822,Mtwara,Southern,recorded,0
+c3c46a31b5cb-823,Mtwara,Southern,recorded,0
+c3c46a31b5cb-824,Mtwara,Southern,recorded,0
+c3c46a31b5cb-825,Mtwara,Southern,recorded,0
+c3c46a31b5cb-826,Mtwara,Southern,recorded,0
+c3c46a31b5cb-827,Mtwara,Southern,recorded,0
+c3c46a31b5cb-828,Mtwara,Southern,recorded,0
+c3c46a31b5cb-829,Mtwara,Southern,recorded,0
+c3c46a31b5cb-830,Mtwara,Southern,recorded,0
+c3c46a31b5cb-831,Mtwara,Southern,recorded,0
+c3c46a31b5cb-832,Mtwara,Southern,recorded,0
+c3c46a31b5cb-833,Lindi,Southern,recorded,0
+c3c46a31b5cb-834,Lindi,Southern,recorded,0
+c3c46a31b5cb-835,Lindi,Southern,recorded,0
+c3c46a31b5cb-836,Lindi,Southern,recorded,0
+c3c46a31b5cb-837,Lindi,Southern,recorded,0
+c3c46a31b5cb-838,Lindi,Southern,recorded,0
+c3c46a31b5cb-839,Lindi,Southern,recorded,0
+c3c46a31b5cb-840,Lindi,Southern,recorded,0
+c3c46a31b5cb-841,Lindi,Southern,recorded,0
+c3c46a31b5cb-842,Lindi,Southern,recorded,0
+c3c46a31b5cb-843,Lindi,Southern,recorded,0
+c3c46a31b5cb-844,Lindi,Southern,recorded,0
+c3c46a31b5cb-845,Lindi,Southern,recorded,0
+c3c46a31b5cb-846,Lindi,Southern,recorded,0
+c3c46a31b5cb-847,Mtwara,Southern,recorded,0
+c3c46a31b5cb-848,Mtwara,Southern,recorded,0
+c3c46a31b5cb-849,Mtwara,Southern,recorded,0
+c3c46a31b5cb-850,Mtwara,Southern,recorded,0
+c3c46a31b5cb-851,Mtwara,Southern,recorded,0
+c3c46a31b5cb-852,Mtwara,Southern,recorded,0
+c3c46a31b5cb-853,Mtwara,Southern,recorded,0
+c3c46a31b5cb-854,Mtwara,Southern,recorded,0
+c3c46a31b5cb-855,Mtwara,Southern,recorded,0
+c3c46a31b5cb-856,Mtwara,Southern,recorded,0
+c3c46a31b5cb-857,Mtwara,Southern,recorded,0
+c3c46a31b5cb-858,Mtwara,Southern,recorded,0
+c3c46a31b5cb-859,Mtwara,Southern,recorded,0
+c3c46a31b5cb-860,Mtwara,Southern,recorded,0
+c3c46a31b5cb-861,Mtwara,Southern,recorded,0
+c3c46a31b5cb-862,Mtwara,Southern,recorded,0
+c3c46a31b5cb-863,Mtwara,Southern,recorded,0
+c3c46a31b5cb-864,Mtwara,Southern,recorded,0
+c3c46a31b5cb-865,Mtwara,Southern,recorded,0
+c3c46a31b5cb-866,Mtwara,Southern,recorded,0
+c3c46a31b5cb-867,Mtwara,Southern,recorded,0
+c3c46a31b5cb-868,Mtwara,Southern,recorded,0
+c3c46a31b5cb-869,Mtwara,Southern,recorded,0
+c3c46a31b5cb-870,Mtwara,Southern,recorded,0
+c3c46a31b5cb-871,Mtwara,Southern,recorded,0
+c3c46a31b5cb-872,Mtwara,Southern,recorded,0
+c3c46a31b5cb-873,Mtwara,Southern,recorded,0
+c3c46a31b5cb-874,Mtwara,Southern,recorded,0
+c3c46a31b5cb-875,Mtwara,Southern,recorded,0
+c3c46a31b5cb-876,Mtwara,Southern,recorded,0
+c3c46a31b5cb-877,Mtwara,Southern,recorded,0
+c3c46a31b5cb-878,Mtwara,Southern,recorded,0
+c3c46a31b5cb-879,Mtwara,Southern,recorded,0
+c3c46a31b5cb-880,Mtwara,Southern,recorded,0
+c3c46a31b5cb-881,Mtwara,Southern,recorded,0
+c3c46a31b5cb-882,Mtwara,Southern,recorded,0
+c3c46a31b5cb-883,Mtwara,Southern,recorded,0
+c3c46a31b5cb-884,Mtwara,Southern,recorded,0
+c3c46a31b5cb-885,Mtwara,Southern,recorded,0
+c3c46a31b5cb-886,Mtwara,Southern,recorded,0
+c3c46a31b5cb-887,Mtwara,Southern,recorded,0
+c3c46a31b5cb-888,Mtwara,Southern,recorded,0
+c3c46a31b5cb-889,Mtwara,Southern,recorded,0
+c3c46a31b5cb-890,Mtwara,Southern,recorded,0
+c3c46a31b5cb-891,Lindi,Southern,recorded,0
+c3c46a31b5cb-892,Lindi,Southern,recorded,0
+c3c46a31b5cb-893,Lindi,Southern,recorded,0
+c3c46a31b5cb-894,Lindi,Southern,recorded,0
+c3c46a31b5cb-895,Lindi,Southern,recorded,0
+c3c46a31b5cb-896,Lindi,Southern,recorded,0
+c3c46a31b5cb-897,Lindi,Southern,recorded,0
+c3c46a31b5cb-898,Lindi,Southern,recorded,0
+c3c46a31b5cb-899,Lindi,Southern,recorded,0
+c3c46a31b5cb-900,Lindi,Southern,recorded,0
+c3c46a31b5cb-901,Mtwara,Southern,recorded,0
+c3c46a31b5cb-902,Mtwara,Southern,recorded,0
+c3c46a31b5cb-903,Mtwara,Southern,recorded,0
+c3c46a31b5cb-904,Mtwara,Southern,recorded,0
+c3c46a31b5cb-905,Mtwara,Southern,recorded,0
+c3c46a31b5cb-906,Mtwara,Southern,recorded,0
+c3c46a31b5cb-907,Mtwara,Southern,recorded,0
+c3c46a31b5cb-908,Mtwara,Southern,recorded,0
+c3c46a31b5cb-909,Mtwara,Southern,recorded,0
+c3c46a31b5cb-910,Mtwara,Southern,recorded,0
+c3c46a31b5cb-911,Mtwara,Southern,recorded,0
+c3c46a31b5cb-912,Mtwara,Southern,recorded,0
+c3c46a31b5cb-913,Mtwara,Southern,recorded,0
+c3c46a31b5cb-914,Mtwara,Southern,recorded,0
+c3c46a31b5cb-915,Mtwara,Southern,recorded,0
+c3c46a31b5cb-916,Mtwara,Southern,recorded,0
+c3c46a31b5cb-917,Mtwara,Southern,recorded,0
+c3c46a31b5cb-918,Mtwara,Southern,recorded,0
+c3c46a31b5cb-919,Mtwara,Southern,recorded,0
+c3c46a31b5cb-920,Mtwara,Southern,recorded,0
+c3c46a31b5cb-921,Mtwara,Southern,recorded,0
+c3c46a31b5cb-922,Mtwara,Southern,recorded,0
+c3c46a31b5cb-923,Mtwara,Southern,recorded,0
+c3c46a31b5cb-924,Mtwara,Southern,recorded,0
+c3c46a31b5cb-925,Mtwara,Southern,recorded,0
+c3c46a31b5cb-926,Mtwara,Southern,recorded,0
+c3c46a31b5cb-927,Mtwara,Southern,recorded,0
+c3c46a31b5cb-928,Mtwara,Southern,recorded,0
+c3c46a31b5cb-929,Mtwara,Southern,recorded,0
+c3c46a31b5cb-930,Mtwara,Southern,recorded,0
+c3c46a31b5cb-931,Mtwara,Southern,recorded,0
+c3c46a31b5cb-932,Mtwara,Southern,recorded,0
+c3c46a31b5cb-933,Mtwara,Southern,recorded,0
+c3c46a31b5cb-934,Mtwara,Southern,recorded,0
+c3c46a31b5cb-935,Mtwara,Southern,recorded,0
+c3c46a31b5cb-936,Mtwara,Southern,recorded,0
+c3c46a31b5cb-937,Mtwara,Southern,recorded,0
+c3c46a31b5cb-938,Mtwara,Southern,recorded,0
+c3c46a31b5cb-939,Mtwara,Southern,recorded,0
+c3c46a31b5cb-940,Mtwara,Southern,recorded,0
+c3c46a31b5cb-941,Mtwara,Southern,recorded,0
+c3c46a31b5cb-942,Mtwara,Southern,recorded,0
+c3c46a31b5cb-943,Mtwara,Southern,recorded,0
+c3c46a31b5cb-944,Mtwara,Southern,recorded,0
+c3c46a31b5cb-945,Mtwara,Southern,recorded,0
+c3c46a31b5cb-946,Mtwara,Southern,recorded,0
+c3c46a31b5cb-947,Mtwara,Southern,recorded,0
+c3c46a31b5cb-948,Mtwara,Southern,recorded,0
+c3c46a31b5cb-949,Mtwara,Southern,recorded,0
+c3c46a31b5cb-950,Mtwara,Southern,recorded,0
+c3c46a31b5cb-951,Mtwara,Southern,recorded,0
+c3c46a31b5cb-952,Mtwara,Southern,recorded,0
+c3c46a31b5cb-953,Mtwara,Southern,recorded,0
+c3c46a31b5cb-954,Mtwara,Southern,recorded,0
+c3c46a31b5cb-955,Mtwara,Southern,recorded,0
+c3c46a31b5cb-956,Mtwara,Southern,recorded,0
+c3c46a31b5cb-957,Mtwara,Southern,recorded,0
+c3c46a31b5cb-958,Mtwara,Southern,recorded,0
+c3c46a31b5cb-959,Mtwara,Southern,recorded,0
+c3c46a31b5cb-960,Mtwara,Southern,recorded,0
+c3c46a31b5cb-961,Mtwara,Southern,recorded,0
+c3c46a31b5cb-962,Mtwara,Southern,recorded,0
+c3c46a31b5cb-963,Mtwara,Southern,recorded,0
+c3c46a31b5cb-964,Mtwara,Southern,recorded,0
+c3c46a31b5cb-965,Mtwara,Southern,recorded,0
+c3c46a31b5cb-966,Mtwara,Southern,recorded,0
+c3c46a31b5cb-967,Mtwara,Southern,recorded,0
+c3c46a31b5cb-968,Mtwara,Southern,recorded,0
+c3c46a31b5cb-969,Mtwara,Southern,recorded,0
+c3c46a31b5cb-970,Mtwara,Southern,recorded,0
+c3c46a31b5cb-971,Mtwara,Southern,recorded,0
+c3c46a31b5cb-972,Mtwara,Southern,recorded,0
+c3c46a31b5cb-973,Mtwara,Southern,recorded,0
+c3c46a31b5cb-974,Mtwara,Southern,recorded,0
+c3c46a31b5cb-975,Mtwara,Southern,recorded,0
+c3c46a31b5cb-976,Mtwara,Southern,recorded,0
+c3c46a31b5cb-977,Mtwara,Southern,recorded,0
+c3c46a31b5cb-978,Mtwara,Southern,recorded,0
+c3c46a31b5cb-979,Mtwara,Southern,recorded,0
+c3c46a31b5cb-980,Mtwara,Southern,recorded,0
+c3c46a31b5cb-981,Mtwara,Southern,recorded,0
+c3c46a31b5cb-982,Mtwara,Southern,recorded,0
+c3c46a31b5cb-983,Mtwara,Southern,recorded,0
+c3c46a31b5cb-984,Mtwara,Southern,recorded,0
+c3c46a31b5cb-985,Mtwara,Southern,recorded,0
+c3c46a31b5cb-986,Mtwara,Southern,recorded,0
+c3c46a31b5cb-987,Mtwara,Southern,recorded,0
+c3c46a31b5cb-988,Mtwara,Southern,recorded,0
+c3c46a31b5cb-989,Mtwara,Southern,recorded,0
+c3c46a31b5cb-990,Mtwara,Southern,recorded,0
+c3c46a31b5cb-991,Mtwara,Southern,recorded,0
+c3c46a31b5cb-992,Mtwara,Southern,recorded,0
+c3c46a31b5cb-993,Mtwara,Southern,recorded,0
+c3c46a31b5cb-994,Mtwara,Southern,recorded,0
+c3c46a31b5cb-995,Mtwara,Southern,recorded,0
+c3c46a31b5cb-996,Mtwara,Southern,recorded,0
+c3c46a31b5cb-997,Mtwara,Southern,recorded,0
+c3c46a31b5cb-998,Mtwara,Southern,recorded,0
+c3c46a31b5cb-999,Mtwara,Southern,recorded,0
+c3c46a31b5cb-1000,Mtwara,Southern,recorded,0
+f9d88801f7fa-1,Tabora,Central,nearest site,1.1
+f9d88801f7fa-2,Tabora,Central,nearest site,0.0
+f9d88801f7fa-3,Tabora,Central,nearest site,0.0
+f9d88801f7fa-4,Tabora,Central,nearest site,1.1
+f9d88801f7fa-5,Tabora,Central,nearest site,0.0
+f9d88801f7fa-6,Tabora,Central,nearest site,0.0
+f9d88801f7fa-7,Tabora,Central,nearest site,1.1
+f9d88801f7fa-8,Tabora,Central,nearest site,1.1
+f9d88801f7fa-9,Tabora,Central,nearest site,1.1
+f9d88801f7fa-10,Tabora,Central,nearest site,1.1
+f9d88801f7fa-11,Tabora,Central,nearest site,1.1
+f9d88801f7fa-12,Tabora,Central,nearest site,1.1
+f9d88801f7fa-13,Tabora,Central,nearest site,1.1
+f9d88801f7fa-14,Tabora,Central,nearest site,1.1
+f9d88801f7fa-15,Tabora,Central,nearest site,1.1
+f9d88801f7fa-16,Tabora,Central,nearest site,1.1
+f9d88801f7fa-17,Tabora,Central,nearest site,21.2
+f9d88801f7fa-18,Tabora,Central,nearest site,21.2
+f9d88801f7fa-19,Tabora,Central,nearest site,21.2
+f9d88801f7fa-20,Tabora,Central,nearest site,21.2
+f9d88801f7fa-21,Tabora,Central,nearest site,21.2
+f9d88801f7fa-22,Tabora,Central,nearest site,21.2
+f9d88801f7fa-23,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-24,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-25,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-26,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-27,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-28,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-29,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-30,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-31,Katavi,Southern highlands,nearest site,1.6
+f9d88801f7fa-32,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-33,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-34,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-35,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-36,Katavi,Southern highlands,nearest site,3.3
+f9d88801f7fa-37,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-38,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-39,Katavi,Southern highlands,nearest site,6.6
+f9d88801f7fa-40,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-41,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-42,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-43,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-44,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-45,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-46,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-47,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-48,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-49,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-50,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-51,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-52,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-53,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-54,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-55,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-56,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-57,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-58,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-59,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-60,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-61,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-62,Katavi,Southern highlands,nearest site,4.9
+f9d88801f7fa-63,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-64,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-65,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-66,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-67,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-68,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-69,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-70,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-71,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-72,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-73,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-74,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-75,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-76,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-77,Katavi,Southern highlands,nearest site,2.5
+f9d88801f7fa-78,Katavi,Southern highlands,nearest site,2.5
+f9d88801f7fa-79,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-80,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-81,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-82,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-83,Katavi,Southern highlands,nearest site,2.5
+f9d88801f7fa-84,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-85,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-86,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-87,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-88,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-89,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-90,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-91,Katavi,Southern highlands,nearest site,2.5
+f9d88801f7fa-92,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-93,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-94,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-95,Katavi,Southern highlands,nearest site,2.5
+f9d88801f7fa-96,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-97,Katavi,Southern highlands,nearest site,1.6
+f9d88801f7fa-98,Katavi,Southern highlands,nearest site,0.0
+f9d88801f7fa-99,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-100,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-101,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-102,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-103,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-104,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-105,Katavi,Southern highlands,nearest site,1.1
+f9d88801f7fa-106,Kigoma,Western,nearest site,4.0
+f9d88801f7fa-107,Kigoma,Western,nearest site,4.7
+f9d88801f7fa-108,Kigoma,Western,nearest site,4.0
+f9d88801f7fa-109,Kigoma,Western,nearest site,4.0
+f9d88801f7fa-110,Kigoma,Western,nearest site,4.0
+f9d88801f7fa-111,Kigoma,Western,nearest site,4.0
+f9d88801f7fa-112,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-113,Kigoma,Western,nearest site,4.7
+f9d88801f7fa-114,Kigoma,Western,nearest site,4.7
+f9d88801f7fa-115,Kigoma,Western,nearest site,4.7
+f9d88801f7fa-116,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-117,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-118,Kigoma,Western,nearest site,1.1
+f9d88801f7fa-119,Kigoma,Western,nearest site,1.1
+f9d88801f7fa-120,Kigoma,Western,nearest site,1.1
+f9d88801f7fa-121,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-122,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-123,Kigoma,Western,nearest site,1.1
+f9d88801f7fa-124,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-125,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-126,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-127,Kigoma,Western,nearest site,2.2
+f9d88801f7fa-128,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-129,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-130,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-131,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-132,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-133,Kigoma,Western,nearest site,3.3
+f9d88801f7fa-134,Kigoma,Western,nearest site,16.4
+f9d88801f7fa-135,Kigoma,Western,nearest site,29.1
+f9d88801f7fa-136,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-137,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-138,Kigoma,Western,nearest site,3.1
+f9d88801f7fa-139,Kigoma,Western,nearest site,3.1
+f9d88801f7fa-140,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-141,Kigoma,Western,nearest site,1.1
+f9d88801f7fa-142,Kigoma,Western,nearest site,3.1
+f9d88801f7fa-143,Kigoma,Western,nearest site,3.1
+f9d88801f7fa-144,Kigoma,Western,nearest site,3.5
+f9d88801f7fa-145,Kigoma,Western,nearest site,3.5
+f9d88801f7fa-146,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-147,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-148,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-149,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-150,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-151,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-152,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-153,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-154,Kigoma,Western,nearest site,1.6
+f9d88801f7fa-155,Kigoma,Western,nearest site,0.0
+f9d88801f7fa-156,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-157,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-158,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-159,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-160,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-161,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-162,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-163,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-164,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-165,Mwanza,Lake,nearest site,0.0
+f9d88801f7fa-166,Mara,Lake,nearest site,32.3
+f9d88801f7fa-167,Mara,Lake,nearest site,5.6
+f9d88801f7fa-168,Mara,Lake,nearest site,20.0
+f9d88801f7fa-169,Mara,Lake,nearest site,7.5
+f9d88801f7fa-170,Mara,Lake,nearest site,32.3
+f9d88801f7fa-171,Mara,Lake,nearest site,19.0
+f9d88801f7fa-172,Mara,Lake,nearest site,32.3
+f9d88801f7fa-173,Mara,Lake,nearest site,20.0
+f9d88801f7fa-174,Mara,Lake,nearest site,20.0
+f9d88801f7fa-175,Mara,Lake,nearest site,32.3
+f9d88801f7fa-176,Simiyu,Western,nearest site,6.5
+f9d88801f7fa-177,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-178,Simiyu,Western,nearest site,9.0
+f9d88801f7fa-179,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-180,Simiyu,Western,nearest site,1.1
+f9d88801f7fa-181,Simiyu,Western,nearest site,1.6
+f9d88801f7fa-182,Simiyu,Western,nearest site,6.5
+f9d88801f7fa-183,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-184,Simiyu,Western,nearest site,9.0
+f9d88801f7fa-185,Simiyu,Western,nearest site,6.5
+f9d88801f7fa-186,Simiyu,Western,nearest site,8.7
+f9d88801f7fa-187,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-188,Simiyu,Western,nearest site,8.7
+f9d88801f7fa-189,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-190,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-191,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-192,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-193,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-194,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-195,Simiyu,Western,nearest site,0.0
+f9d88801f7fa-196,Simiyu,Western,nearest site,15.5
+f9d88801f7fa-197,Simiyu,Western,nearest site,1.1
+f9d88801f7fa-198,Simiyu,Western,nearest site,15.5
+f9d88801f7fa-199,Simiyu,Western,nearest site,1.6
+f9d88801f7fa-200,Simiyu,Western,nearest site,4.6
+f9d88801f7fa-201,Simiyu,Western,nearest site,4.6
+f9d88801f7fa-202,Simiyu,Western,nearest site,15.5
+f9d88801f7fa-203,Simiyu,Western,nearest site,1.6
+f9d88801f7fa-204,Simiyu,Western,nearest site,1.6
+f9d88801f7fa-205,Simiyu,Western,nearest site,1.6
+f9d88801f7fa-206,Geita,Lake,nearest site,17.6
+f9d88801f7fa-207,Geita,Lake,nearest site,17.6
+f9d88801f7fa-208,Geita,Lake,nearest site,17.6
+f9d88801f7fa-209,Geita,Lake,nearest site,17.6
+f9d88801f7fa-210,Geita,Lake,nearest site,17.6
+f9d88801f7fa-211,Geita,Lake,nearest site,17.6
+f9d88801f7fa-212,Geita,Lake,nearest site,17.6
+f9d88801f7fa-213,Geita,Lake,nearest site,4.0
+f9d88801f7fa-214,Geita,Lake,nearest site,17.6
+f9d88801f7fa-215,Geita,Lake,nearest site,17.6
+f9d88801f7fa-216,Geita,Lake,nearest site,0.0
+f9d88801f7fa-217,Geita,Lake,nearest site,0.0
+f9d88801f7fa-218,Geita,Lake,nearest site,0.0
+f9d88801f7fa-219,Geita,Lake,nearest site,0.0
+f9d88801f7fa-220,Geita,Lake,nearest site,0.0
+f9d88801f7fa-221,Geita,Lake,nearest site,0.0
+f9d88801f7fa-222,Geita,Lake,nearest site,1.1
+f9d88801f7fa-223,Geita,Lake,nearest site,0.0
+f9d88801f7fa-224,Geita,Lake,nearest site,0.0
+f9d88801f7fa-225,Geita,Lake,nearest site,0.0
+f9d88801f7fa-226,Shinyanga,Western,nearest site,0.0
+f9d88801f7fa-227,Shinyanga,Western,nearest site,13.0
+f9d88801f7fa-228,Shinyanga,Western,nearest site,1.1
+f9d88801f7fa-229,Shinyanga,Western,nearest site,2.5
+f9d88801f7fa-230,Shinyanga,Western,nearest site,0.0
+f9d88801f7fa-231,Shinyanga,Western,nearest site,13.0
+f9d88801f7fa-232,Shinyanga,Western,nearest site,13.0
+f9d88801f7fa-233,Shinyanga,Western,nearest site,13.0
+f9d88801f7fa-234,Shinyanga,Western,nearest site,13.0
+f9d88801f7fa-235,Shinyanga,Western,nearest site,13.0
+f9d88801f7fa-236,Dodoma,Central,nearest site,12.9
+f9d88801f7fa-237,Dodoma,Central,nearest site,12.9
+f9d88801f7fa-238,Dodoma,Central,nearest site,12.9
+f9d88801f7fa-239,Dodoma,Central,nearest site,12.9
+f9d88801f7fa-240,Dodoma,Central,nearest site,12.9
+f9d88801f7fa-241,Tabora,Central,nearest site,0.0
+f9d88801f7fa-242,Tabora,Central,nearest site,0.0
+f9d88801f7fa-243,Tabora,Central,nearest site,0.0
+f9d88801f7fa-244,Tabora,Central,nearest site,0.0
+f9d88801f7fa-245,Tabora,Central,nearest site,0.0
+f9d88801f7fa-246,Tabora,Central,nearest site,0.0
+f9d88801f7fa-247,Tabora,Central,nearest site,0.0
+f9d88801f7fa-248,Tabora,Central,nearest site,0.0
+f9d88801f7fa-249,Tabora,Central,nearest site,1.1
+f9d88801f7fa-250,Tabora,Central,nearest site,0.0
+f9d88801f7fa-251,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-252,Mtwara,Southern,nearest site,2.5
+f9d88801f7fa-253,Mtwara,Southern,nearest site,2.5
+f9d88801f7fa-254,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-255,Mtwara,Southern,nearest site,2.5
+f9d88801f7fa-256,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-257,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-258,Mtwara,Southern,nearest site,2.5
+f9d88801f7fa-259,Mtwara,Southern,nearest site,2.5
+f9d88801f7fa-260,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-261,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-262,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-263,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-264,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-265,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-266,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-267,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-268,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-269,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-270,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-271,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-272,Mtwara,Southern,nearest site,3.5
+f9d88801f7fa-273,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-274,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-275,Mtwara,Southern,nearest site,3.5
+f9d88801f7fa-276,Mtwara,Southern,nearest site,10.4
+f9d88801f7fa-277,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-278,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-279,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-280,Mtwara,Southern,nearest site,1.6
+f9d88801f7fa-281,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-282,Mtwara,Southern,nearest site,5.5
+f9d88801f7fa-283,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-284,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-285,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-286,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-287,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-288,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-289,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-290,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-291,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-292,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-293,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-294,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-295,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-296,Mtwara,Southern,nearest site,5.5
+f9d88801f7fa-297,Mtwara,Southern,nearest site,2.2
+f9d88801f7fa-298,Mtwara,Southern,nearest site,1.6
+f9d88801f7fa-299,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-300,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-301,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-302,Ruvuma,Southern,nearest site,2.2
+f9d88801f7fa-303,Ruvuma,Southern,nearest site,2.2
+f9d88801f7fa-304,Ruvuma,Southern,nearest site,2.2
+f9d88801f7fa-305,Ruvuma,Southern,nearest site,2.2
+f9d88801f7fa-306,Ruvuma,Southern,nearest site,2.2
+f9d88801f7fa-307,Ruvuma,Southern,nearest site,29.2
+f9d88801f7fa-308,Ruvuma,Southern,nearest site,35.2
+f9d88801f7fa-309,Ruvuma,Southern,nearest site,35.2
+f9d88801f7fa-310,Ruvuma,Southern,nearest site,30.3
+f9d88801f7fa-311,Ruvuma,Southern,nearest site,35.2
+f9d88801f7fa-312,Ruvuma,Southern,nearest site,131.8
+f9d88801f7fa-313,Ruvuma,Southern,nearest site,126.7
+f9d88801f7fa-314,Ruvuma,Southern,nearest site,131.8
+f9d88801f7fa-315,Ruvuma,Southern,nearest site,127.3
+f9d88801f7fa-316,Ruvuma,Southern,nearest site,127.3
+f9d88801f7fa-317,Ruvuma,Southern,nearest site,127.3
+f9d88801f7fa-318,Ruvuma,Southern,nearest site,133.1
+f9d88801f7fa-319,Ruvuma,Southern,nearest site,128.2
+f9d88801f7fa-320,Ruvuma,Southern,nearest site,127.3
+f9d88801f7fa-321,Ruvuma,Southern,nearest site,125.1
+f9d88801f7fa-322,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-323,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-324,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-325,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-326,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-327,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-328,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-329,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-330,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-331,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-332,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-333,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-334,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-335,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-336,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-337,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-338,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-339,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-340,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-341,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-342,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-343,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-344,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-345,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-346,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-347,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-348,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-349,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-350,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-351,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-352,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-353,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-354,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-355,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-356,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-357,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-358,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-359,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-360,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-361,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-362,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-363,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-364,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-365,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-366,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-367,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-368,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-369,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-370,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-371,Songwe,Southern highlands,nearest site,3.5
+f9d88801f7fa-372,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-373,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-374,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-375,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-376,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-377,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-378,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-379,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-380,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-381,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-382,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-383,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-384,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-385,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-386,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-388,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-389,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-390,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-391,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-392,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-393,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-394,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-395,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-396,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-397,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-398,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-399,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-400,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-401,Songwe,Southern highlands,nearest site,2.2
+f9d88801f7fa-402,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-403,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-404,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-405,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-406,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-407,Songwe,Southern highlands,nearest site,1.1
+f9d88801f7fa-408,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-409,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-410,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-411,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-412,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-413,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-414,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-415,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-416,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-417,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-418,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-419,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-420,Songwe,Southern highlands,nearest site,6.7
+f9d88801f7fa-421,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-422,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-423,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-424,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-425,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-426,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-427,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-428,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-429,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-430,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-431,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-432,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-433,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-434,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-435,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-436,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-437,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-438,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-439,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-440,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-441,Songwe,Southern highlands,nearest site,0.0
+f9d88801f7fa-442,Iringa,Southern highlands,nearest site,3.5
+f9d88801f7fa-443,Iringa,Southern highlands,nearest site,3.1
+f9d88801f7fa-444,Iringa,Southern highlands,nearest site,3.1
+f9d88801f7fa-445,Iringa,Southern highlands,nearest site,3.1
+f9d88801f7fa-446,Iringa,Southern highlands,nearest site,3.5
+f9d88801f7fa-447,Iringa,Southern highlands,nearest site,2.5
+f9d88801f7fa-448,Iringa,Southern highlands,nearest site,2.5
+f9d88801f7fa-449,Iringa,Southern highlands,nearest site,3.3
+f9d88801f7fa-450,Iringa,Southern highlands,nearest site,3.5
+f9d88801f7fa-451,Iringa,Southern highlands,nearest site,3.5
+f9d88801f7fa-452,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-453,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-454,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-455,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-456,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-457,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-458,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-459,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-460,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-461,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-462,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-463,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-464,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-465,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-466,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-467,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-468,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-469,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-470,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-471,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-472,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-473,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-474,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-475,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-476,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-477,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-478,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-479,Dodoma,Central,nearest site,11.4
+f9d88801f7fa-480,Dodoma,Central,nearest site,13.4
+f9d88801f7fa-481,Dodoma,Central,nearest site,13.4
+f9d88801f7fa-482,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-483,Dodoma,Central,nearest site,13.0
+f9d88801f7fa-484,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-485,Dodoma,Central,nearest site,13.0
+f9d88801f7fa-486,Dodoma,Central,nearest site,14.4
+f9d88801f7fa-487,Dodoma,Central,nearest site,3.1
+f9d88801f7fa-488,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-489,Dodoma,Central,nearest site,3.5
+f9d88801f7fa-490,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-491,Dodoma,Central,nearest site,3.5
+f9d88801f7fa-492,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-493,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-494,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-495,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-496,Dodoma,Central,nearest site,4.6
+f9d88801f7fa-497,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-498,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-499,Dodoma,Central,nearest site,2.2
+f9d88801f7fa-500,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-501,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-502,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-503,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-504,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-505,Dodoma,Central,nearest site,2.5
+f9d88801f7fa-506,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-507,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-508,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-509,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-510,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-511,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-512,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-513,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-514,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-515,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-516,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-517,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-518,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-519,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-520,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-521,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-522,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-523,Dodoma,Central,nearest site,1.6
+f9d88801f7fa-524,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-525,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-526,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-527,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-528,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-529,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-530,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-531,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-532,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-533,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-534,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-535,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-536,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-537,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-538,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-539,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-540,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-541,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-542,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-543,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-544,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-545,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-546,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-547,Morogoro,Eastern,nearest site,1.6
+f9d88801f7fa-548,Dodoma,Central,nearest site,1.1
+f9d88801f7fa-549,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-550,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-551,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-552,Dodoma,Central,nearest site,0.0
+f9d88801f7fa-553,Dar es Salaam,Eastern,nearest site,1.1
+f9d88801f7fa-554,Dar es Salaam,Eastern,nearest site,0.0
+f9d88801f7fa-555,Dar es Salaam,Eastern,nearest site,0.0
+f9d88801f7fa-556,Dar es Salaam,Eastern,nearest site,1.1
+f9d88801f7fa-557,Dar es Salaam,Eastern,nearest site,0.0
+f9d88801f7fa-558,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-559,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-560,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-561,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-562,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-563,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-564,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-565,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-566,Lindi,Southern,nearest site,1.1
+f9d88801f7fa-567,Lindi,Southern,nearest site,0.0
+f9d88801f7fa-568,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-569,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-570,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-571,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-572,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-573,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-574,Mtwara,Southern,nearest site,1.6
+f9d88801f7fa-575,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-576,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-577,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-578,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-579,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-580,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-581,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-582,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-583,Mtwara,Southern,nearest site,1.6
+f9d88801f7fa-584,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-585,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-586,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-587,Mtwara,Southern,nearest site,1.1
+f9d88801f7fa-588,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-589,Mtwara,Southern,nearest site,1.6
+f9d88801f7fa-590,Mtwara,Southern,nearest site,1.6
+f9d88801f7fa-591,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-592,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-593,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-594,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-595,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-596,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-597,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-598,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-599,Mtwara,Southern,nearest site,0.0
+f9d88801f7fa-600,Mtwara,Southern,nearest site,0.0

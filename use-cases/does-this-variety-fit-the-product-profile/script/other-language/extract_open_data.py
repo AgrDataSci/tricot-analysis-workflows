@@ -1,11 +1,12 @@
-"""Extract the farmer rankings of the two latest TARI groundnut trials from
+"""Extract the farmer rankings of the five TARI groundnut trials from
 tricot-data into one long CSV, so the R scripts and tests need no JSON reader.
 
     python3 script/other-language/extract_open_data.py /path/to/tricot-data
 """
 import csv, json, sys
 TD = sys.argv[1]
-TRIALS = {"f9d88801f7fa": "2023-24", "c3c46a31b5cb": "2024-25"}
+TRIALS = {"b22faa486952": "2021", "6cb1e0412309": "2021-22", "7525d0c24f31": "2022-23",
+          "f9d88801f7fa": "2023-24", "c3c46a31b5cb": "2024-25"}
 with open("data/groundnut-tza-rankings.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["season", "site_id", "trait", "moment_days", "genotype", "rank"])

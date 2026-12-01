@@ -19,7 +19,7 @@ Use it at the end of a tricot analysis, when the question moves from rankings to
 | rankings | one row per site, genotype and trait, with `site_id`, `season`, `trait`, `moment_days`, `genotype` and `rank` (1 is best) |
 | profile | one row per profile trait, with `tpp_id`, `tpp_trait` and `requirement` as in GloMIP |
 | trait map | one row per farmer trait and profile trait, `tricot_trait` and `tpp_trait` |
-| environment | optional, one row per site with the covariates for the tree |
+| environment | optional, one row per site with the covariates for the tree, such as zone or climate |
 
 Name the check. Use the most recent overall-type question as overall preference, as the [ranking decision record](../../decisions/ranking.md) asks.
 
@@ -27,26 +27,29 @@ Name the check. Use the most recent overall-type question as overall preference,
 
 1. **Beat the check.** Plackett-Luce on overall preference, `gosset::reliability()` against the check, per season and pooled.
 2. **What drives choice.** Kendall tau between each trait ranking and the overall ranking of the same farmer, `gosset::kendallTau()`.
-3. **Does it hold.** A Plackett-Luce tree on season and climate (`PlackettLuce::pltree`), plus the same model fitted in prespecified groups.
+3. **Does it hold.** A Plackett-Luce tree on season and agroecological zone (`PlackettLuce::pltree`), plus the same model fitted in prespecified groups.
 4. **Gate and index.** Reliability per trait, a gate on essential traits and two indices, one weighted by the profile and one by the farmers. See the decision record.
 
 ## Worked example on open data
 
-Groundnut in Tanzania, the two latest TARI trials in tricot-data (2023-24, `f9d88801f7fa`, and 2024-25, `c3c46a31b5cb`, CC0, tricot-data commit 06ffdbd). Overall preference from 306 and 240 farmers. Check Mnanje 2009, the commercial check grown in every TARI trial since 2021. Profiles TPP00413 (early, tan, low altitude), TPP00414 (medium, red, mid altitude) and TPP00420 (medium, tan, mid altitude) of the ESA groundnut breeding team, led by Happy Daudi, retrieved from GloMIP on 2026-12-01. Rainfall (CHIRPS v3) and mean maximum temperature (CHIRTS-ERA5) from planting to day 120 for 534 farms, from the maniva environmental data server. Run with `script/other-language/groundnut_tanzania.py` on 2026-12-01. Outputs in `output/groundnut-tanzania/`.
+Groundnut in Tanzania, the five TARI trials in tricot-data (2021 `b22faa486952`, 2021-22 `6cb1e0412309`, 2022-23 `7525d0c24f31`, 2023-24 `f9d88801f7fa`, 2024-25 `c3c46a31b5cb`, CC0, tricot-data commit 06ffdbd). Overall preference from 1,186 farmers (137, 153, 350, 306 and 240). Check Mnanje 2009, the commercial check grown in every season. Agroecological zones as TARI groups regions (`data/tz-regions-zones.csv`). Profiles TPP00413 (early, tan, low altitude), TPP00414 (medium, red, mid altitude) and TPP00420 (medium, tan, mid altitude) of the ESA groundnut breeding team, led by Happy Daudi, retrieved from GloMIP on 2026-12-01. Run with `script/other-language/groundnut_tanzania.py` on 2026-12-01. Outputs in `output/groundnut-tanzania/`.
 
-**Beat the check.** Naliendele 2016, released to replace Mnanje 2009, is preferred over it with probability 0.61 (SE 0.06) pooled, 0.59 in 2023-24 and 0.64 in 2024-25. TARIKA 2, tested in 2024-25 only, reaches 0.61 (SE 0.09) there. Tanzanut 2016, released to replace Mangaka 2009, is level with Mnanje 2009 (0.50) and with Mangaka 2009 (0.51). Most ICGV-SM and ICGIL lines sit between 0.34 and 0.45, and ICGV-SM 16618 is level with the check (0.50).
+**Regions and zones.** Only 2024-25 records the region. Earlier sites take the region of the nearest site with a recorded region in the Tanzanian trials of tricot-data (`script/other-language/assign_regions.py`). Half of them lie within 1.1 km of that site and 84% within 10 km; 45 farmers with an overall ranking lie more than 25 km away. Central (Dodoma, Tabora, 318 farmers), Southern highlands (Songwe, Katavi, Iringa, 340), Southern (Mtwara, Ruvuma, Lindi, 283) and Western (Kigoma, Shinyanga, Simiyu, 146) each hold farmers from all five seasons. Lake (74) and Eastern (17) are too small to analyse alone.
 
-**What drives choice.** Grain colour (tau 0.62), marketability (0.60) and grain size (0.54) lead, then yield (0.43). Disease resistance (0.09) and vigour (0.11) barely relate to overall preference. This agrees with Daudi et al. (2026), who found seed colour and kernel size drove preference.
+**Beat the check.** Of the 29 entries that at least 50 farmers ranked, two clearly beat Mnanje 2009 over five seasons: TARIKA 2, released in July 2025 (0.62, SE 0.06, 58 farmers in 2021 and 2024-25), and Naliendele 2016, released to replace Mnanje 2009 (0.58, SE 0.05, 128 farmers in three seasons). Tanzanut 2016, released to replace Mangaka 2009, is level with Mnanje 2009 (0.52) and with Mangaka 2009 (0.52 against it). Fourteen entries are clearly below the check.
 
-**Does it hold.** Naliendele 2016 ranks first in both seasons, so its worst regret across seasons is zero. Its advantage is larger at cooler farms (0.67 against 0.52 at warmer farms, split at the median of 29.9 C) and at drier farms (0.63 against 0.56). Rankings of the shared entries agree moderately between groups (Kendall tau of worths 0.49 between seasons, 0.39 between rainfall halves, 0.24 between temperature halves). Whether any of these differences passes the tree test is in `output/groundnut-tanzania-R/tree.txt` from the R script.
+**What drives choice.** Grain colour (tau 0.69), marketability (0.66) and grain size (0.62) lead, then yield (0.46). Disease resistance (0.13) and vigour (0.12) barely relate to overall preference. This agrees with Daudi et al. (2026), who found seed colour and kernel size drove preference.
 
-**Gate and index.** For the traits farmers ranked, the three profiles ask the same: yield and disease resistance are Essential: Improve, drought tolerance, maturity, kernel size, colour and shelling Essential: Maintain, haulm yield, oil content and vigour Nice to Have. They differ on seed colour, duration and altitude, which the rankings do not record. No new entry passes the full gate against Mnanje 2009. Most fail on kernel size. Naliendele 2016 fails on drought tolerance (0.33, SE 0.08, 2024-25 only) and maturity (0.43), and leads the farmer-weighted index (0.54). Profile weights put disease resistance first (0.16), farmers put it last (0.03), and farmers put colour and grain size first (0.18 and 0.15) where the profile gives them 0.11.
+**Does it hold across zones.** No. In the Southern zone nothing beats Mnanje 2009: Naliendele 2016 is at 0.30 (SE 0.09), Tanzanut 2016 at 0.32 and TARIKA 2 at 0.47. In the Central zone every release beats it: TARIKA 2 0.88 (SE 0.06), TARIKA 1 0.72, Tanzanut 2016 0.68, Naliendele 2016 0.66. In the Southern highlands Naliendele 2016 holds (0.66, SE 0.09) while TARIKA 1 and 2 fall below 0.45. The Western zone is too uncertain to call (SE 0.13 to 0.14). Whether the zone split passes the tree test is in `output/groundnut-tanzania-R/tree.txt` from the R script.
+
+**Gate and index.** For the traits farmers ranked, the three profiles ask the same: yield and disease resistance are Essential: Improve, drought tolerance, maturity, kernel size, colour and shelling Essential: Maintain, haulm yield, oil content and vigour Nice to Have. They differ on seed colour, duration and altitude, which the rankings do not record. No entry passes the full gate against Mnanje 2009. 44 fail, 36 of them on kernel size, and 11 have too few farmers for a verdict. Naliendele 2016 fails on maturity alone (0.43), which may mean it matures later than farmers like, and leads the released varieties on the farmer-weighted index (0.53). Profile weights put disease resistance first (0.16), farmers put it near last (0.03), and farmers put colour and grain size first (0.18 and 0.16) where the profile gives them 0.11.
 
 ## What the results cannot support
 
 - A ranking says whether farmers prefer an entry to the check, not whether it meets the 100 or 120 day maturity or the 100-seed weight of a profile. Those need station data.
-- Drought tolerance was ranked in one season by 136 farmers who also ranked overall preference. A gate on it is provisional.
-- Temperature from planting to day 120 stands in for altitude, which defines the segments. It is an inference, not a measurement of altitude.
+- Zones before 2024-25 are assigned from the nearest recorded site, not recorded. Sites near a zone boundary may sit in the wrong zone.
+- A zone difference is between places, not a test of why they differ. The check itself does best in the Southern zone, so reliabilities there are low for every entry.
+- Altitude, which defines the segments, is not in the data.
 - Seed colour of the entries is not in tricot-data, so entries cannot be assigned to the red or tan segment here.
 - Rankings do not establish adoption or market share.
 

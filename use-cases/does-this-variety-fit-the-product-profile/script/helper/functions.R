@@ -44,10 +44,11 @@ trait_reliability = function(m, ref, npseudo = 0.5) {
   R = as_rankings(m)
   mod = PlackettLuce::PlackettLuce(R, npseudo = npseudo)
   rel = gosset::reliability(mod, ref = ref)
+  n = colSums(m > 0)
   data.frame(genotype = rel$item,
              reliability = rel$reliability,
              se = rel$reliabilitySE,
-             n = nrow(m),
+             n = unname(n[rel$item]),
              stringsAsFactors = FALSE)
 }
 
@@ -113,18 +114,27 @@ profile_weights = function(tpp, tmap, kendall,
 # it below the check. Nice-to-have traits never gate. The index is the
 # weighted mean reliability over the traits the genotype was ranked for, so
 # 0.5 means as good as the check. k = 1 is lenient on purpose. Raise it to
-# 1.96 to fail only clear losers.
-profile_gate = function(rel, weights, k = 1) {
+# 1.96 to fail only clear losers. An entry that fewer than n_min farmers
+# ranked for an essential trait gets no pass: with 20 farmers the interval
+# is too wide to fail anyone, so "insufficient data" says that the gate could
+# not see it.
+profile_gate = function(rel, weights, k = 1, n_min = 50) {
   out = lapply(split(weights, weights$tpp_id), function(w) {
     genos = sort(unique(rel$genotype))
     do.call(rbind, lapply(genos, function(g) {
       r = rel[rel$genotype == g & rel$trait %in% w$tricot_trait, ]
       r = merge(r, w, by.x = "trait", by.y = "tricot_trait")
-      fails = r$trait[grepl("^Essential", r$requirement) &
-                        r$reliability + k * r$se < 0.5]
+      ess = grepl("^Essential", r$requirement)
+      fails = r$trait[ess & r$reliability + k * r$se < 0.5]
+      thin = r$trait[ess & r$n < n_min]
+      missing = setdiff(w$tricot_trait[grepl("^Essential", w$requirement)], r$trait)
+      verdict = if (length(fails) > 0) "fails" else
+        if (length(thin) > 0 || length(missing) > 0) "insufficient data" else "passes"
       data.frame(tpp_id = w$tpp_id[1], genotype = g,
                  passes = length(fails) == 0,
+                 verdict = verdict,
                  fails = paste(sort(fails), collapse = ";"),
+                 thin = paste(sort(thin), collapse = ";"),
                  index_profile = sum(r$w_profile * r$reliability) / sum(r$w_profile),
                  index_farmer = sum(r$w_farmer * r$reliability) / sum(r$w_farmer),
                  stringsAsFactors = FALSE)
