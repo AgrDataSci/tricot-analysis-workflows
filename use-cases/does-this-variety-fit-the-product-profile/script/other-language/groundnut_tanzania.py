@@ -268,7 +268,7 @@ for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
 ax.axvline(0.5, color="#4d4d4d", lw=1)
 ax.set_yticks(range(len(g1))); ax.set_yticklabels(g1.genotype)
 ax.set_xlabel(f"Selection index (0.5 = {CHECK})")
-ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.4, -0.11), ncol=2, fontsize=11)
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.35, -0.1), ncol=1, fontsize=11)
 ax.set_xticks([0.40, 0.45, 0.50, 0.55])
 fig.tight_layout(); fig.savefig(f"{OUT}/index.png", dpi=200); plt.close(fig)
 
