@@ -1,0 +1,16 @@
+trait,kendall_tau,n
+grain_color,0.62,521
+marketability,0.603,527
+grain_size,0.543,531
+yield_rank,0.427,542
+haulm_yield,0.394,536
+pod_yield_rank,0.39,537
+oil_content,0.313,527
+maturity,0.264,513
+drought_tolerance,0.206,136
+harvest_labour,0.201,492
+shelling,0.17,511
+vigor,0.105,503
+disease_resistance,0.094,212
+germination,0.058,502
+flowering,0.057,471
