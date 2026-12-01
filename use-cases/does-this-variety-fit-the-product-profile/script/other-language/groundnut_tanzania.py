@@ -262,7 +262,7 @@ fig, ax = plt.subplots(figsize=(7, 7.6))
 ax.scatter(g1.index_profile, range(len(g1)), marker="s", s=40, color=SET1[3], label="Profile weights", zorder=3)
 ax.scatter(g1.index_farmer, range(len(g1)), marker="o", s=45,
            color=[{"passes": RDBU["pos"], "fails": RDBU["neg"]}.get(v, "#bababa") for v in g1.verdict],
-           label="Farmer weights (blue passes, red fails, grey too few farmers)", zorder=3)
+           label="Farmer weights (blue no flag, red flagged, grey too few farmers)", zorder=3)
 for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
     ax.plot([a, b], [i, i], color="#bababa", lw=1, zorder=1)
 ax.axvline(0.5, color="#4d4d4d", lw=1)
