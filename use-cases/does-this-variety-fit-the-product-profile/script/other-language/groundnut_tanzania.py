@@ -228,7 +228,7 @@ def relplot(df, fname, title=None):
     ax.set_yticks(range(len(df))); ax.set_yticklabels(df.genotype)
     ax.set_xlabel(f"Probability of being preferred over {CHECK}")
     if title: ax.set_title(title, loc="left", fontsize=11)
-    fig.tight_layout(); fig.savefig(fname, dpi=200); plt.close(fig)
+    fig.tight_layout(); fig.savefig(fname, dpi=300); plt.close(fig)
 
 n_ov = collections.Counter(g for o in ov.values() for g in o)
 relplot(rel[(rel.season == "pooled") & (rel.genotype != CHECK) & rel.genotype.map(lambda g: n_ov[g] >= 50)],
@@ -238,7 +238,7 @@ fig, ax = plt.subplots(figsize=(7, 6))
 k = kt.sort_values("kendall_tau")
 ax.barh(k.trait.str.replace("_", " "), k.kendall_tau, color=SET1[1], height=0.65)
 ax.set_xlabel("Kendall tau with overall preference")
-fig.tight_layout(); fig.savefig(f"{OUT}/kendall-tau.png", dpi=200); plt.close(fig)
+fig.tight_layout(); fig.savefig(f"{OUT}/kendall-tau.png", dpi=300); plt.close(fig)
 
 # reliability by zone for the released varieties and the leading new entries
 show = ["Naliendele 2016", "TARIKA 2", "Tanzanut 2016", "Mangaka 2009", "TARIKA 1"]
@@ -254,7 +254,7 @@ ax.axvline(0.5, color="#4d4d4d", lw=1.5)
 ax.set_yticks(range(len(show))); ax.set_yticklabels(show); ax.invert_yaxis()
 ax.set_xlabel(f"Probability of being preferred over {CHECK}")
 ax.legend(frameon=False, loc="center left", bbox_to_anchor=(1, 0.5))
-fig.tight_layout(); fig.savefig(f"{OUT}/zones.png", dpi=200); plt.close(fig)
+fig.tight_layout(); fig.savefig(f"{OUT}/zones.png", dpi=300); plt.close(fig)
 
 n_ov = collections.Counter(g for o in ov.values() for g in o)
 g1 = gate[(gate.tpp_id == "TPP00420") & gate.genotype.map(lambda g: n_ov[g] >= N_MIN)].sort_values("index_farmer")
@@ -270,6 +270,6 @@ ax.set_yticks(range(len(g1))); ax.set_yticklabels(g1.genotype)
 ax.set_xlabel(f"Selection index (0.5 = {CHECK})")
 ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.35, -0.1), ncol=1, fontsize=11)
 ax.set_xticks([0.40, 0.45, 0.50, 0.55])
-fig.tight_layout(); fig.savefig(f"{OUT}/index.png", dpi=200); plt.close(fig)
+fig.tight_layout(); fig.savefig(f"{OUT}/index.png", dpi=300); plt.close(fig)
 
 print(json.dumps({**res, "climate": clim}, indent=1, default=float))
