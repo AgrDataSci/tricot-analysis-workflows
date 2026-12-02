@@ -1,0 +1,97 @@
+tpp_id,market_segment,segment_description,trait_type,tpp_trait,requirement,desired_score,economic_weight
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Biotic - Disease,Rust resistance,Essential: Maintain,Lower than 4,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Visual,Kernel/seed/grain color,Essential: Maintain,Equal to Tan,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Visual,Blanchability,Essential: Maintain,Lower than or equal to 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Biotic - Disease,Late Leaf spot resistance,Essential: Improve,Lower than 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Biotic - Disease,Early Leaf Spot Resistance,Essential: Improve,Lower than 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Biotic - Disease,Rosette disease resistance,Essential: Improve,Lower than 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Morphological,Growth habit,Essential: Maintain,Lower than or equal to 2,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Morphological,Number of seeds/pod,Essential: Maintain,Higher than or equal to 2,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Phenological,Uniformity in maturity,Essential: Maintain,Lower than or equal to 2,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Morphological,Number of seeds/plant,Essential: Maintain,Higher than 40,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Morphological,Number of pods/plant,Essential: Maintain,Higher than 20,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Phenological,Maturity period,Essential: Maintain,Lower than 100,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Agronomic,Shelling Percentage,Essential: Maintain,Higher than or equal to 65,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Other,Genetic Purity,Essential: Maintain,Higher than or equal to 98,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Butter yield,Essential: Maintain,Higher than or equal to 60,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Agronomic,Haulm yield,Nice to Have,Percentage above check 5,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Flavour,Nice to Have,Lower than or equal to 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Iron,Nice to Have,Higher than 50,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Zinc Content,Nice to Have,Higher than 50,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Morphological,Ease of shelling by hand,Essential: Maintain,Lower than or equal to 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Protein Content,Essential: Maintain,Higher than 20,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Visual,Kernel/seed/grain size,Essential: Maintain,Higher than or equal to small/medium,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Oil content,Nice to Have,Within range (... to...) 40,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,100 seed weight,Essential: Maintain,Higher than or equal to 30,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Abiotic,Drought tolerance,Essential: Maintain,Percentage above check 10,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Physiological,Stay-Green,Essential: Maintain,Lower than or equal to 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Physiological,Seed dormancy,Essential: Maintain,Lower than or equal to 2 weeks,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Morphological,Plant Vigor,Nice to Have,Lower than 2,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Oleic acid,Nice to Have,Higher than 70,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Agronomic,Yield,Essential: Improve,Percentage above check 5,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Quality - Analytical,Flour Content,Nice to Have,Lower than or equal to 3,0
+TPP00413,Groundnut EAF MS00388,Food; Food Processing | Tan | Low Altitude | Rainfed | Early,Biotic - Disease,Aflatoxin content,Nice to Have,Lower than 10,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Biotic - Disease,Aflatoxin content,Essential: Maintain,Lower than 10,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Agronomic,Yield,Essential: Improve,Percentage above check 5,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Agronomic,Shelling Percentage,Essential: Maintain,Higher than or equal to 65,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Phenological,Maturity period,Essential: Maintain,Within range (... to...) 100 to 120,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Morphological,Number of pods/plant,Essential: Maintain,Higher than 20,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Morphological,Number of seeds/plant,Essential: Maintain,Higher than 40,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Phenological,Uniformity in maturity,Essential: Maintain,Lower than 2,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Morphological,Number of seeds/pod,Essential: Maintain,Higher than or equal to 2,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Morphological,Growth habit,Essential: Maintain,Lower than or equal to 3,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Biotic - Disease,Rosette disease resistance,Essential: Improve,Lower than or equal to 3,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Biotic - Disease,Early Leaf Spot Resistance,Essential: Improve,Lower than or equal to 4,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Biotic - Disease,Late Leaf spot resistance,Essential: Improve,Lower than or equal to 4,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Biotic - Disease,Rust resistance,Nice to Have,Lower than or equal to 4,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Visual,Kernel/seed/grain color,Essential: Maintain,Equal to Red,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Other,Genetic Purity,Essential: Maintain,Higher than or equal to 98,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Flour Content,Nice to Have,Lower than 3,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Butter yield,Essential: Maintain,Higher than 50,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Agronomic,Haulm yield,Nice to Have,Percentage above check 5,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Oleic acid,Nice to Have,Higher than 70,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Morphological,Plant Vigor,Nice to Have,Lower than 2,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Physiological,Seed dormancy,Essential: Maintain,Equal to 2 weeks,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Physiological,Stay-Green,Essential: Maintain,Lower than 3,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Abiotic,Drought tolerance,Essential: Maintain,Percentage above check 10,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,100 seed weight,Essential: Maintain,Higher than 50,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Oil content,Nice to Have,Lower than or equal to 45,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Visual,Kernel/seed/grain size,Essential: Maintain,Equal to medium to large,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Protein Content,Essential: Maintain,Higher than 20,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Morphological,Ease of shelling by hand,Essential: Maintain,Lower than 3,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Zinc Content,Nice to Have,Higher than 50,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Iron,Nice to Have,Higher than 50,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Analytical,Flavour,Essential: Maintain,Lower than or equal to 3,0
+TPP00414,Groundnut EAF MS00390,Food; Food Processing; Confectionery Flour Snacks | Red | Mid Altitude | Rainfed | Mid,Quality - Visual,Blanchability,Essential: Maintain,Lower than or equal to 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Visual,Grain Size,Essential: Maintain,Equal to medium to large,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Flour Content,Nice to Have,Lower than 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Agronomic,Yield,Essential: Improve,Percentage above check 5,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Biotic - Disease,Aflatoxin content,Essential: Improve,Lower than 10,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Morphological,Number of pods/plant,Essential: Maintain,Higher than 20,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Morphological,Number of seeds/plant,Essential: Maintain,Higher than 40,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Phenological,Uniformity in maturity,Nice to Have,Lower than or equal to 2,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Morphological,Number of seeds/pod,Essential: Maintain,Higher than or equal to 2,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Morphological,Growth habit,Essential: Maintain,Lower than or equal to 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Biotic - Disease,Rosette disease resistance,Essential: Improve,Lower than 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Biotic - Disease,Early Leaf Spot Resistance,Essential: Improve,Lower than or equal to 4,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Biotic - Disease,Late Leaf spot resistance,Essential: Improve,Lower than or equal to 4,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Visual,Blanchability,Essential: Maintain,Lower than or equal to 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Flavour,Nice to Have,Lower than or equal to 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Agronomic,Shelling Percentage,Essential: Maintain,Higher than or equal to 65,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Visual,Kernel/seed/grain color,Essential: Maintain,Equal to Tan,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Other,Genetic Purity,Essential: Maintain,Higher than or equal to 98,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Agronomic,Haulm yield,Nice to Have,Percentage above check 5,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Oleic acid,Nice to Have,Higher than 70,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Morphological,Plant Vigor,Nice to Have,Lower than 2,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Physiological,Seed dormancy,Essential: Maintain,Equal to 2 weeks,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Physiological,Stay-Green,Essential: Maintain,Lower than or equal to 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Abiotic,Drought tolerance,Essential: Maintain,Percentage above check 10,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,100 seed weight,Essential: Maintain,Higher than 55,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Phenological,Maturity period,Essential: Maintain,Within range (... to...) 100 to 120,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Oil content,Nice to Have,Lower than or equal to 45,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Protein Content,Essential: Maintain,Higher than 20,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Morphological,Ease of shelling by hand,Essential: Maintain,Lower than 3,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Zinc Content,Nice to Have,Higher than 50,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Iron,Nice to Have,Higher than 50,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Quality - Analytical,Butter yield,Essential: Maintain,Higher than 50,0
+TPP00420,Groundnut EAF MS00392,Food; Food Processing; Confectionery Flour Snacks | Tan | Mid Altitude | Rainfed | Mid,Biotic - Disease,Rust resistance,Essential: Maintain,Lower than or equal to 4,0
