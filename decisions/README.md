@@ -16,6 +16,7 @@ Select methods according to the scientific question, statistical defensibility a
 - [Consumer and concept testing](consumer-concept-testing.md)
 - [Data synthesis of heterogeneous trials](data-synthesis.md)
 - [Target product profiles](product-profile.md)
+- [Quality of measured yield and farmer rankings](data-quality.md)
 
 ## Source pointers
 

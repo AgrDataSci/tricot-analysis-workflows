@@ -19,6 +19,8 @@ This repository documents how researchers at Bioversity International and Wageni
 - Rankings alone do not establish adoption, market potential or causal effects of climate. State this when relevant.
 - Do not assume the column coded `overall` is the final overall preference. ClimMob allows one `overall` code per project, so later overall rankings carry other codes (`generalappreciation`, `generalpreference`). Use the most recent overall-type question as overall preference and state which one you used. Use `grownext` as overall preference only when none exists, and otherwise as a consistency check through Kendall tau (see `decisions/ranking.md`).
 - When metadata are missing (observer, instrument, scale, timing, units, phenology, planting dates), ask the user rather than assume.
+- A zero plot weight is a plot or a farm that was not harvested, never a yield of zero. The rank of a lost plot comes from the form, so drop its harvest rankings and analyse the two remaining plots as a pair. Never reverse a ranking or move a weight to make the two agree. See `decisions/data-quality.md`.
+- Select harvest data by trait and observer, not by one collection moment name. The same moment carries different names between seasons.
 - When the user asks for an analysis with their data or asks for the scripts, also deliver a reproducible project in the layout of template-repo-data-analysis. Follow "Deliver a reproducible project" in `SKILL.md`.
 - When no defensible answer exists, say so.
 - Never show illustrative or hypothetical numbers (example cluster profiles, effect sizes, worth estimates) as if they described the user's data. Describe what the analysis would produce, not invented values.
