@@ -38,6 +38,7 @@ Start from the user's question, not from a method name.
 | Which product concept do consumers prefer? | `use-cases/which-product-concept-do-consumers-prefer/` | `decisions/consumer-concept-testing.md` |
 | Can trials with different measurements and designs be combined into one analysis? | `use-cases/can-heterogeneous-trials-be-combined/` | `decisions/data-synthesis.md` |
 | Can farmer ratings (scores on a short scale) be analysed as rankings? | `use-cases/can-farmer-ratings-be-analysed-as-rankings/` | `decisions/data-synthesis.md` |
+| Are the measured yield and the farmer rankings of a trial reliable? What do zero weights, lost plots and rankings opposite to the scale mean, and did enumerators leave a bias? | none yet, decision record only | `decisions/data-quality.md` |
 
 When the question spans several rows, start with the ranking use case and add the others. When no row fits, say so, use the closest decision record as guidance, and label the approach as your own methodological inference.
 

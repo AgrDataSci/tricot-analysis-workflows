@@ -42,6 +42,7 @@ Start from your scientific question, not from a method name.
 | Which product concept do consumers prefer? | [which-product-concept-do-consumers-prefer](use-cases/which-product-concept-do-consumers-prefer/) | [consumer and concept testing](decisions/consumer-concept-testing.md) |
 | Can trials with different measurements and designs be combined into one analysis? | [can-heterogeneous-trials-be-combined](use-cases/can-heterogeneous-trials-be-combined/) | [data synthesis](decisions/data-synthesis.md) |
 | Can farmer ratings (scores on a short scale) be analysed as rankings? | [can-farmer-ratings-be-analysed-as-rankings](use-cases/can-farmer-ratings-be-analysed-as-rankings/) | [data synthesis](decisions/data-synthesis.md) |
+| Are the measured yield and the farmer rankings of a trial reliable? What do zero weights, lost plots and reversed rankings mean? (decision record only) | none yet | [quality of measured yield and farmer rankings](decisions/data-quality.md) |
 
 ## Structure
 
