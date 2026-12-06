@@ -1,6 +1,6 @@
 # Which product concept do consumers prefer?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [consumer and concept testing](../../decisions/consumer-concept-testing.md)
 **Derived from** [archive/rtbfoods-consumer-testing](../../archive/rtbfoods-consumer-testing/), [archive/maize-concept-testing](../../archive/maize-concept-testing/), [archive/mip-concept-testing](../../archive/mip-concept-testing/), [archive/etnam-farmer-ratings](../../archive/etnam-farmer-ratings/)
 
@@ -58,3 +58,19 @@ These are relative preferences among the concepts tested. Adoption and market po
 - `script/01-analysis.R` is the workflow. Open the `.Rproj` file and run it, or run `Rscript script/01-analysis.R` from this folder.
 - `script/helper/simulate-data.R` simulates the concept test.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-concept-test.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same attribute effects, standard errors, adequacy test, effects by group and predictions as R, to 1e-5 (the attribute model stops at its own convergence tolerance in both languages).
+- The attribute table is `data/concept-features.csv`. Read categorical attributes as pandas Categorical with the reference level first, as factor levels in R, so the coefficients carry the same names.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

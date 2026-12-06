@@ -59,3 +59,28 @@ test_that("predictions outside the tested levels are refused", {
   p = predict_concepts(mod, sim$features, new, "Concept A")
   expect_true(p$p_preferred_over_reference > 0 & p$p_preferred_over_reference < 1)
 })
+
+test_that("the committed reference matches the R workflow", {
+  # The Python translation is checked against these files. When the R
+  # functions or the simulation change, run Rscript tests/make-reference.R
+  # and commit the result.
+  ref_dir = file.path(usecase_root, "tests/reference")
+  plain = function(x) {
+    x = as.data.frame(x, stringsAsFactors = FALSE)
+    x[] = lapply(x, function(v) if (is.factor(v)) as.character(v) else v)
+    rownames(x) = NULL
+    x
+  }
+  inp = reference_inputs()
+  for (f in names(REF_DATA)) {
+    csv = utils::read.csv(file.path(usecase_root, "data", f), stringsAsFactors = FALSE)
+    expect_equal(csv, plain(inp[[REF_DATA[[f]]]][names(csv)]), label = f)
+  }
+  ref = reference_outputs(inp)
+  for (n in names(ref)) {
+    f = file.path(ref_dir, paste0(gsub("_", "-", n), ".csv"))
+    got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE)
+    expect_equal(got, plain(ref[[n]]), tolerance = 1e-6, ignore_attr = TRUE,
+                 label = f)
+  }
+})
