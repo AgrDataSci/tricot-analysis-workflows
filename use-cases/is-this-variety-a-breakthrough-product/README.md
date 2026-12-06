@@ -1,6 +1,6 @@
 # Is this variety a breakthrough product?
 
-**Status** tested-on-synthetic-data. The R tests and `script/01-analysis.R` pass in the continuous integration of the repository on synthetic data. The numbers on open data below come from the Python reference in `script/other-language/`, and the two were not compared number by number.
+**Status** tested-on-synthetic-data. The R tests and `script/01-analysis.R` pass in the continuous integration of the repository on synthetic data. The Python translation in `script/python/` matches R on the same data. The numbers on open data below come from the older Python reference run in `script/other-language/`, which was not compared with R number by number.
 **Decision record** [breakthrough products](../../decisions/breakthrough-product.md), a draft awaiting review
 **Domain leads to consult** Joost van Heerwaarden and Hugo Dorado-Betancourt (Wageningen University)
 **Derived from** Eskridge and Mumm (1992) for the decision rule and Dorado-Betancourt et al. (2026) for the two-step estimation. No archived script.
@@ -124,3 +124,20 @@ What this example shows, and what it does not.
 - `script/helper/simulate-data.R` simulates on-farm trials with a known breakthrough product.
 - `script/other-language/breakthrough.py` is the Python reference that was run. `run_checks.py` holds its checks and `example-beans-tanzania.py` the worked example.
 - `tests/` holds the R tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-on-farm-yield.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same trial contrasts, pooled gains, reliabilities, bootstrap interval, direct win shares, verdicts and preference as R, to 1e-6.
+- The bootstrap of farms takes NumPy draws by default, so its interval differs from R within sampling error. `breakthrough_table()` accepts the resampled farms (`draws`), and the parity test passes it the ones R drew.
+- `script/other-language/` holds an older Python reference run, written before the ports, that produced the numbers on open data in this README. It is not a checked translation.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

@@ -14,3 +14,6 @@ The R tests pass in the continuous integration of the repository. The same cases
 - Fewer than 30 plots gives "insufficient data".
 - A weaker check raises the gain.
 - The preferred variety is ranked above the check more often than not.
+- The committed reference in `reference/` and `../data/synthetic-on-farm-yield.csv` match the R workflow. Regenerate them with `Rscript tests/make-reference.R` after any change to the R functions.
+
+`test_python_parity.py` checks the Python translation in `script/python/` against that reference, run with `python3 -m pytest tests/test_python_parity.py`. Python gives the same trial contrasts, pooled gains, reliabilities, bootstrap interval, direct win shares, verdicts and preference as R, to 1e-6.
