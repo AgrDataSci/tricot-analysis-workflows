@@ -1,6 +1,6 @@
 # Does this variety fit the product profile?
 
-**Status** draft. The R scripts and tests run in the continuous integration of the repository. The numbers on open data below come from the Python reference in `script/other-language/`. `tests/test-open-data.R` runs `script/02-groundnut-tanzania.R` in CI, and the R reliabilities and Kendall tau agree with the Python reference within 0.005 (CI run of 2026-12-01). Standard errors differ: R uses quasi standard errors (Naliendele 2016 pooled 0.036), Python the delta method (0.048), so the Python intervals below are the wider of the two.
+**Status** draft. The R scripts and tests run in the continuous integration of the repository. The numbers on open data below come from the Python reference in `script/other-language/`. `tests/test-open-data.R` runs `script/02-groundnut-tanzania.R` in CI, and the R reliabilities and Kendall tau agree with the Python reference within 0.005 (CI run of 2026-12-01). Standard errors differ: R uses quasi standard errors (Naliendele 2016 pooled 0.036), Python the delta method (0.048), so the Python intervals below are the wider of the two. The Python translation in `script/python/` matches R on the synthetic trial and on the groundnut data.
 **Decision record** [target product profiles](../../decisions/product-profile.md), a draft awaiting review
 **Derived from** the section "Selection with a target product profile" of the gari-eba vignette in gosset 2.0.1. No archived script.
 
@@ -56,3 +56,20 @@ Groundnut in Tanzania, the five TARI trials in tricot-data (2021 `b22faa486952`,
 ## Credit
 
 Following the workflow from Bioversity International. Data from TARI (Happy Daudi and Joachim Madeni) through tricot-data. Profiles from GloMIP.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-rankings.csv`, `data/synthetic-tpp.csv` and `data/synthetic-trait-map.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same Kendall tau, reliabilities, profile weights, gate verdicts and indices as R, to 1e-6, on the synthetic trial and on the groundnut data of Tanzania, and the same tree on the groundnut data.
+- `script/python/02-groundnut-tanzania.py` translates `script/02-groundnut-tanzania.R` and writes to `output/groundnut-tanzania-python/`. When the tree splits, regret uses bootstrap draws, so its standard errors differ from R within sampling error.
+- `script/other-language/` and `tests/reference-python/` hold the older Python reference run, written before the ports, that produced the numbers in this README. It is not a checked translation.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

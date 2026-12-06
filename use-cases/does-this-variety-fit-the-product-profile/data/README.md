@@ -9,3 +9,5 @@
 | `tpp-trait-map.csv` | which farmer-ranked trait covers which profile trait | written for this use case |
 
 The synthetic data for the tests and `script/01-analysis.R` come from `script/helper/simulate-data.R`.
+
+`synthetic-rankings.csv`, `synthetic-tpp.csv` and `synthetic-trait-map.csv` are the synthetic trial, written by `tests/make-reference.R`. The Python translation reads them, since NumPy cannot reproduce R's random numbers. The R tests check that they still match the simulation.

@@ -122,8 +122,11 @@ test_that("the committed reference matches the R workflow", {
   ref = reference_outputs(inp)
   for (n in names(ref)) {
     f = file.path(ref_dir, paste0(gsub("_", "-", n), ".csv"))
-    got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE)
-    expect_equal(got, plain(ref[[n]]), tolerance = 1e-6, ignore_attr = TRUE,
+    y = plain(ref[[n]])
+    cls = vapply(y, function(v) if (is.character(v)) "character" else NA_character_, "")
+    got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE,
+                          colClasses = cls)
+    expect_equal(got, y, tolerance = 1e-6, ignore_attr = TRUE,
                  label = f)
   }
 })

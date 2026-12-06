@@ -1,0 +1,169 @@
+"tpp_id","genotype","passes","verdict","fails","thin","index_profile","index_farmer"
+"TPP00413","ICGV-SM 0371",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.542112590238,0.546455849865
+"TPP00413","ICGV-SM 16612",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.528296691181,0.541490011232
+"TPP00413","NALX-40-18",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.540780227295,0.539018746458
+"TPP00413","Narinut 2015",FALSE,"fails","shelling","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.542799910307,0.538125618899
+"TPP00413","ICGV-SM 16600",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.544383711682,0.536419308518
+"TPP00413","ICGV-SM 06525",TRUE,"insufficient data","","disease_resistance;drought_tolerance;pod_yield_rank;shelling",0.549500167793,0.534221731499
+"TPP00413","Naliendele 2016",FALSE,"fails","maturity","",0.528317153729,0.53308121596
+"TPP00413","ICGIL 17120",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.543895798032,0.526389422899
+"TPP00413","ICGV-SM 16637",FALSE,"fails","disease_resistance","",0.517680227033,0.526218928023
+"TPP00413","ICGV-SM 02724",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.528741202682,0.524759966819
+"TPP00413","ICGV-SM 16558",FALSE,"fails","pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.555525207923,0.521908933221
+"TPP00413","ICGV-SM 16579",FALSE,"fails","grain_size","",0.539222924509,0.515034044447
+"TPP00413","Mangaka 2009",FALSE,"fails","grain_size;pod_yield_rank","",0.530680711428,0.511338803253
+"TPP00413","ICGV-SM 17533",FALSE,"fails","grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.522481184077,0.504148623848
+"TPP00413","ICGV-SM 16587",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;maturity;pod_yield_rank;shelling;yield_rank",0.512950319398,0.503394729763
+"TPP00413","Mnanje 2009",TRUE,"passes","","",0.5,0.5
+"TPP00413","ICGV-SM 16584",FALSE,"fails","grain_color;grain_size","",0.53236363913,0.499835009692
+"TPP00413","ICGIL 17105",FALSE,"fails","grain_color;grain_size","",0.530505746297,0.49975905798
+"TPP00413","TARIKA 1",FALSE,"fails","grain_size","",0.522850193149,0.495656334137
+"TPP00413","ICGV-SM 15621",FALSE,"fails","yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.522250501111,0.493870024355
+"TPP00413","TARIKA 2",FALSE,"fails","grain_size;pod_yield_rank","pod_yield_rank;shelling",0.505388855653,0.493162084674
+"TPP00413","ICGV-SM 16617",FALSE,"fails","pod_yield_rank;yield_rank","drought_tolerance;pod_yield_rank;shelling",0.508012132222,0.486990274402
+"TPP00413","Naliendele 2009",FALSE,"fails","grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.490003980063,0.486494823119
+"TPP00413","ICGV-SM 16580",FALSE,"fails","grain_color;grain_size;pod_yield_rank","disease_resistance;drought_tolerance",0.527232250754,0.478100928321
+"TPP00413","ICGV-SM 16618",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.513326114073,0.473390465965
+"TPP00413","ICGIL 17113",FALSE,"fails","grain_color;grain_size","",0.483237991783,0.471328970703
+"TPP00413","ICGV-SM 03707",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.479043721677,0.470582174397
+"TPP00413","Nachi 2015",FALSE,"fails","grain_size;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.482213958063,0.468449170207
+"TPP00413","Tanzanut 2016",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.494531195375,0.468129805103
+"TPP00413","ICGV-SM 16645",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.492799708502,0.459720463222
+"TPP00413","ICGV-SM 10014",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","drought_tolerance",0.490908955861,0.459529106065
+"TPP00413","ICGV-SM 05534",FALSE,"fails","drought_tolerance;grain_size;pod_yield_rank;yield_rank","",0.485341354787,0.458075891316
+"TPP00413","ICGV-SM 16630",FALSE,"fails","grain_color;maturity;pod_yield_rank;yield_rank","",0.48497690212,0.458071148924
+"TPP00413","ICGV-SM 16571",FALSE,"fails","grain_color;grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.528290776245,0.45129798538
+"TPP00413","ICGV-SM 16514",FALSE,"fails","grain_size;pod_yield_rank;yield_rank","",0.498319897699,0.445688199236
+"TPP00413","ICGV-SM 16636",FALSE,"fails","pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.465841387214,0.444367989114
+"TPP00413","ICGV-SM 06629",FALSE,"fails","yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.4543980828,0.443348416837
+"TPP00413","ICGV-SM 16528",FALSE,"fails","grain_size;pod_yield_rank;yield_rank","",0.482667592207,0.443198732044
+"TPP00413","ICGV-SM 16524",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.486339942306,0.437020052194
+"TPP00413","ICGV-SM 16629",FALSE,"fails","grain_color;grain_size;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.474882062176,0.43273944383
+"TPP00413","ICGV-SM 16634",FALSE,"fails","grain_size;pod_yield_rank;shelling;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.452482790734,0.431880390083
+"TPP00413","ICGV-SM 16646",FALSE,"fails","grain_color;grain_size;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.499394621468,0.429441134386
+"TPP00413","ICGV 171050",FALSE,"fails","drought_tolerance;grain_color;grain_size;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.447304222356,0.427116806457
+"TPP00413","ICGV 16017",FALSE,"fails","grain_color;grain_size;maturity;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.441883170366,0.426984355878
+"TPP00413","ICGV-SM 16613",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","",0.459342212255,0.426462986335
+"TPP00413","ICGV-SM 16602",FALSE,"fails","grain_color;grain_size;pod_yield_rank;shelling;yield_rank","",0.472267050065,0.419969574653
+"TPP00413","ICGIL 14466",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.455523324722,0.41870586968
+"TPP00413","Local",FALSE,"fails","disease_resistance;drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","",0.424701534744,0.412578191004
+"TPP00413","ICGV 16013",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.438488231052,0.412231424968
+"TPP00413","ICGV 16673",FALSE,"fails","grain_color;grain_size;maturity;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.427233393739,0.41121377088
+"TPP00413","ICGV-SM 15607",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.441584311673,0.410134870068
+"TPP00413","ICGIL 17123",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color",0.428404886003,0.408598773426
+"TPP00413","ICGV-SM 16616",FALSE,"fails","disease_resistance;drought_tolerance;grain_color;grain_size;pod_yield_rank;shelling","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.398391803121,0.403318522369
+"TPP00413","ICGV 15074",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.424161514928,0.389496228993
+"TPP00413","NALX-22-18",FALSE,"fails","grain_color;grain_size;maturity;pod_yield_rank;yield_rank","",0.4097995364,0.37323783124
+"TPP00413","ICGV-SM 05657",FALSE,"fails","grain_color;grain_size;maturity","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.446868399076,0.348168223642
+"TPP00414","ICGV-SM 0371",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.542112590238,0.546455849865
+"TPP00414","ICGV-SM 16612",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.528296691181,0.541490011232
+"TPP00414","NALX-40-18",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.540780227295,0.539018746458
+"TPP00414","Narinut 2015",FALSE,"fails","shelling","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.542799910307,0.538125618899
+"TPP00414","ICGV-SM 16600",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.544383711682,0.536419308518
+"TPP00414","ICGV-SM 06525",TRUE,"insufficient data","","disease_resistance;drought_tolerance;pod_yield_rank;shelling",0.549500167793,0.534221731499
+"TPP00414","Naliendele 2016",FALSE,"fails","maturity","",0.528317153729,0.53308121596
+"TPP00414","ICGIL 17120",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.543895798032,0.526389422899
+"TPP00414","ICGV-SM 16637",FALSE,"fails","disease_resistance","",0.517680227033,0.526218928023
+"TPP00414","ICGV-SM 02724",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.528741202682,0.524759966819
+"TPP00414","ICGV-SM 16558",FALSE,"fails","pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.555525207923,0.521908933221
+"TPP00414","ICGV-SM 16579",FALSE,"fails","grain_size","",0.539222924509,0.515034044447
+"TPP00414","Mangaka 2009",FALSE,"fails","grain_size;pod_yield_rank","",0.530680711428,0.511338803253
+"TPP00414","ICGV-SM 17533",FALSE,"fails","grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.522481184077,0.504148623848
+"TPP00414","ICGV-SM 16587",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;maturity;pod_yield_rank;shelling;yield_rank",0.512950319398,0.503394729763
+"TPP00414","Mnanje 2009",TRUE,"passes","","",0.5,0.5
+"TPP00414","ICGV-SM 16584",FALSE,"fails","grain_color;grain_size","",0.53236363913,0.499835009692
+"TPP00414","ICGIL 17105",FALSE,"fails","grain_color;grain_size","",0.530505746297,0.49975905798
+"TPP00414","TARIKA 1",FALSE,"fails","grain_size","",0.522850193149,0.495656334137
+"TPP00414","ICGV-SM 15621",FALSE,"fails","yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.522250501111,0.493870024355
+"TPP00414","TARIKA 2",FALSE,"fails","grain_size;pod_yield_rank","pod_yield_rank;shelling",0.505388855653,0.493162084674
+"TPP00414","ICGV-SM 16617",FALSE,"fails","pod_yield_rank;yield_rank","drought_tolerance;pod_yield_rank;shelling",0.508012132222,0.486990274402
+"TPP00414","Naliendele 2009",FALSE,"fails","grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.490003980063,0.486494823119
+"TPP00414","ICGV-SM 16580",FALSE,"fails","grain_color;grain_size;pod_yield_rank","disease_resistance;drought_tolerance",0.527232250754,0.478100928321
+"TPP00414","ICGV-SM 16618",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.513326114073,0.473390465965
+"TPP00414","ICGIL 17113",FALSE,"fails","grain_color;grain_size","",0.483237991783,0.471328970703
+"TPP00414","ICGV-SM 03707",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.479043721677,0.470582174397
+"TPP00414","Nachi 2015",FALSE,"fails","grain_size;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.482213958063,0.468449170207
+"TPP00414","Tanzanut 2016",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.494531195375,0.468129805103
+"TPP00414","ICGV-SM 16645",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.492799708502,0.459720463222
+"TPP00414","ICGV-SM 10014",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","drought_tolerance",0.490908955861,0.459529106065
+"TPP00414","ICGV-SM 05534",FALSE,"fails","drought_tolerance;grain_size;pod_yield_rank;yield_rank","",0.485341354787,0.458075891316
+"TPP00414","ICGV-SM 16630",FALSE,"fails","grain_color;maturity;pod_yield_rank;yield_rank","",0.48497690212,0.458071148924
+"TPP00414","ICGV-SM 16571",FALSE,"fails","grain_color;grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.528290776245,0.45129798538
+"TPP00414","ICGV-SM 16514",FALSE,"fails","grain_size;pod_yield_rank;yield_rank","",0.498319897699,0.445688199236
+"TPP00414","ICGV-SM 16636",FALSE,"fails","pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.465841387214,0.444367989114
+"TPP00414","ICGV-SM 06629",FALSE,"fails","yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.4543980828,0.443348416837
+"TPP00414","ICGV-SM 16528",FALSE,"fails","grain_size;pod_yield_rank;yield_rank","",0.482667592207,0.443198732044
+"TPP00414","ICGV-SM 16524",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.486339942306,0.437020052194
+"TPP00414","ICGV-SM 16629",FALSE,"fails","grain_color;grain_size;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.474882062176,0.43273944383
+"TPP00414","ICGV-SM 16634",FALSE,"fails","grain_size;pod_yield_rank;shelling;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.452482790734,0.431880390083
+"TPP00414","ICGV-SM 16646",FALSE,"fails","grain_color;grain_size;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.499394621468,0.429441134386
+"TPP00414","ICGV 171050",FALSE,"fails","drought_tolerance;grain_color;grain_size;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.447304222356,0.427116806457
+"TPP00414","ICGV 16017",FALSE,"fails","grain_color;grain_size;maturity;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.441883170366,0.426984355878
+"TPP00414","ICGV-SM 16613",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","",0.459342212255,0.426462986335
+"TPP00414","ICGV-SM 16602",FALSE,"fails","grain_color;grain_size;pod_yield_rank;shelling;yield_rank","",0.472267050065,0.419969574653
+"TPP00414","ICGIL 14466",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.455523324722,0.41870586968
+"TPP00414","Local",FALSE,"fails","disease_resistance;drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","",0.424701534744,0.412578191004
+"TPP00414","ICGV 16013",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.438488231052,0.412231424968
+"TPP00414","ICGV 16673",FALSE,"fails","grain_color;grain_size;maturity;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.427233393739,0.41121377088
+"TPP00414","ICGV-SM 15607",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.441584311673,0.410134870068
+"TPP00414","ICGIL 17123",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color",0.428404886003,0.408598773426
+"TPP00414","ICGV-SM 16616",FALSE,"fails","disease_resistance;drought_tolerance;grain_color;grain_size;pod_yield_rank;shelling","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.398391803121,0.403318522369
+"TPP00414","ICGV 15074",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.424161514928,0.389496228993
+"TPP00414","NALX-22-18",FALSE,"fails","grain_color;grain_size;maturity;pod_yield_rank;yield_rank","",0.4097995364,0.37323783124
+"TPP00414","ICGV-SM 05657",FALSE,"fails","grain_color;grain_size;maturity","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.446868399076,0.348168223642
+"TPP00420","ICGV-SM 0371",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.542112590238,0.546455849865
+"TPP00420","ICGV-SM 16612",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.528296691181,0.541490011232
+"TPP00420","NALX-40-18",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.540780227295,0.539018746458
+"TPP00420","Narinut 2015",FALSE,"fails","shelling","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.542799910307,0.538125618899
+"TPP00420","ICGV-SM 16600",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.544383711682,0.536419308518
+"TPP00420","ICGV-SM 06525",TRUE,"insufficient data","","disease_resistance;drought_tolerance;pod_yield_rank;shelling",0.549500167793,0.534221731499
+"TPP00420","Naliendele 2016",FALSE,"fails","maturity","",0.528317153729,0.53308121596
+"TPP00420","ICGIL 17120",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.543895798032,0.526389422899
+"TPP00420","ICGV-SM 16637",FALSE,"fails","disease_resistance","",0.517680227033,0.526218928023
+"TPP00420","ICGV-SM 02724",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.528741202682,0.524759966819
+"TPP00420","ICGV-SM 16558",FALSE,"fails","pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.555525207923,0.521908933221
+"TPP00420","ICGV-SM 16579",FALSE,"fails","grain_size","",0.539222924509,0.515034044447
+"TPP00420","Mangaka 2009",FALSE,"fails","grain_size;pod_yield_rank","",0.530680711428,0.511338803253
+"TPP00420","ICGV-SM 17533",FALSE,"fails","grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.522481184077,0.504148623848
+"TPP00420","ICGV-SM 16587",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;maturity;pod_yield_rank;shelling;yield_rank",0.512950319398,0.503394729763
+"TPP00420","Mnanje 2009",TRUE,"passes","","",0.5,0.5
+"TPP00420","ICGV-SM 16584",FALSE,"fails","grain_color;grain_size","",0.53236363913,0.499835009692
+"TPP00420","ICGIL 17105",FALSE,"fails","grain_color;grain_size","",0.530505746297,0.49975905798
+"TPP00420","TARIKA 1",FALSE,"fails","grain_size","",0.522850193149,0.495656334137
+"TPP00420","ICGV-SM 15621",FALSE,"fails","yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.522250501111,0.493870024355
+"TPP00420","TARIKA 2",FALSE,"fails","grain_size;pod_yield_rank","pod_yield_rank;shelling",0.505388855653,0.493162084674
+"TPP00420","ICGV-SM 16617",FALSE,"fails","pod_yield_rank;yield_rank","drought_tolerance;pod_yield_rank;shelling",0.508012132222,0.486990274402
+"TPP00420","Naliendele 2009",FALSE,"fails","grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.490003980063,0.486494823119
+"TPP00420","ICGV-SM 16580",FALSE,"fails","grain_color;grain_size;pod_yield_rank","disease_resistance;drought_tolerance",0.527232250754,0.478100928321
+"TPP00420","ICGV-SM 16618",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.513326114073,0.473390465965
+"TPP00420","ICGIL 17113",FALSE,"fails","grain_color;grain_size","",0.483237991783,0.471328970703
+"TPP00420","ICGV-SM 03707",TRUE,"insufficient data","","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.479043721677,0.470582174397
+"TPP00420","Nachi 2015",FALSE,"fails","grain_size;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.482213958063,0.468449170207
+"TPP00420","Tanzanut 2016",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.494531195375,0.468129805103
+"TPP00420","ICGV-SM 16645",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.492799708502,0.459720463222
+"TPP00420","ICGV-SM 10014",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","drought_tolerance",0.490908955861,0.459529106065
+"TPP00420","ICGV-SM 05534",FALSE,"fails","drought_tolerance;grain_size;pod_yield_rank;yield_rank","",0.485341354787,0.458075891316
+"TPP00420","ICGV-SM 16630",FALSE,"fails","grain_color;maturity;pod_yield_rank;yield_rank","",0.48497690212,0.458071148924
+"TPP00420","ICGV-SM 16571",FALSE,"fails","grain_color;grain_size","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.528290776245,0.45129798538
+"TPP00420","ICGV-SM 16514",FALSE,"fails","grain_size;pod_yield_rank;yield_rank","",0.498319897699,0.445688199236
+"TPP00420","ICGV-SM 16636",FALSE,"fails","pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.465841387214,0.444367989114
+"TPP00420","ICGV-SM 06629",FALSE,"fails","yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.4543980828,0.443348416837
+"TPP00420","ICGV-SM 16528",FALSE,"fails","grain_size;pod_yield_rank;yield_rank","",0.482667592207,0.443198732044
+"TPP00420","ICGV-SM 16524",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.486339942306,0.437020052194
+"TPP00420","ICGV-SM 16629",FALSE,"fails","grain_color;grain_size;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.474882062176,0.43273944383
+"TPP00420","ICGV-SM 16634",FALSE,"fails","grain_size;pod_yield_rank;shelling;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.452482790734,0.431880390083
+"TPP00420","ICGV-SM 16646",FALSE,"fails","grain_color;grain_size;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.499394621468,0.429441134386
+"TPP00420","ICGV 171050",FALSE,"fails","drought_tolerance;grain_color;grain_size;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.447304222356,0.427116806457
+"TPP00420","ICGV 16017",FALSE,"fails","grain_color;grain_size;maturity;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.441883170366,0.426984355878
+"TPP00420","ICGV-SM 16613",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","",0.459342212255,0.426462986335
+"TPP00420","ICGV-SM 16602",FALSE,"fails","grain_color;grain_size;pod_yield_rank;shelling;yield_rank","",0.472267050065,0.419969574653
+"TPP00420","ICGIL 14466",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","",0.455523324722,0.41870586968
+"TPP00420","Local",FALSE,"fails","disease_resistance;drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","",0.424701534744,0.412578191004
+"TPP00420","ICGV 16013",FALSE,"fails","grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.438488231052,0.412231424968
+"TPP00420","ICGV 16673",FALSE,"fails","grain_color;grain_size;maturity;pod_yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.427233393739,0.41121377088
+"TPP00420","ICGV-SM 15607",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.441584311673,0.410134870068
+"TPP00420","ICGIL 17123",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color",0.428404886003,0.408598773426
+"TPP00420","ICGV-SM 16616",FALSE,"fails","disease_resistance;drought_tolerance;grain_color;grain_size;pod_yield_rank;shelling","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.398391803121,0.403318522369
+"TPP00420","ICGV 15074",FALSE,"fails","drought_tolerance;grain_color;grain_size;pod_yield_rank;yield_rank","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;pod_yield_rank;shelling;yield_rank",0.424161514928,0.389496228993
+"TPP00420","NALX-22-18",FALSE,"fails","grain_color;grain_size;maturity;pod_yield_rank;yield_rank","",0.4097995364,0.37323783124
+"TPP00420","ICGV-SM 05657",FALSE,"fails","grain_color;grain_size;maturity","disease_resistance;drought_tolerance;grain_color;grain_size;maturity;yield_rank",0.446868399076,0.348168223642

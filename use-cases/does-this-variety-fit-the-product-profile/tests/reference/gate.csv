@@ -1,0 +1,14 @@
+"tpp_id","genotype","passes","verdict","fails","thin","index_profile","index_farmer"
+"TPP-SIM","Entry 01",TRUE,"passes","","",0.668627906478,0.661658709525
+"TPP-SIM","Entry 03",TRUE,"passes","","",0.500005933942,0.50712107336
+"TPP-SIM","Check",TRUE,"passes","","",0.5,0.5
+"TPP-SIM","Entry 10",FALSE,"fails","grain_color","",0.492407735989,0.499475819141
+"TPP-SIM","Entry 08",TRUE,"passes","","",0.487954493325,0.490234449959
+"TPP-SIM","Entry 12",FALSE,"fails","grain_color;yield_rank","",0.475918410198,0.478957949783
+"TPP-SIM","Entry 11",FALSE,"fails","grain_color;yield_rank","",0.464178449623,0.475595752526
+"TPP-SIM","Entry 06",FALSE,"fails","grain_color;yield_rank","",0.473290549032,0.47046040483
+"TPP-SIM","Entry 04",FALSE,"fails","grain_color;yield_rank","",0.462012571057,0.466248089109
+"TPP-SIM","Entry 09",FALSE,"fails","grain_size;yield_rank","",0.452112486914,0.458729673352
+"TPP-SIM","Entry 07",FALSE,"fails","grain_color;yield_rank","",0.452631671024,0.455340433951
+"TPP-SIM","Entry 05",FALSE,"fails","grain_color;yield_rank","",0.426842888827,0.439456803181
+"TPP-SIM","Entry 02",FALSE,"fails","grain_color;grain_size","",0.510238888378,0.429910015338
