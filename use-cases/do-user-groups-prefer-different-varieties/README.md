@@ -1,6 +1,6 @@
 # Do different groups of users prefer different varieties?
 
-**Status** tested-on-synthetic-data. `script/other-language/user_groups.py` is a Python port of the functions, checked on synthetic data with the same known answers and not compared with R number by number. The worked example on cassava in Nigeria comes from the port.
+**Status** tested-on-synthetic-data. `script/other-language/user_groups.py` is a Python port of the functions, checked on synthetic data with the same known answers and not compared with R number by number. The worked example on cassava in Nigeria comes from the port. The Python translation matches R on the same data, except the default clustering step (VarSelLCM), which is R only.
 **Decision record** [socioeconomic heterogeneity](../../decisions/socioeconomic-heterogeneity.md) and [ranking](../../decisions/ranking.md)
 **Derived from** [archive/groundnut-tanzania](../../archive/groundnut-tanzania/) `05-data-analysis-clusters.R`, [archive/mip-concept-testing](../../archive/mip-concept-testing/) `02-clusters-identification.R`, [archive/osiris-1000farms](../../archive/osiris-1000farms/) `03-clusters-identification.R`, and the group analysis of the ClimMob report ([ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis) `R/44_group_analysis.R`)
 
@@ -219,3 +219,22 @@ Limits of this example. The port was not compared with R on these data, and `clu
 - `script/helper/simulate-data.R` simulates two segments with different covariates and preferences (`simulate_tricot()`, part B), and gender confounded with site (`simulate_known_groups()`, part A).
 - `script/other-language/user_groups.py` is a Python port of the functions, for complete rankings of three items without ties. `test_user_groups.py` holds its checks on synthetic data, run with `python3 script/other-language/test_user_groups.py`.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-tricot.csv` and `data/synthetic-known-groups.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same eligibility, confounding, stratified and pooled tests, worth with quasi-standard errors, agreement, balanced ranking, Gower and PAM search, FAMD scores (up to sign), variable influence, preference tests, worth per cluster and profiles as R, to 1e-6.
+- Permutations and resamples take NumPy draws by default, so p-values and stability differ from R within sampling error. The functions accept `perms` and `draws`, and the parity test passes them the ones R drew, so they agree exactly.
+- The default clustering, `cluster_varsel()` with VarSelLCM, has no Python port and raises an error. On the synthetic data the Python workflow reads the labels R wrote to `tests/reference/varsel-labels.csv`. On new data, run that step in R, or report that it was not run. The comparison with the simulated segments is left out, since it needs the segments R keeps as an attribute.
+- Gower distance, PAM and FAMD are written out in `functions.py` to match the R packages cluster and FactoMineR, and the parity test checks them.
+- `script/other-language/` holds an older Python reference run, written before the ports. It is not a checked translation.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.
