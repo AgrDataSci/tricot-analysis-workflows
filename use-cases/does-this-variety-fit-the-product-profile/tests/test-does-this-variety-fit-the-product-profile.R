@@ -78,6 +78,12 @@ test_that("the committed reference matches the R workflow", {
     rownames(x) = NULL
     x
   }
+  c_order = function(x) {
+    ch = names(x)[vapply(x, is.character, logical(1))]
+    if (length(ch)) x = x[do.call(order, c(unname(as.list(x[ch])), method = "radix")), , drop = FALSE]
+    rownames(x) = NULL
+    x
+  }
   inp = reference_inputs()
   for (f in names(REF_DATA)) {
     csv = utils::read.csv(file.path(usecase_root, "data", f), stringsAsFactors = FALSE)
@@ -92,7 +98,9 @@ test_that("the committed reference matches the R workflow", {
     cls = vapply(y, function(v) if (is.character(v)) "character" else if (is.double(v)) "numeric" else NA_character_, "")
     got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE,
                           colClasses = cls)
-    expect_equal(got, y, tolerance = 1e-6, ignore_attr = TRUE,
+    # genotype names sort differently between locales, so rows are put in
+    # C-locale order on both sides before they are compared
+    expect_equal(c_order(got), c_order(y), tolerance = 1e-6, ignore_attr = TRUE,
                  label = f)
   }
 })
