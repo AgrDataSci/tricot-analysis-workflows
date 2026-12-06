@@ -1,0 +1,4 @@
+"metric","description","higher_is_better"
+"dii","disease infection index",FALSE
+"ddt","disease development time, days",TRUE
+"yls","youngest leaf spotted",TRUE

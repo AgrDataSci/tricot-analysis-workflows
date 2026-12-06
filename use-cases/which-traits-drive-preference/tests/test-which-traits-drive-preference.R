@@ -81,3 +81,25 @@ test_that("traits never ranked by the same participants stop the analysis", {
   rk_x = row_kendall_all(x$rankings)
   expect_error(tau_to_partial(average_tau(rk_x)), "never ranked")
 })
+
+test_that("the committed reference matches the R workflow", {
+  # The Python translation is checked against these files. When the R
+  # functions or the simulation change, run Rscript tests/make-reference.R
+  # and commit the result.
+  ref_dir = file.path(usecase_root, "tests/reference")
+  csv = utils::read.csv(file.path(usecase_root, "data/synthetic-tricot.csv"),
+                        stringsAsFactors = FALSE)
+  x = dat[names(csv)]
+  attr(x, "truth") = NULL
+  expect_equal(csv, x)
+  draws = utils::read.csv(file.path(ref_dir, "draws.csv.gz"))
+  expect_equal(draws, reference_draws(nrow(dat)), ignore_attr = TRUE)
+  ref = reference_outputs(dat)
+  for (n in names(ref)) {
+    f = file.path(ref_dir, paste0(gsub("_", "-", n), ".csv"))
+    y = ref[[n]]
+    rownames(y) = NULL
+    expect_equal(utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE),
+                 y, tolerance = 1e-6, label = f)
+  }
+})

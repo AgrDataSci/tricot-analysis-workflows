@@ -1,0 +1,5 @@
+"tpp_id","tricot_trait","tpp_trait","requirement","tier","share","w_profile","w_farmer"
+"TPP-SIM","disease_resistance","Disease resistance","Nice to Have",1,1,0.125,0.0728900255754
+"TPP-SIM","grain_color","Kernel colour","Essential: Maintain",2,1,0.25,0.401534526854
+"TPP-SIM","grain_size","Kernel size","Essential: Maintain",2,1,0.25,0.343989769821
+"TPP-SIM","yield_rank","Yield","Essential: Improve",3,1,0.375,0.181585677749

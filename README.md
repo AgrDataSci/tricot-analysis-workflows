@@ -62,7 +62,7 @@ source("tests/run-tests.R")      # the tests
 
 From a terminal, run `Rscript script/01-analysis.R` and `Rscript tests/run-tests.R` from the use-case folder. GitHub Actions runs both for every use case at each push.
 
-The R scripts are the source of truth. A use case with a `script/python/` folder also carries a Python translation, written with the ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) for people and AI agents that cannot run R. Its test, `tests/test_python_parity.py`, checks it against outputs the R workflow writes, and GitHub Actions runs it too. Today `which-varieties-do-participants-prefer` has one.
+The R scripts are the source of truth. A use case with a `script/python/` folder also carries a Python translation, written with the ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) for people and AI agents that cannot run R. Its test, `tests/test_python_parity.py`, checks it against outputs the R workflow writes, and GitHub Actions runs it too. Every use case has one except `can-farmer-ratings-be-analysed-as-rankings`, whose R tests do not pass yet. The section "In Python" of each use-case README says what the translation cannot reproduce exactly.
 
 ## Status labels
 

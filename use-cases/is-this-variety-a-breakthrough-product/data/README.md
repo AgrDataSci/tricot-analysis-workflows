@@ -5,3 +5,5 @@
 To use your own data, place it in this folder, document it here (variables, units, source and licence), and replace the simulation call in `script/01-analysis.R` with a call that reads it. The workflow needs one row per plot with `trial`, `farm`, `genotype` and `yield`, and `rank` for the preference side.
 
 The worked example reads open data from [tricot-data](https://github.com/AgrDataSci/tricot-data) and keeps no copy here. Run `python3 script/other-language/example-beans-tanzania.py <path to a clone of tricot-data>`.
+
+`synthetic-on-farm-yield.csv` is the same data written by `tests/make-reference.R`. The Python translation reads it, since NumPy cannot reproduce R's random numbers. The R tests check that it still matches the simulation.

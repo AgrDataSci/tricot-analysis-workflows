@@ -1,0 +1,34 @@
+"tpp_id","tricot_trait","tpp_trait","requirement","tier","share","w_profile","w_farmer"
+"TPP00413","disease_resistance","several","Essential: Improve",3,1,0.157894736842,0.0335840206236
+"TPP00413","drought_tolerance","Drought tolerance","Essential: Maintain",2,1,0.105263157895,0.0414898495597
+"TPP00413","grain_color","Kernel/seed/grain color","Essential: Maintain",2,1,0.105263157895,0.181700205761
+"TPP00413","grain_size","Kernel/seed/grain size","Essential: Maintain",2,1,0.105263157895,0.162681175196
+"TPP00413","haulm_yield","Haulm yield","Nice to Have",1,1,0.0526315789474,0.0897790926124
+"TPP00413","maturity","Maturity period","Essential: Maintain",2,1,0.105263157895,0.0696998954812
+"TPP00413","oil_content","Oil content","Nice to Have",1,1,0.0526315789474,0.102435501895
+"TPP00413","pod_yield_rank","Yield","Essential: Improve",3,2,0.0789473684211,0.103711696028
+"TPP00413","shelling","Shelling Percentage","Essential: Maintain",2,1,0.105263157895,0.0624972711678
+"TPP00413","vigor","Plant Vigor","Nice to Have",1,1,0.0526315789474,0.0323402257932
+"TPP00413","yield_rank","Yield","Essential: Improve",3,2,0.0789473684211,0.120081065883
+"TPP00414","disease_resistance","several","Essential: Improve",3,1,0.157894736842,0.0335840206236
+"TPP00414","drought_tolerance","Drought tolerance","Essential: Maintain",2,1,0.105263157895,0.0414898495597
+"TPP00414","grain_color","Kernel/seed/grain color","Essential: Maintain",2,1,0.105263157895,0.181700205761
+"TPP00414","grain_size","Kernel/seed/grain size","Essential: Maintain",2,1,0.105263157895,0.162681175196
+"TPP00414","haulm_yield","Haulm yield","Nice to Have",1,1,0.0526315789474,0.0897790926124
+"TPP00414","maturity","Maturity period","Essential: Maintain",2,1,0.105263157895,0.0696998954812
+"TPP00414","oil_content","Oil content","Nice to Have",1,1,0.0526315789474,0.102435501895
+"TPP00414","pod_yield_rank","Yield","Essential: Improve",3,2,0.0789473684211,0.103711696028
+"TPP00414","shelling","Shelling Percentage","Essential: Maintain",2,1,0.105263157895,0.0624972711678
+"TPP00414","vigor","Plant Vigor","Nice to Have",1,1,0.0526315789474,0.0323402257932
+"TPP00414","yield_rank","Yield","Essential: Improve",3,2,0.0789473684211,0.120081065883
+"TPP00420","disease_resistance","several","Essential: Improve",3,1,0.157894736842,0.0335840206236
+"TPP00420","drought_tolerance","Drought tolerance","Essential: Maintain",2,1,0.105263157895,0.0414898495597
+"TPP00420","grain_color","Kernel/seed/grain color","Essential: Maintain",2,1,0.105263157895,0.181700205761
+"TPP00420","grain_size","Grain Size","Essential: Maintain",2,1,0.105263157895,0.162681175196
+"TPP00420","haulm_yield","Haulm yield","Nice to Have",1,1,0.0526315789474,0.0897790926124
+"TPP00420","maturity","Maturity period","Essential: Maintain",2,1,0.105263157895,0.0696998954812
+"TPP00420","oil_content","Oil content","Nice to Have",1,1,0.0526315789474,0.102435501895
+"TPP00420","pod_yield_rank","Yield","Essential: Improve",3,2,0.0789473684211,0.103711696028
+"TPP00420","shelling","Shelling Percentage","Essential: Maintain",2,1,0.105263157895,0.0624972711678
+"TPP00420","vigor","Plant Vigor","Nice to Have",1,1,0.0526315789474,0.0323402257932
+"TPP00420","yield_rank","Yield","Essential: Improve",3,2,0.0789473684211,0.120081065883

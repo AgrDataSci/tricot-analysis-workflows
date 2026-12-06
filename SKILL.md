@@ -56,13 +56,19 @@ When the question spans several rows, start with the ranking use case and add th
 
 The R scripts are the source of truth. Every method, default and change starts in R and its decision record.
 
-Some use cases also carry a Python translation in `script/python/`, written with the Python ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends). Its test `tests/test_python_parity.py` checks it against reference outputs that the R workflow writes to `tests/reference/`. Today `which-varieties-do-participants-prefer` has one.
+Every use case except `can-farmer-ratings-be-analysed-as-rankings` also carries a Python translation in `script/python/`, written with the Python ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends). Its test `tests/test_python_parity.py` checks it against reference outputs that the R workflow writes to `tests/reference/`. The ratings use case has none, because its R tests do not pass yet.
+
+What the Python translations cannot reproduce exactly is listed in the section "In Python" of each use-case README. In short
+- `do-user-groups-prefer-different-varieties`, the default clustering (VarSelLCM) is R only. Run it in R, or report that it was not run.
+- `do-on-farm-and-on-station-results-agree` and `which-measured-traits-explain-preference`, the mixed models are fitted by `script/python/lmm.py`, a REML fit of the lme4 model, which agrees with lme4 to about 1e-4.
+- `are-rankings-repeatable-within-segments`, k-means runs a different algorithm in Python. The partitions agree on the test data, the stability statistic differs within sampling error.
 
 1. Run R when you can.
-2. When you cannot run R and the use case has `script/python/`, install the ports (`pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset"`), run `python3 -m pytest tests/test_python_parity.py`, then adapt and run `script/python/01-analysis.py`. Report the result as "Python translation of the R workflow, checked against R reference outputs", with the port versions you installed.
+2. When you cannot run R and the use case has `script/python/`, install the ports (`pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" "pyclimatrends @ git+https://github.com/AgrDataSci/pyclimatrends"`), run `python3 -m pytest tests/test_python_parity.py`, then adapt and run `script/python/01-analysis.py`. Report the result as "Python translation of the R workflow, checked against R reference outputs", with the port versions you installed.
 3. When the use case has no `script/python/` yet, translate `script/01-analysis.R` with the ports, using each port's `docs/r-to-python.md`, and say the translation was not checked against R. Read the port's `docs/compatibility.md` first. When a step uses a function the ports do not have, stop at that step and say so. Never approximate it.
-4. Bootstraps and permutations use NumPy draws, so they differ from R within sampling error. Say so when you report them.
-5. Code in `script/other-language/` of some use cases predates the ports. It is a reference run, not a checked translation.
+4. Bootstraps, permutations and simulations use NumPy draws, so they differ from R within sampling error. Say so when you report them. The parity tests pass the functions the draws R made, which is why they agree exactly there.
+5. The Python workflows read the synthetic data that `tests/make-reference.R` writes to `data/`, because NumPy cannot reproduce R's random numbers. Replace that file with the user's data.
+6. Code in `script/other-language/` of some use cases predates the ports. It is a reference run, not a checked translation.
 
 ## Deliver a reproducible project
 
