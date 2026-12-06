@@ -61,7 +61,7 @@ test_that("the committed reference matches the R workflow", {
   ref_dir = file.path(usecase_root, "tests/reference")
   plain = function(x) {
     x = as.data.frame(x, stringsAsFactors = FALSE)
-    x[] = lapply(x, function(v) if (is.factor(v)) as.character(v) else v)
+    x[] = lapply(x, function(v) if (is.factor(v)) as.character(v) else if (is.numeric(v)) as.vector(unclass(v)) else v)
     rownames(x) = NULL
     x
   }
