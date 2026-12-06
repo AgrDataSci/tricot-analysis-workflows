@@ -1,6 +1,6 @@
 # How do climate and environment shape variety performance?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [climate and environment](../../decisions/climate-environment.md)
 **Derived from** [archive/crop-variety-management-pnas](../../archive/crop-variety-management-pnas/), [archive/etnam-farmer-ratings](../../archive/etnam-farmer-ratings/), [archive/osiris-1000farms](../../archive/osiris-1000farms/) `02-get-climate-data.R`, [archive/worldveg-choose-growth-thrive](../../archive/worldveg-choose-growth-thrive/) `03-get-climate-covar.R`
 
@@ -63,3 +63,20 @@ On the synthetic data (900 plots along an elevation gradient, two heat-tolerant 
 - `script/01-analysis.R` is the workflow. Open the `.Rproj` file and run it, or run `Rscript script/01-analysis.R` from this folder.
 - `script/helper/simulate-data.R` simulates the climate, phenology and rankings.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends), [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" "pyclimatrends @ git+https://github.com/AgrDataSci/pyclimatrends" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-trial.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same phenology windows, climate indices, tree splits, worth per node, window sensitivity and extrapolation flags as R, to 1e-6 (worth per node to 1e-5).
+- The daily climate is in `data/synthetic-tmax.csv.gz`, `data/synthetic-tmin.csv.gz` and `data/synthetic-rain.csv.gz`, rounded to two decimals so the files stay small. The R reference is computed on the same rounded values, so it differs slightly from a run of `script/01-analysis.R` on the unrounded simulation.
+- For real sites, fetch daily climate with [environment-data](https://github.com/AgrDataSci/environment-data), the environment layer of maniva, and read it with `pyclimatrends.from_environment_data()`.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.
