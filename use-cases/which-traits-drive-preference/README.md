@@ -1,6 +1,6 @@
 # Which traits drive overall preference?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [trait associations](../../decisions/trait-associations.md)
 **Derived from** [archive/groundnut-tanzania](../../archive/groundnut-tanzania/), script `02-kendall-partial-correlation-backward-selection.R`
 
@@ -76,3 +76,20 @@ A selected trait is associated with overall preference conditional on the traits
 - `script/helper/simulate-data.R` simulates tricot data with a known answer.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
 - `references.bib` lists the references.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-tricot.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same valid rows, Kendall tau and partial correlation matrices, bootstrap intervals and backward selection as R, to 1e-6.
+- Bootstraps take NumPy draws by default, so intervals differ from R within sampling error. The functions accept `draws`, a matrix of resampled rows, and the parity test passes them the resamples R drew, so the intervals and the selection agree exactly.
+- The Kendall tau and partial correlation code is written out in both languages, as in R. Only the rankings and the connectivity check come from the ports.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

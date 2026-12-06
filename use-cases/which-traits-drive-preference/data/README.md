@@ -9,3 +9,5 @@
 The true variety values are stored in `attr(dat, "truth")`. Run `Rscript script/helper/simulate-data.R` from the use-case folder to write `data/synthetic-tricot.csv`.
 
 To use your own data, place it in this folder, document it here (variables, units, source and licence), and replace the simulation call in `script/01-analysis.R` with a call that reads it.
+
+`synthetic-tricot.csv` is the same data written by `tests/make-reference.R`. The Python translation reads it, since NumPy cannot reproduce R's random numbers. The R tests check that it still matches the simulation.
