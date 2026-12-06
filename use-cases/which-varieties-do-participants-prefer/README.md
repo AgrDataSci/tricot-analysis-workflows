@@ -1,6 +1,6 @@
 # Which varieties do participants prefer, and how sure are we?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R to 1e-6 on the same data.
 **Decision record** [ranking](../../decisions/ranking.md)
 **Derived from** the ranking steps in [archive/groundnut-tanzania](../../archive/groundnut-tanzania/), [archive/nextgen-cassava](../../archive/nextgen-cassava/) and [ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis)
 
@@ -68,3 +68,19 @@ Worth is relative to the varieties in the trial. It is not yield, and it does no
 - `script/01-analysis.R` is the workflow. Open the `.Rproj` file and run it, or run `Rscript script/01-analysis.R` from this folder.
 - `script/helper/simulate-data.R` simulates tricot data from a Plackett-Luce model with known worth.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), the Python ports of PlackettLuce and gosset, for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror `script/helper/functions.R` and `script/01-analysis.R`.
+- The Python workflow reads `data/synthetic-tricot.csv`, which R writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same worth table, intervals, probability of beating the check, model adequacy and data loss, to 1e-6.
+- The bootstrap behind the probability of ranking first or in the top 3 uses NumPy draws. Its values differ from R within sampling error, and the test checks the same properties as the R test.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.
