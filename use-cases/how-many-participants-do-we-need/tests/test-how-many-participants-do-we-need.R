@@ -54,3 +54,33 @@ test_that("subsampling the real answers overstates accuracy", {
   expect_gt(naive, 0.75)
   expect_gt(naive, simulated)
 })
+
+test_that("the committed reference matches the R workflow", {
+  # The Python translation is checked against these files. When the R
+  # functions or the simulation change, run Rscript tests/make-reference.R
+  # and commit the result.
+  ref_dir = file.path(usecase_root, "tests/reference")
+  plain = function(x) {
+    x = as.data.frame(x, stringsAsFactors = FALSE)
+    x[] = lapply(x, function(v) if (is.factor(v)) as.character(v) else v)
+    rownames(x) = NULL
+    x
+  }
+  inp = reference_inputs()
+  for (f in names(REF_DATA)) {
+    csv = utils::read.csv(file.path(usecase_root, "data", f), stringsAsFactors = FALSE)
+    expect_equal(csv, plain(inp[[REF_DATA[[f]]]][names(csv)]), label = f)
+  }
+  for (n in REF_DRAWS) {
+    f = file.path(ref_dir, paste0("draws-", gsub("_", "-", n), ".csv.gz"))
+    expect_equal(unname(as.matrix(utils::read.csv(f))),
+                 unname(as.matrix(as.data.frame(inp[[n]]))), label = f)
+  }
+  ref = reference_outputs(inp)
+  for (n in names(ref)) {
+    f = file.path(ref_dir, paste0(gsub("_", "-", n), ".csv"))
+    got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE)
+    expect_equal(got, plain(ref[[n]]), tolerance = 1e-6, ignore_attr = TRUE,
+                 label = f)
+  }
+})

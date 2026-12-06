@@ -1,6 +1,6 @@
 # How many participants do we need?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [ranking](../../decisions/ranking.md)
 **Derived from** the analysis of a tricot trial of forage mixtures in Norway (2026), where few registered farms returned their rankings, and the `data_value` step of [ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis)
 
@@ -64,3 +64,19 @@ On the synthetic data (12 items, 93 registered, 35 answers), the 35 answers give
 - `script/helper/simulate-data.R` simulates a trial with low response.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
 - `references.bib` lists the references.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-tricot.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same log-worths, design curve, target sizes and naive subsample agreement as R, to 1e-6.
+- The design curve and the subsamples take NumPy draws by default, so they differ from R within Monte Carlo error. `design_curve()` accepts the simulated rankings (`samples`) and `naive_subsample_agreement()` the subsamples (`draws`), and the parity test passes them the ones R drew, so they agree exactly.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.
