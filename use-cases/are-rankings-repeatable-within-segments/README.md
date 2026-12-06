@@ -1,6 +1,6 @@
 # Are rankings repeatable within segments?
 
-**Status** tested-on-synthetic-data. The R tests and `script/01-analysis.R` pass in the continuous integration of the repository on synthetic data. The numbers on open data below come from the Python reference in `script/other-language/`, and the two were not compared number by number.
+**Status** tested-on-synthetic-data. The R tests and `script/01-analysis.R` pass in the continuous integration of the repository on synthetic data. The Python translation in `script/python/` matches R on the same data. The numbers on open data below come from the older Python reference run in `script/other-language/`, which was not compared with R number by number.
 **Decision record** [repeatability of rankings](../../decisions/repeatability.md), a draft awaiting review
 **Domain leads to consult** Joost van Heerwaarden and Hugo Dorado-Betancourt (Wageningen University)
 **Derived from** Dorado-Betancourt et al. (2026) for the two-step estimation and Eskridge and Mumm (1992) for split-half repeatability and reliability against a reference. No archived script.
@@ -284,3 +284,22 @@ Limits of this example. The data are not open yet. Roles are confounded with sta
 - `script/other-language/repeatability.py` is the Python reference that was run. `run_checks.py` holds its checks and `example-maize-concepts.py` the worked example, which reads the maize concept tests from tricot-data.
 - `script/helper/envirotypes.R` and `script/other-language/envirotypes.py` hold the climate indices and the envirotype step. `example-cassava-concepts.py` is the second worked example and takes the tricot-data folder and the climate file. `example-maize-envirotypes.py` runs the envirotype step on the maize points and takes the tricot-data folder, the rainfall file and the temperature file as arguments. The climate files used here hold both and are not in this repository.
 - `tests/` holds the R tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), for people and AI agents that cannot run R.
+
+```sh
+pip install "pyplackettluce @ git+https://github.com/AgrDataSci/pyPlackettLuce" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-concept-rankings.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same orderings, estimates, repeatability, repeatability curve, fair segment test, cross-validated gain, equal-n comparison, reliability against a reference, cross-dataset similarity and climate indices as R, to 1e-5, and the same household segments and envirotypes.
+- Every resampling step takes NumPy draws by default, so its values differ from R within sampling error. Each function accepts the draws to use (`draws`, `perms` or `folds`), and the parity test passes them the ones R drew. The resampling counts in the reference are small to keep the tests fast.
+- k-means runs Lloyd's algorithm from many starts in Python and Hartigan-Wong in R. On well-separated segments both reach the same partition, which the parity test checks. The stability of the segments is a resampling statistic and differs from R within sampling error.
+- The Python workflow reads the climate of 12 points written by `tests/make-reference.R` (`data/synthetic-rain.csv.gz`, `data/synthetic-temperature.csv.gz`), where the R workflow simulates 40, and draws the household covariates with NumPy.
+- `script/other-language/` holds the older Python reference run, written before the ports, that produced the numbers on open data in this README. It is not a checked translation.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

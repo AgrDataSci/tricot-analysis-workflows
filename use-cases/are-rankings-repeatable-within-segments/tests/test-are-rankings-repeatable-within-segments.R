@@ -158,3 +158,43 @@ test_that("Czekanowski similarity between data sets is judged against its noise 
   expect_gt(dif$p_below_within[2], 0.95)
   expect_lt(dif$noise_share[2], dif$noise_share[1])
 })
+
+test_that("the committed reference matches the R workflow", {
+  # The Python translation is checked against these files. When the R
+  # functions or the simulation change, run Rscript tests/make-reference.R
+  # and commit the result.
+  ref_dir = file.path(usecase_root, "tests/reference")
+  plain = function(x) {
+    x = as.data.frame(x, stringsAsFactors = FALSE)
+    x = data.frame(as.list(x), check.names = FALSE, stringsAsFactors = FALSE)
+    x[] = lapply(x, function(v) if (is.factor(v) || inherits(v, "Date")) as.character(v) else if (is.numeric(v)) as.vector(unclass(v)) else v)
+    rownames(x) = NULL
+    x
+  }
+  inp = reference_inputs()
+  for (f in names(REF_DATA)) {
+    csv = utils::read.csv(file.path(usecase_root, "data", f), stringsAsFactors = FALSE)
+    expect_equal(csv, plain(inp[[REF_DATA[[f]]]][names(csv)]), label = f)
+  }
+  for (n in REF_DRAWS) {
+    f = file.path(ref_dir, paste0("draws-", gsub("_", "-", n), ".csv.gz"))
+    expect_equal(plain(utils::read.csv(f, stringsAsFactors = FALSE)), plain(inp[[n]]),
+                 ignore_attr = TRUE, label = f)
+  }
+  for (n in c("rain", "temp")) {
+    f = file.path(usecase_root, "data",
+                  paste0("synthetic-", if (n == "rain") "rain" else "temperature", ".csv.gz"))
+    expect_equal(plain(utils::read.csv(f, stringsAsFactors = FALSE)), plain(inp$clim[[n]]),
+                 tolerance = 1e-9, ignore_attr = TRUE, label = f)
+  }
+  ref = reference_outputs(inp)
+  for (n in names(ref)) {
+    f = file.path(ref_dir, paste0(gsub("_", "-", n), ".csv"))
+    y = plain(ref[[n]])
+    cls = vapply(y, function(v) if (is.character(v)) "character" else if (is.double(v)) "numeric" else NA_character_, "")
+    got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE,
+                          colClasses = cls)
+    expect_equal(got, y, tolerance = 1e-6, ignore_attr = TRUE,
+                 label = f)
+  }
+})
