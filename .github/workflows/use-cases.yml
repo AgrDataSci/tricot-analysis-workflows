@@ -75,6 +75,21 @@ jobs:
           echo "::notice title=analysis ${{ matrix.usecase }}::$(grep -v '^ *\[' analysis.log | sed '/^R version/,$d' | tail -c 3500 | sed ':a;N;$!ba;s/%/%25/g;s/\r/%0D/g;s/\n/%0A/g')"
           exit $status
 
+      # Python translation, where the use case has one, checked against the
+      # reference outputs of the R workflow (the R tests check the reference)
+      - uses: actions/setup-python@v5
+        if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase)) != ''
+        with:
+          python-version: "3.12"
+
+      - name: Python parity
+        if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase)) != ''
+        shell: bash
+        run: |
+          python -m pip install --quiet "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+          python -m pytest -q tests/test_python_parity.py
+          python script/python/01-analysis.py
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:

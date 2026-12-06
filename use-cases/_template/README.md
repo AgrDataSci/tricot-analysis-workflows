@@ -47,11 +47,14 @@ The layout follows [template-repo-data-analysis](https://github.com/AgrDataSci/t
 ├── data/                     # input data, or a README describing it
 ├── script/
 │   ├── 01-analysis.R         # the workflow
-│   └── helper/
-│       ├── functions.R       # documented functions
-│       └── simulate-data.R   # synthetic data with a known answer
+│   ├── helper/
+│   │   ├── functions.R       # documented functions
+│   │   └── simulate-data.R   # synthetic data with a known answer
+│   └── python/               # optional Python translation, R stays the source of truth
 ├── tests/
-│   └── run-tests.R           # Rscript tests/run-tests.R
+│   ├── run-tests.R           # Rscript tests/run-tests.R
+│   ├── make-reference.R      # with python/, writes R outputs to reference/
+│   └── test_python_parity.py # with python/, checks Python against reference/
 ├── output/                   # results, not tracked by git
 └── references.bib
 ```

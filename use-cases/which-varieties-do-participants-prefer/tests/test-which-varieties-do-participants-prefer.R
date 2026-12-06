@@ -61,3 +61,22 @@ test_that("invalid best/worst entries are dropped and counted", {
   expect_equal(x$n_valid, 85)
   expect_equal(nrow(x$rankings), 85)
 })
+
+test_that("the committed reference matches the R workflow", {
+  # The Python translation is checked against these files. When the R
+  # functions or the simulation change, run Rscript tests/make-reference.R
+  # and commit the result.
+  csv = utils::read.csv(file.path(usecase_root, "data/synthetic-tricot.csv"),
+                        stringsAsFactors = FALSE)
+  x = dat[names(csv)]
+  attr(x, "truth") = NULL
+  expect_equal(csv, x)
+  ref = reference_outputs(dat)
+  for (n in names(ref)) {
+    f = file.path(usecase_root, "tests/reference", paste0(gsub("_", "-", n), ".csv"))
+    x = ref[[n]]
+    rownames(x) = NULL
+    expect_equal(utils::read.csv(f, stringsAsFactors = FALSE), x,
+                 tolerance = 1e-6, label = f)
+  }
+})

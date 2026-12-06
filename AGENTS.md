@@ -28,7 +28,8 @@ This repository documents how researchers at Bioversity International and Wageni
 
 ## Conventions for new code
 
-- R is the default language. Use `=` for assignment.
+- R is the default language and the source of truth. Use `=` for assignment.
+- A Python translation goes in `script/python/` of the use case, written with pyPlackettLuce, pygosset and pyclimatrends. It comes with `tests/make-reference.R`, which writes the R outputs to `tests/reference/`, and `tests/test_python_parity.py`, which checks the Python against them. Change R first, regenerate the reference, then update the Python. Never add to Python a step that R lacks.
 - Use sf and terra for spatial data.
 - Draw every map in the Equal Earth projection (EPSG:8857, `+proj=eqearth`), the equal-area world map endorsed by the UN General Assembly in September 2026. It keeps areas at their true relative size, so Africa, where most trials are, is not shrunk. Keep coordinates in WGS84 (EPSG:4326) for storage and calculations, and project only to draw. In R with ggplot2, add `coord_sf(crs = sf::st_crs("EPSG:8857"), default_crs = sf::st_crs(4326))`; with terra, use `terra::project(x, "EPSG:8857")`. Interactive tile maps (leaflet) stay in Web Mercator, which tile services require; say so in the caption.
 - Comments explain scientific intent, choices, alternatives, assumptions and limits, not only the mechanics.
@@ -40,3 +41,4 @@ This repository documents how researchers at Bioversity International and Wageni
 - Trial data in [tricot-data](https://github.com/AgrDataSci/tricot-data)
 - Production reports in [ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis)
 - R packages [gosset](https://github.com/AgrDataSci/gosset), [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools), [climatrends](https://github.com/AgrDataSci/climatrends) and [chirps](https://github.com/AgrDataSci/chirps)
+- Python ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)

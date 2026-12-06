@@ -48,9 +48,21 @@ When the question spans several rows, start with the ranking use case and add th
 2. Identify the overall preference outcome. Repeated overall rankings appear either as one code under assessment prefixes (`map1_overall` to `map12_overall`) or, since ClimMob allows one `overall` code per project, as `generalappreciation` or `generalpreference`. Use the most recent overall-type question as overall preference, keep earlier ones as stage-specific outcomes, report its valid rows by group, and say which one you used. Use `grownext` as overall preference only when no overall-type question exists. Otherwise report its Kendall tau with the overall outcome as a consistency check. The rule is in `decisions/ranking.md`.
 3. Check the user's data against the README's input section. Ask for anything missing rather than assume it, especially observer, scale and units for measured traits, planting dates and phenology for climate windows, and harmonized genotype names across trials.
 4. Adapt `script/helper/functions.R` and `script/01-analysis.R` to the user's data. Each use case follows the layout of template-repo-data-analysis, and all paths are relative to the use-case folder. Keep the checks (data loss, network connectivity, stability, extrapolation). They are part of the method, not decoration.
-5. If you can run code, run the use-case tests (`Rscript tests/run-tests.R`) before trusting the adapted code, then run the analysis.
+5. If you can run code, run the use-case tests (`Rscript tests/run-tests.R`) before trusting the adapted code, then run the analysis. If you cannot run R, follow "R and Python" below.
 6. Report the use case's status label, what the results show, what they do not show, and any assumption the user's data may break.
 7. Use `script/01-analysis.R` as the reference implementation. The use cases are the curated, tested code. Do not open, audit, run, adapt or recommend code from `archive/` unless the user explicitly asks for it, and never suggest reviewing archived scripts as a next step. The archive is a historical record for people.
+
+## R and Python
+
+The R scripts are the source of truth. Every method, default and change starts in R and its decision record.
+
+Some use cases also carry a Python translation in `script/python/`, written with the Python ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends). Its test `tests/test_python_parity.py` checks it against reference outputs that the R workflow writes to `tests/reference/`. Today `which-varieties-do-participants-prefer` has one.
+
+1. Run R when you can.
+2. When you cannot run R and the use case has `script/python/`, install the ports (`pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset"`), run `python3 -m pytest tests/test_python_parity.py`, then adapt and run `script/python/01-analysis.py`. Report the result as "Python translation of the R workflow, checked against R reference outputs", with the port versions you installed.
+3. When the use case has no `script/python/` yet, translate `script/01-analysis.R` with the ports, using each port's `docs/r-to-python.md`, and say the translation was not checked against R. Read the port's `docs/compatibility.md` first. When a step uses a function the ports do not have, stop at that step and say so. Never approximate it.
+4. Bootstraps and permutations use NumPy draws, so they differ from R within sampling error. Say so when you report them.
+5. Code in `script/other-language/` of some use cases predates the ports. It is a reference run, not a checked translation.
 
 ## Deliver a reproducible project
 
@@ -63,11 +75,11 @@ Skip this for quick exploratory questions, such as checking columns or a single 
 3. Put the user's input in `data/` unchanged. Write cleaned or derived data to `output/` from the scripts, never by hand.
 4. Number the scripts (`01-`, `02-`) and use paths relative to the project root, so the project runs on any computer.
 5. If the user supplied their own scripts and your scripts differ substantially from them, keep the originals unchanged in `script/user-script/`. Substantial means a different method, model, data filtering or outcome variable, not only renamed objects or updated paths. In the README, list what changed and why, script by script. When the changes are minor, edit the user's scripts in place and note the edits in the README.
-6. Generate every file in `output/` by running the scripts. If you cannot run R, run the analysis in Python or another language you can execute, then translate it to R for `script/`. In that case
-   - keep the code that produced the outputs in `script/other-language/`, so the outputs remain reproducible
-   - mark each R script as untested in its header and in the README
-   - name the packages you used in place of the R ones and say where results may differ
-   - if no faithful equivalent exists for a method (for example PlackettLuce with ties, qvcalc or Plackett-Luce trees), do not approximate it. Deliver the untested R script without that output and tell the user.
+6. Generate every file in `output/` by running the scripts. If you cannot run R, run the Python translation as "R and Python" says, and deliver both languages.
+   - put the R scripts in `script/` and the Python that produced the outputs in `script/python/`
+   - mark each R script you adapted but did not run as untested, in its header and in the README
+   - say in the README which language produced the outputs, which port versions you used, and whether the Python was checked against R
+   - when a step needs a function the ports do not have, deliver the untested R script without that output and tell the user
 7. Copy the use-case decision record into `decisions/` and record any change you made to the default method and why.
 8. Fill `metadata/provenance.json` so each output points to its script, input file and decision record. Never invent a DOI, ORCID, license or funder. Write `null` and tell the user.
 9. Record the software of each run in `script/session-info/`, as the template does, and pin package versions in `renv.lock` when you can. Include `.Rprofile` and the `renv/` folder only when you ran `renv::snapshot()`. The template's `.Rprofile` activates renv, so without `renv/` R fails on startup.
@@ -90,12 +102,14 @@ Follow `AGENTS.md`. In short:
 - Never show illustrative or hypothetical numbers as if they described the user's data.
 - When the user names a crop, check its datasets in [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/datasets.csv) and what [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) reports for it, before planning the analysis.
 - When asked whether women and men, or districts, prefer different varieties, follow part A of `use-cases/do-user-groups-prefer-different-varieties/`. Report the n per group, check whether the group is confounded with site and test the group within sites. A difference pooled over sites is not a group difference when the group is unevenly spread.
-- Report a computed result only with the code that produced it, the n behind each estimate and its uncertainty. If you cannot run R, give the script and say that no result was computed. Never present estimates you did not compute.
+- Report a computed result only with the code that produced it, the n behind each estimate and its uncertainty. If you cannot run R, run the Python translation as "R and Python" says. If you can run neither, give the script and say that no result was computed. Never present estimates you did not compute.
 - When drafting user personas or TPE descriptions from clusters, follow the README section "From clusters to personas or TPE descriptions" in `use-cases/do-user-groups-prefer-different-varieties/`. Ground every claim in the output numbers, label fictional names as such, and suggest AI-generated, labelled images instead of real farmers' photos.
 
 ## Packages
 
 The workflows use PlackettLuce, gosset, climatrends, qvcalc, partykit, cluster and lme4. gosset and climatrends are installed from GitHub (`AgrDataSci/gosset`, `AgrDataSci/climatrends`). Function arguments change between versions, so check the version the user has and say which version the advice applies to.
+
+In Python, the ports pyPlackettLuce, pygosset and pyclimatrends mirror PlackettLuce 0.4.5, gosset 2.0.1 and climatrends 1.3.0. They are experimental and installed from GitHub. Each lists its R counterparts in `docs/r-to-python.md` and its known differences in `docs/compatibility.md`.
 
 ## Credit
 
