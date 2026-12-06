@@ -1,6 +1,6 @@
 # Can trials with different measurements and designs be combined into one analysis?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [data synthesis](../../decisions/data-synthesis.md)
 **Derived from** [archive/musa-blsd-data-synthesis](../../archive/musa-blsd-data-synthesis/) (Brown et al. 2023, Agronomy Journal, [10.1002/agj2.21436](https://doi.org/10.1002/agj2.21436)) and [archive/cgiar-csi-2020](../../archive/cgiar-csi-2020/) `wheat.R`, where station yields from 255 sites in India were first pooled as rankings
 
@@ -70,3 +70,20 @@ This mirrors the paper, where the dry spell index was selected while rainfall to
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
 - `output/worth-by-node.png` shows log worth per node with point size by number of evaluations. `output/synthesis-tree.png` is the tree plot, drawn only when node standard errors can be computed.
 - `references.bib` lists the publications behind the method.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends), [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" "pyclimatrends @ git+https://github.com/AgrDataSci/pyclimatrends" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-obs.csv`, `data/synthetic-meta.csv`, `data/synthetic-cycles.csv` and `data/metrics.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same trial screening, metric choice, rank matrix, tie resolution, network filter, evaluation windows, climate indices, covariate screening, tree, split stability and node evaluations as R to 1e-6, and the same worth, reliability and fit statistics to 1e-5.
+- Tie resolution and the split stability take NumPy draws by default, so they differ from R within sampling error. `resolve_ties()` accepts the picks (`picks`) and `split_stability()` the subsamples (`draws`), and the parity test passes them the ones R drew.
+- The daily climate is in `data/synthetic-rain.csv.gz`, `data/synthetic-tmax.csv.gz` and `data/synthetic-tmin.csv.gz`, rounded to two decimals so the files stay small. The R reference is computed on the same rounded values.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

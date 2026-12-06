@@ -105,7 +105,7 @@ test_that("the committed reference matches the R workflow", {
   plain = function(x) {
     x = as.data.frame(x, stringsAsFactors = FALSE)
     x = data.frame(as.list(x), check.names = FALSE, stringsAsFactors = FALSE)
-    x[] = lapply(x, function(v) if (is.factor(v)) as.character(v) else if (is.numeric(v)) as.vector(unclass(v)) else v)
+    x[] = lapply(x, function(v) if (is.factor(v) || inherits(v, "Date")) as.character(v) else if (is.numeric(v)) as.vector(unclass(v)) else v)
     rownames(x) = NULL
     x
   }
@@ -123,7 +123,7 @@ test_that("the committed reference matches the R workflow", {
   for (n in names(ref)) {
     f = file.path(ref_dir, paste0(gsub("_", "-", n), ".csv"))
     y = plain(ref[[n]])
-    cls = vapply(y, function(v) if (is.character(v)) "character" else NA_character_, "")
+    cls = vapply(y, function(v) if (is.character(v)) "character" else if (is.double(v)) "numeric" else NA_character_, "")
     got = utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE,
                           colClasses = cls)
     expect_equal(got, y, tolerance = 1e-6, ignore_attr = TRUE,

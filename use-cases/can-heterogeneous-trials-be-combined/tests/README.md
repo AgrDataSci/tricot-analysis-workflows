@@ -16,3 +16,6 @@ Run from the use-case folder with `Rscript tests/run-tests.R`.
 - The dry-sensitive genotypes lose worth under dry conditions.
 - Split stability reports frequencies per variable and cut points.
 - Reliability, evaluations per node and goodness of fit are reported.
+- The committed reference in `reference/` and the synthetic data in `../data/` match the R workflow. Regenerate them with `Rscript tests/make-reference.R` after any change to the R functions.
+
+`test_python_parity.py` checks the Python translation in `script/python/` against that reference, run with `python3 -m pytest tests/test_python_parity.py`. Python gives the same trial screening, metric choice, rank matrix, tie resolution, network filter, evaluation windows, climate indices, covariate screening, tree, split stability and node evaluations as R to 1e-6, and the same worth, reliability and fit statistics to 1e-5.
