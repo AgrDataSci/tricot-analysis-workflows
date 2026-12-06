@@ -1,6 +1,6 @@
 # Which measured traits explain preference?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [trait associations](../../decisions/trait-associations.md) and [genetic gain](../../decisions/genetic-gain.md)
 **Domain leads for genetic parameters** Joost van Heerwaarden and Hugo Dorado-Betancourt (Wageningen University)
 **Derived from** [archive/rtbfoods-eba-nigeria](../../archive/rtbfoods-eba-nigeria/) (`02_estimate_blups.R`, `03_pladmm.R`) and [archive/etnam-farmer-ratings](../../archive/etnam-farmer-ratings/) `01_farmers_oa.R`
@@ -74,3 +74,20 @@ On the raw scale the soluble coefficient is 0.07 with BLUEs but 0.27 with BLUPs,
 - `script/01-analysis.R` is the workflow. Open the `.Rproj` file and run it, or run `Rscript script/01-analysis.R` from this folder.
 - `script/helper/simulate-data.R` simulates lab and consumer data for the same genotypes.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-lab.csv` and `data/synthetic-consumers.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same BLUEs, collinearity checks, trait effects, adequacy test and sensitivity to measurement error as R to 1e-5, and the same BLUPs, conditional standard errors and repeatability as lme4 to 1e-4.
+- The sensitivity analysis takes NumPy draws by default, so it differs from R within sampling error. `covariate_sensitivity()` accepts the normal draws to use (`noise`), and the parity test passes it the ones R drew.
+- lme4 has no Python port. `script/python/lmm.py` fits the same random-intercept model by REML and returns the BLUPs and their conditional standard errors. It agrees with lme4 to the optimiser tolerance, about 1e-4.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.

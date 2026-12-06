@@ -74,15 +74,17 @@ def lmer(y, X, groups):
         Zs.append(Z)
         levels.append(lv)
 
-    f = lambda th: _criterion(th, y, X, Zs)[0]
+    # Nelder-Mead on |phi| from several starts, as robust as lme4's bobyqa
+    # on this bounded problem, then the best point is kept
+    f = lambda phi: _criterion(np.abs(phi), y, X, Zs)[0]
     best = None
-    for start in (np.ones(len(Zs)), np.full(len(Zs), 0.5), np.full(len(Zs), 2.0)):
-        res = optimize.minimize(f, start, method="L-BFGS-B",
-                                bounds=[(0, None)] * len(Zs),
-                                options={"ftol": 1e-14, "gtol": 1e-10, "maxiter": 2000})
+    for start in (1.0, 0.5, 0.2, 2.0, 0.05):
+        res = optimize.minimize(f, np.full(len(Zs), start), method="Nelder-Mead",
+                                options={"xatol": 1e-10, "fatol": 1e-12,
+                                         "maxiter": 20000, "maxfev": 20000})
         if best is None or res.fun < best.fun:
             best = res
-    theta = best.x
+    theta = np.abs(best.x)
     _, beta, s2, Hir = _criterion(theta, y, X, Zs)
 
     # conditional modes and conditional variances given beta, as lme4
