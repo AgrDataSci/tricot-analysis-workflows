@@ -1,6 +1,6 @@
 # Do on-farm and on-station results agree?
 
-**Status** tested-on-synthetic-data
+**Status** tested-on-synthetic-data. The Python translation matches R on the same data.
 **Decision record** [genetic gain and station/farm comparisons](../../decisions/genetic-gain.md)
 **Domain leads** Joost van Heerwaarden and Hugo Dorado-Betancourt (Wageningen University)
 **Derived from** [archive/wageningen-genetic-gain-cassava](../../archive/wageningen-genetic-gain-cassava/), [archive/wageningen-genetic-gain-groundnut](../../archive/wageningen-genetic-gain-groundnut/), [archive/potato-kang-et-al](../../archive/potato-kang-et-al/)
@@ -68,3 +68,20 @@ A low correlation does not show either source is wrong. Farmers may value traits
 - `script/01-analysis.R` is the workflow. Open the `.Rproj` file and run it, or run `Rscript script/01-analysis.R` from this folder.
 - `script/helper/simulate-data.R` simulates station and on-farm data for the same genotypes.
 - `tests/` holds the tests, run with `Rscript tests/run-tests.R`.
+
+## In Python
+
+The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
+
+```sh
+pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+python3 script/python/01-analysis.py
+python3 -m pytest tests/test_python_parity.py
+```
+
+- `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow.
+- The Python workflow reads `data/synthetic-station.csv` and `data/synthetic-farm.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
+- `tests/make-reference.R` writes the R outputs to `tests/reference/`. `tests/test_python_parity.py` checks that Python gives the same on-farm worth, split-half reliability and agreement as R to 1e-6, and the same station variance components, heritability, BLUPs and conditional standard deviations as lme4 to 1e-4.
+- Split halves and bootstraps take NumPy draws by default, so they differ from R within sampling error. The functions accept `splits` and `draws`, and the parity test passes them the ones R drew.
+- lme4 has no Python port. `script/python/lmm.py` fits the same model by REML (profiled criterion over the same bounded parameters as lme4) and returns the variance components, BLUPs and conditional standard deviations. It agrees with lme4 to the optimiser tolerance, about 1e-4. It covers random intercepts only, which is all this use case needs.
+- A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes. The R test fails while the committed reference is out of date.
