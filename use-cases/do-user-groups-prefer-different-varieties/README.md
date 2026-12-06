@@ -1,6 +1,6 @@
 # Do different groups of users prefer different varieties?
 
-**Status** tested-on-synthetic-data. `script/other-language/user_groups.py` is a Python port of the functions, checked on synthetic data with the same known answers and not compared with R number by number. The worked example on cassava in Nigeria comes from the port. The Python translation matches R on the same data, except the default clustering step (VarSelLCM), which is R only.
+**Status** tested-on-synthetic-data. The Python translation in `script/python/` matches R on the same data, except the default clustering step (VarSelLCM), which is R only. The worked example on cassava in Nigeria comes from the older reference run in `script/other-language/user_groups.py`, which was checked on synthetic data with the same known answers and not compared with R number by number.
 **Decision record** [socioeconomic heterogeneity](../../decisions/socioeconomic-heterogeneity.md) and [ranking](../../decisions/ranking.md)
 **Derived from** [archive/groundnut-tanzania](../../archive/groundnut-tanzania/) `05-data-analysis-clusters.R`, [archive/mip-concept-testing](../../archive/mip-concept-testing/) `02-clusters-identification.R`, [archive/osiris-1000farms](../../archive/osiris-1000farms/) `03-clusters-identification.R`, and the group analysis of the ClimMob report ([ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis) `R/44_group_analysis.R`)
 

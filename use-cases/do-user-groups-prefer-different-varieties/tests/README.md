@@ -11,6 +11,6 @@ Run from the use-case folder with `Rscript tests/run-tests.R`.
 - No heterogeneity is detected when segments share preferences.
 - Unstable cluster solutions are reported rather than forced.
 - Cluster profiles cover numeric and categorical covariates.
-- The committed reference in `reference/` and `../data/synthetic-tricot.csv` and `data/synthetic-known-groups.csv` match the R workflow. Regenerate them with `Rscript tests/make-reference.R` after any change to the R functions.
+- The committed reference in `reference/` and `../data/synthetic-tricot.csv` and `../data/synthetic-known-groups.csv` match the R workflow. Regenerate them with `Rscript tests/make-reference.R` after any change to the R functions.
 
 `test_python_parity.py` checks the Python translation in `script/python/` against that reference, run with `python3 -m pytest tests/test_python_parity.py`. Python gives the same eligibility, confounding, stratified and pooled tests, worth with quasi-standard errors, agreement, balanced ranking, Gower and PAM search, FAMD scores (up to sign), variable influence, preference tests, worth per cluster and profiles as R, to 1e-6.
