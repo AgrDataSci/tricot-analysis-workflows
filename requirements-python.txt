@@ -1,0 +1,16 @@
+# Python ports of maniva, pinned to the commits the parity tests of every
+# use case passed with. Install in two steps, because pygosset asks for the
+# newest pyPlackettLuce and pip refuses two different sources for one package.
+#
+#   pip install -r requirements-python.txt
+#   pip install --no-deps -r requirements-pygosset.txt
+#
+# pyPlackettLuce 0.4.5.0 (PlackettLuce 0.4.5), pyclimatrends 1.3.0.0
+# (climatrends 1.3.0), pygosset 2.0.1.0 (gosset 2.0.1).
+# To move to newer ports, change the commits here and in
+# requirements-pygosset.txt, and merge only when every parity test passes.
+pyplackettluce @ git+https://github.com/AgrDataSci/pyPlackettLuce@3c83d7a10f46494c3e4ec4c86953bde349f1325f
+pyclimatrends[parquet] @ git+https://github.com/AgrDataSci/pyclimatrends@023d12cae6105d39ff1dea2e3eebe7e25481ee27
+matplotlib
+statsmodels
+pytest

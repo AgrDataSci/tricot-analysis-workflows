@@ -1,0 +1,4 @@
+# pygosset, pinned to the commit the parity tests passed with. Install it
+# after requirements-python.txt, without dependencies:
+#   pip install --no-deps -r requirements-pygosset.txt
+pygosset @ git+https://github.com/AgrDataSci/pygosset@122400c6ba037c5a3e8606242ba0a79336585cac
