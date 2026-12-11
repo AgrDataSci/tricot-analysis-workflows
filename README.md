@@ -17,6 +17,21 @@ The main analytical approaches used at Bioversity International and Wageningen U
 
 This repository is the analysis layer of [maniva](https://github.com/AgrDataSci/maniva). The other layers answer what we know ([tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base)), what we observed ([tricot-data](https://github.com/AgrDataSci/tricot-data)) and how standard ClimMob reports are produced ([ClimMob-analysis](https://github.com/AgrDataSci/ClimMob-analysis)). This one explains how we reason with the data and why.
 
+## Use it
+
+You need no installation and no code.
+
+1. Copy the maniva link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app.
+3. Ask your question in your own words, for example "Do women and men prefer different varieties in my trial?"
+
+Attach your trial data, or name a crop or trial from tricot-data. The assistant uses the team's method for the question, runs it, shows the code and says what the results cannot show. To keep the answer to the analysis methods, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-analysis-workflows`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as use case, decision record and Plackett-Luce model.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
+
 ## About 1000FARMS
 
 1000FARMS is the Africa-wide on-farm trial network behind most of the data these workflows were built on. It runs decentralized on-farm testing with the tricot approach and ClimMob, with CGIAR centres and national agricultural research and extension systems (NARES), and it continues the development of [ClimMob](https://github.com/AgrDataSci/tricot-knowledge-base/blob/main/papers/quiros-2024-compag.md)). The team also refers to tricot trial data from before the project as 1000FARMS data, since it comes from the same network.
@@ -43,6 +58,10 @@ Start from your scientific question, not from a method name.
 | Can trials with different measurements and designs be combined into one analysis? | [can-heterogeneous-trials-be-combined](use-cases/can-heterogeneous-trials-be-combined/) | [data synthesis](decisions/data-synthesis.md) |
 | Can farmer ratings (scores on a short scale) be analysed as rankings? | [can-farmer-ratings-be-analysed-as-rankings](use-cases/can-farmer-ratings-be-analysed-as-rankings/) | [data synthesis](decisions/data-synthesis.md) |
 | Are the measured yield and the farmer rankings of a trial reliable? What do zero weights, lost plots and reversed rankings mean? (decision record only) | none yet | [quality of measured yield and farmer rankings](decisions/data-quality.md) |
+
+---
+
+*The rest of this page is for people who work with the files and code directly.*
 
 ## Structure
 
