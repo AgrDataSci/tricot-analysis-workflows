@@ -86,7 +86,8 @@ jobs:
         if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase)) != ''
         shell: bash
         run: |
-          python -m pip install --quiet "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" "pyclimatrends[parquet] @ git+https://github.com/AgrDataSci/pyclimatrends" statsmodels pytest
+          python -m pip install --quiet -r ../../requirements-python.txt
+          python -m pip install --quiet --no-deps -r ../../requirements-pygosset.txt
           python -m pytest -q tests/test_python_parity.py
           for s in script/python/[0-9]*.py; do python "$s"; done
 

@@ -70,7 +70,8 @@ On the synthetic data (12 items, 93 registered, 35 answers), the 35 answers give
 The R script is the source of truth. `script/python/` translates it function by function with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) and [pygosset](https://github.com/AgrDataSci/pygosset), for people and AI agents that cannot run R.
 
 ```sh
-pip install "pygosset[plot] @ git+https://github.com/AgrDataSci/pygosset" pytest
+pip install -r ../../requirements-python.txt
+pip install --no-deps -r ../../requirements-pygosset.txt
 python3 script/python/01-analysis.py
 python3 -m pytest tests/test_python_parity.py
 ```
