@@ -25,7 +25,7 @@ You need no installation and no code.
    ```text
    https://github.com/AgrDataSci/maniva
    ```
-2. Paste it into Claude or ChatGPT, on the website or the phone app.
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "Do women and men prefer different varieties in my trial?"
 
 Attach your trial data, or name a crop or trial from tricot-data. The assistant uses the team's method for the question, runs it, shows the code and says what the results cannot show. To keep the answer to the analysis methods, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-analysis-workflows`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as use case, decision record and Plackett-Luce model.
