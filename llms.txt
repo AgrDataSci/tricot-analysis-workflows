@@ -12,7 +12,14 @@ Read SKILL.md before analysing data. It routes each question to a use case and d
 - [AGENTS.md](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/AGENTS.md): rules for AI agents
 - [decisions/README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/decisions/README.md): methodological decision records
 - [README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/README.md): overview and use-case table
+- [requirements-python.txt](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt) and [requirements-pygosset.txt](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt): the Python ports at the commits every parity test passed with, installed in that order, the second with --no-deps
 
-## Related
+## Related layers
 
-- [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base): the evidence base on tricot and product testing
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer, with a [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md) of the terms used across them
+- [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): the open trial data, one file per trial and three Parquet tables for questions across trials
+- [environment-data](https://raw.githubusercontent.com/AgrDataSci/environment-data/main/SKILL.md): daily weather, elevation and soil for trial sites, with climatrends indices
+- [tricot-knowledge-base](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/SKILL.md): the published evidence, as verified paper cards
+- [template-repo-data-analysis](https://raw.githubusercontent.com/AgrDataSci/template-repo-data-analysis/main/SKILL.md): the template for reproducible, citable analysis projects
+- [maniva-reports](https://raw.githubusercontent.com/AgrDataSci/maniva-reports/main/SKILL.md): technical and annual reports from trial data
+- Python ports [pyPlackettLuce](https://raw.githubusercontent.com/AgrDataSci/pyPlackettLuce/main/README.md), [pygosset](https://raw.githubusercontent.com/AgrDataSci/pygosset/main/README.md) and [pyclimatrends](https://raw.githubusercontent.com/AgrDataSci/pyclimatrends/main/README.md): PlackettLuce, gosset and climatrends in Python, installed at the commits pinned in [requirements-python.txt](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt) and [requirements-pygosset.txt](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt)
