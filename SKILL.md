@@ -58,6 +58,8 @@ The R scripts are the source of truth. Every method, default and change starts i
 
 Every use case except `can-farmer-ratings-be-analysed-as-rankings` also carries a Python translation in `script/python/`, written with the Python ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends). Its test `tests/test_python_parity.py` checks it against reference outputs that the R workflow writes to `tests/reference/`. The ratings use case has none, because its R tests do not pass yet.
 
+To read a ClimMob project in Python, use [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools), the port of ClimMobTools 1.9.0, pinned in `requirements-python.txt`. `getDataCM()`, `rankTricot()` and the export functions keep the names and arguments of R. Keep the API key in the environment variable `CLIMMOB_KEY`, never in a script.
+
 What the Python translations cannot reproduce exactly is listed in the section "In Python" of each use-case README. In short
 - `do-user-groups-prefer-different-varieties`, the default clustering (VarSelLCM) is R only. Run it in R, or report that it was not run.
 - `do-on-farm-and-on-station-results-agree` and `which-measured-traits-explain-preference`, the mixed models are fitted by `script/python/lmm.py`, a REML fit of the lme4 model, which agrees with lme4 to about 1e-4.
@@ -123,7 +125,7 @@ Follow `AGENTS.md`. In short:
 
 The workflows use PlackettLuce, gosset, climatrends, qvcalc, partykit, cluster and lme4. gosset and climatrends are installed from GitHub (`AgrDataSci/gosset`, `AgrDataSci/climatrends`). Function arguments change between versions, so check the version the user has and say which version the advice applies to.
 
-In Python, the ports pyPlackettLuce, pygosset and pyclimatrends mirror PlackettLuce 0.4.5, gosset 2.0.1 and climatrends 1.3.0. They are experimental and installed from GitHub at the commits pinned in `requirements-python.txt` and `requirements-pygosset.txt`. Each lists its R counterparts in `docs/r-to-python.md` and its known differences in `docs/compatibility.md`.
+In Python, the ports pyPlackettLuce, pygosset, pyclimatrends and pyClimMobTools mirror PlackettLuce 0.4.5, gosset 2.0.1, climatrends 1.3.0 and ClimMobTools 1.9.0. They are experimental and installed from GitHub at the commits pinned in `requirements-python.txt` and `requirements-pygosset.txt`. Each lists its R counterparts in `docs/r-to-python.md` and its known differences in `docs/compatibility.md`.
 
 ## Credit
 
