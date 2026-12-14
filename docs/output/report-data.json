@@ -16,21 +16,12 @@
       "institution": "Bioversity International"
     },
     {
-      "name": "Joost van Heerwaarden",
-      "institution": "Wageningen University"
-    },
-    {
-      "name": "Hugo Dorado-Betancourt",
-      "institution": "Wageningen University"
-    },
-    {
       "name": "Jacob van Etten",
       "institution": "Bioversity International"
     }
   ],
   "institutions": [
-    "Bioversity International",
-    "Wageningen University"
+    "Bioversity International"
   ],
   "status": null,
   "licence": "CC BY 4.0",
