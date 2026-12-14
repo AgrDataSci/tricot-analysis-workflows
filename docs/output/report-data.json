@@ -1,0 +1,45 @@
+{
+  "schema": "maniva-reports/report-data/0.1",
+  "title": "Analytical workflows for product testing with users in agriculture",
+  "subtitle": "AI-ready reasoning from rankings to decisions",
+  "type": "working_paper",
+  "reporting_year": null,
+  "period": null,
+  "corporate_author": null,
+  "authors": [
+    {
+      "name": "Kauê de Sousa",
+      "institution": "Bioversity International"
+    },
+    {
+      "name": "Brayden Youngberg",
+      "institution": "Bioversity International"
+    },
+    {
+      "name": "Joost van Heerwaarden",
+      "institution": "Wageningen University"
+    },
+    {
+      "name": "Hugo Dorado-Betancourt",
+      "institution": "Wageningen University"
+    },
+    {
+      "name": "Jacob van Etten",
+      "institution": "Bioversity International"
+    }
+  ],
+  "institutions": [
+    "Bioversity International",
+    "Wageningen University"
+  ],
+  "status": "Draft for review by the authors",
+  "licence": "CC BY 4.0",
+  "handle": null,
+  "data_source": "https://github.com/AgrDataSci/tricot-analysis-workflows",
+  "generated_with": "maniva-reports",
+  "maniva_citation": "de Sousa K, Laporte M-A, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J. 2026. maniva. An open commons for agricultural research. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24011051",
+  "overview": [],
+  "reporting_fields": [],
+  "prms_candidates": [],
+  "figures": []
+}

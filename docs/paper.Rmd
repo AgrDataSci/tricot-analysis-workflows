@@ -3,14 +3,14 @@ title: AI-ready analytical workflows for product testing with users in agricultu
 author:
   - name: Kauê de Sousa
     email: k.desousa@cgiar.org
-    affiliation: a,b
+    affiliation: a
     correspondingauthor: true
   - name: Brayden Youngberg
-    affiliation: c
+    affiliation: b
   - name: Joost van Heerwaarden
-    affiliation: d
+    affiliation: c
   - name: Hugo Dorado-Betancourt
-    affiliation: d
+    affiliation: c
   - name: Jacob van Etten
     affiliation: a
 address:
@@ -19,21 +19,17 @@ address:
     city: Montpellier
     country: France
   - code: b
-    organization: Department of Agricultural Sciences, University of Inland Norway
-    city: Hamar
-    country: Norway
-  - code: c
     organization: Climate Action, Bioversity International
     city: Montpellier
     country: France
-  - code: d
-    organization: Wageningen University and Research
+  - code: c
+    organization: Wageningen University
     city: Wageningen
     country: The Netherlands
 abstract: |
   A breeder has data from 150 farmers on 12 bean varieties. She asks an AI assistant which traits drive overall preference, and whether her programme should breed for taste. With no curated source, the assistant writes plausible code from general knowledge. Given old project scripts, it copies them, mistakes included. Neither route tells her whether the method fits the question, or what the answer cannot support.
 
-  tricot-analysis-workflows gives her assistant what it needs to answer as the developers of the methods would. Each workflow starts from a scientific question and follows a decision record that states the default method, its alternatives and its limits. Tests on synthetic data with a known answer run on every change. The repository works as a skill for any AI assistant and as R projects for analysts. It is the analysis layer of maniva, an open commons of evidence, protocols, data and analysis for agricultural research.
+  tricot-analysis-workflows gives her assistant what it needs to answer as the developers of the methods would. Each workflow starts from a scientific question and follows a decision record that states the default method, its alternatives and its limits. Tests on synthetic data with a known answer run on every change. R is the source of truth, and each use case but one carries a Python translation checked against outputs of the R workflow, since most AI assistants cannot run R. The repository works as a skill for AI assistants and as R projects for analysts. It is the analysis layer of maniva, an open commons for agricultural research.
 keywords:
  - demand-led product development
  - product testing with users
@@ -41,6 +37,7 @@ keywords:
  - Plackett-Luce
  - on-farm testing
  - reproducibility
+ - Python
  - AI-ready documentation
  - FAIR principles
 journal: "Zenodo"
@@ -56,7 +53,7 @@ output:
 
 # Suggested citation
 
-> de Sousa, K.; Youngberg, B.; van Heerwaarden, J.; Dorado-Betancourt, H.; van Etten, J. (2026) AI-ready analytical workflows for product testing with users in agriculture. Version 0.1.0. <https://github.com/AgrDataSci/tricot-analysis-workflows>.
+> de Sousa, K.; Youngberg, B.; van Heerwaarden, J.; Dorado-Betancourt, H.; van Etten, J. (2026) Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions. Version 0.1.0. Zenodo. <https://github.com/AgrDataSci/tricot-analysis-workflows>.
 
 The most recent version of the workflows and this paper is always available at the repository link above.
 
@@ -84,44 +81,47 @@ So the breeder pastes the link of maniva into an AI assistant with web access, a
 
 Each step of the answer depends on one part of the repository.
 
-1.  **Routing.** The skill of maniva sends analysis questions here. A routing table in `SKILL.md` matches the question, not a method name, to one of eight use cases, from preferred varieties to the number of participants needed.
-2.  **Decision records.** Before proposing a method, the assistant reads the record on trait associations, one of six. It learns that overall preference is the target, that yield is not assumed to dominate, and that the results show association, not cause.
+1.  **Routing.** The skill of maniva sends analysis questions here. A routing table in `SKILL.md` matches the question, not a method name, to one of 13 use cases, from preferred varieties and the number of participants needed to breakthrough products and the fit to a target product profile.
+2.  **Decision records.** Before proposing a method, the assistant reads the record on trait associations, one of 11. It learns that overall preference is the target, that yield is not assumed to dominate, and that the results show association, not cause.
 3.  **Input checks.** Each use case states its inputs and assumptions. Here the same farmers ranked all traits at one moment, so the approach fits. Had researchers measured cooking time, the assistant would first have asked for the observer, method and units.
 4.  **Known answers.** The assistant adapts the script to the columns of the export. It then runs the tests, whose synthetic data have known drivers of preference, to confirm that the adapted code still finds them. A GitHub Action runs these tests for every use case on every change, so a broken dependency fails a test instead of producing a wrong result.
-5.  **Status labels.** It reports the marginal and partial association of each trait with overall preference, with bootstrap intervals over farmers. It names the status of the use case, from `historical` to `validated-against-original-results`, so the breeder knows how far to trust it.
-6.  **Limits and credit.** It closes with what the results cannot support. A strong link between taste and overall preference does not show that breeding for taste will raise adoption. It credits the team and the publications behind the approach.
+5.  **R or Python.** Most AI assistants cannot run R. The assistant checks once whether R is there and otherwise runs the Python translation of the use case, written with the ports pyPlackettLuce, pygosset and pyclimatrends. A parity test first confirms that the translation gives the reference outputs of the R workflow. The assistant reports the result as a Python translation of the R workflow, checked against R, with the port versions it used.
+6.  **Status labels.** It reports the marginal and partial association of each trait with overall preference, with bootstrap intervals over farmers. It names the status of the use case, from `historical` to `validated-against-original-results`, so the breeder knows how far to trust it.
+7.  **Limits and credit.** It closes with what the results cannot support. A strong link between taste and overall preference does not show that breeding for taste will raise adoption. It credits the team and the publications behind the approach.
 
-Two rules keep the assistant on this path. First, the archive is closed. It keeps the original scripts of 21 projects for provenance and credit. The skill tells assistants not to open, run or recommend them unless the user asks, because they use retired packages and hard-coded paths. Second, we record every departure from archived code. When we analysed a forage trial in Norway, we first estimated the value of more answers by subsampling the real answers. Because the subsamples shared participants with the full data, they overstated accuracy. The use case on the number of participants now simulates new participants. It keeps the biased function as a warning. Its tests check that the function overstates accuracy.
+Two rules keep the assistant on this path. First, the archive is closed. It keeps the original scripts of 23 projects for provenance and credit. The skill tells assistants not to open, run or recommend them unless the user asks, because they use retired packages and hard-coded paths. Second, we record every departure from archived code. When we analysed a forage trial in Norway, we first estimated the value of more answers by subsampling the real answers. Because the subsamples shared participants with the full data, they overstated accuracy. The use case on the number of participants now simulates new participants. It keeps the biased function as a warning. Its tests check that the function overstates accuracy.
 
 ```text
 tricot-analysis-workflows/
 |-- SKILL.md        # Skill instructions and question routing
 |-- AGENTS.md       # Rules for AI agents
+|-- requirements-*.txt  # Python ports pinned to the tested commits
 |-- decisions/      # One decision record per topic
 |-- use-cases/      # One self-contained R project per question
 |   `-- <question>/
 |       |-- README.md  # Question, inputs, approach, limits
 |       |-- script/    # Workflow, functions, synthetic data
-|       `-- tests/     # Tests with a known answer
+|       |   `-- python/  # Python translation of the R workflow
+|       `-- tests/     # Tests with a known answer, R reference outputs
 `-- archive/        # Original project scripts, closed
 ```
 
 # Using the workflows
 
-Like the breeder, users can paste the link of maniva into any assistant with web access, upload the skill to Claude or clone it into the skills directory of Claude Code. Analysts who work in R open the `.Rproj` file of a use case, run `script/01-analysis.R`, swap in their own data and run `tests/run-tests.R`. Through the other layers of the suite, an assistant can also run a workflow on the published trials of a crop and region and compare the results with earlier studies.
+Like the breeder, users paste the link of maniva into an AI assistant with web access [@deSousaManiva2026]. maniva is tested with Claude and ChatGPT, and other assistants give weaker answers for now. No installation is needed. Analysts who work in R open the `.Rproj` file of a use case, run `script/01-analysis.R`, swap in their own data and run `tests/run-tests.R`. Analysts who work in Python install the pinned ports, run `tests/test_python_parity.py` and then `script/python/01-analysis.py`. Through the other layers of the suite, an assistant can also run a workflow on the published trials of a crop and region and compare the results with earlier studies.
 
-Contributors copy the template, write the question, assumptions, alternatives and limits before the code, simulate data with a known answer and open a pull request. Continuous testing covers the new use case from its first commit.
+Contributors copy the template, write the question, assumptions, alternatives and limits before the code, simulate data with a known answer and open a pull request. Continuous testing covers the new use case from its first commit. A change starts in R. The R reference outputs are then regenerated and the Python translation is updated until its parity test passes, so Python never carries a step that R lacks.
 
 # Limitations
 
-The workflows document how our group approaches these questions. They guide the breeder's choices but do not make them for her. The decision records state our reasoning, not independent validation of the methods they cite. Tests on synthetic data show that the code recovers a known answer when the model's assumptions hold, not that the assumptions hold for her data. We have not yet validated any use case against the original published results. The workflows are in R only. Finally, the assistant must follow the rules in the skill. No code test can check that it does.
+The workflows document how our group approaches these questions. They guide the breeder's choices but do not make them for her. The decision records state our reasoning, not independent validation of the methods they cite. Tests on synthetic data show that the code recovers a known answer when the model's assumptions hold, not that the assumptions hold for her data. We have not yet validated any use case against the original published results. One use case, on farmer ratings analysed as rankings, does not yet pass its tests and has no Python translation. In the others, the Python translations reproduce R except where the ports lack a method, such as the default clustering of user groups, and where bootstraps and simulations draw different random numbers, so their results differ within sampling error. Finally, the assistant must follow the rules in the skill. No code test can check that it does.
 
 # Code and data availability
 
-The workflows, decision records, archive and this paper are openly available on GitHub at <https://github.com/AgrDataSci/tricot-analysis-workflows> under the MIT license. Synthetic data are generated by the scripts in each use case. No personal data are included.
+The workflows, decision records, archive and this paper are openly available on GitHub at <https://github.com/AgrDataSci/tricot-analysis-workflows> under the MIT license. Each release is archived on Zenodo, without the archive of original project scripts, which stays on GitHub. Synthetic data are generated by the scripts in each use case. The worked examples on open data read trials from tricot-data under CC0 1.0. No personal data are included.
 
 # Acknowledgments
 
-This work is part of the CGIAR Digital Transformation Accelerator. We thank all funders who supported this research through their contributions to the CGIAR Trust Fund (<https://www.cgiar.org/funders/>). [Additional grants to be confirmed.] We thank the co-authors of all studies whose scripts are kept in the archive. We thank the farmers and consumers who took part in the trials.
+This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4, by the Gates Foundation through 1000FARMS (INV-031561), and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project (CONT-1773). We thank all funders who supported this research through their contributions to the CGIAR Trust Fund (<https://www.cgiar.org/funders/>). We thank the co-authors of all studies whose scripts are kept in the archive. We thank the farmers and consumers who took part in the trials.
 
 # References
