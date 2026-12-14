@@ -33,7 +33,7 @@ highlights: []
 
 colophon:
   title: "Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions"
-  citation: "de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions. Working Paper. CGIAR Accelerator for Digital Transformation."   # add the Zenodo concept DOI after the first release
+  citation: "de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions. Working Paper. CGIAR Accelerator for Digital Transformation. https://doi.org/10.5281/zenodo.25201215"   # the concept DOI of the repository, as the environment-data paper cites its layer
   handle: ""                # CGSpace handle, empty until issued
   licence: "CC BY 4.0"
   acknowledgements: "This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4, by the Gates Foundation through 1000FARMS (INV-031561), and by CGIAR Breeding for Tomorrow through the project Enabling Breakthrough Product Delivery through Regional Breeding Networks, funded by the Gates Foundation through CIMMYT (subgrant BRS_2026_499). We thank the Tanzania Agricultural Research Institute (TARI) and the farmers of the groundnut trials for publishing their data openly in tricot-data, and the co-authors of the studies whose scripts are kept in the archive of the repository."

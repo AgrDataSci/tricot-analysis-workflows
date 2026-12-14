@@ -28,4 +28,4 @@ The renderer needs the Python packages markdown and pyyaml, Google Chrome or Chr
 
 ## Status
 
-Draft for review by the authors. The counts in the text come from the files of this repository on 14 December 2026. The pilot ran on the same day, and its analysis level is python-checked, with 1,601 of 1,601 reference values matching R in `output/tables/reference-check.csv`. After the first GitHub release, add the Zenodo concept DOI to the citation in `report.yml` and to the reference of the repository in `content/report.md`. Set `approved: true` in `report.yml` once the authors approve the text, render again and deposit the PDF on CGSpace. Put the CGSpace handle in `colophon.handle` when CGSpace issues it.
+Draft for review by the authors. The counts in the text come from the files of this repository on 14 December 2026. The pilot ran on the same day, and its analysis level is python-checked, with 1,601 of 1,601 reference values matching R in `output/tables/reference-check.csv`. Set `approved: true` in `report.yml` once the authors approve the text, render again and deposit the PDF on CGSpace. Put the CGSpace handle in `colophon.handle` when CGSpace issues it.

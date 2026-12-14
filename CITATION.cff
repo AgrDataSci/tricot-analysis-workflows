@@ -34,6 +34,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-7554-2558"
 license: MIT
 repository-code: "https://github.com/AgrDataSci/tricot-analysis-workflows"
+doi: "10.5281/zenodo.25201215"
 version: "0.1.0"
 date-released: "2026-12-14"
 keywords:
