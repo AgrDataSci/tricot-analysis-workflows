@@ -1,0 +1,77 @@
+{
+  "title": "Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "publication_date": "2026-12-14",
+  "description": "<p>Tested R workflows for the main questions asked of tricot, on-farm ranking and consumer concept testing data, from Bioversity International and Wageningen University. Each of the 13 use cases starts from a scientific question and follows a decision record that states the default method, its alternatives and what the results cannot support. Each runs on synthetic data with a known answer and carries tests.</p><p>R is the source of truth. Twelve use cases carry a Python translation, written with the Python ports pyPlackettLuce, pygosset and pyclimatrends and checked against reference outputs of the R workflow, for people and AI assistants that cannot run R. The repository works as a skill for AI assistants and is the analysis layer of maniva, an open commons for agricultural research (<a href=\"https://doi.org/10.5281/zenodo.24011051\">10.5281/zenodo.24011051</a>).</p><p>The folder archive/, which keeps about ten years of original project scripts for provenance and credit, stays on GitHub and is left out of this deposit. It is not maintained and is not a source of code to reuse.</p><p>tricot stands for triadic comparison of technology options. Repository: <a href=\"https://github.com/AgrDataSci/tricot-analysis-workflows\">github.com/AgrDataSci/tricot-analysis-workflows</a>.</p>",
+  "creators": [
+    {
+      "name": "de Sousa, Kauê",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-7571-7845"
+    },
+    {
+      "name": "Youngberg, Brayden",
+      "affiliation": "Bioversity International",
+      "orcid": "0009-0008-0103-0208"
+    },
+    {
+      "name": "van Heerwaarden, Joost",
+      "affiliation": "Wageningen University",
+      "orcid": "0000-0002-4959-3914"
+    },
+    {
+      "name": "Dorado-Betancourt, Hugo",
+      "affiliation": "Wageningen University",
+      "orcid": "0000-0002-0103-7505"
+    },
+    {
+      "name": "van Etten, Jacob",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-7554-2558"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "tricot",
+    "maniva",
+    "Plackett-Luce",
+    "on-farm testing",
+    "product testing",
+    "plant breeding",
+    "citizen science",
+    "reproducibility",
+    "AI-ready documentation",
+    "R",
+    "Python"
+  ],
+  "notes": "Funding: CGIAR Digital Transformation Accelerator, package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4; Gates Foundation, 1000FARMS (INV-031561); Kingdom of Norway through the Global Crop Diversity Trust under the BOLD project (CONT-1773).",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-analysis-workflows",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24011051",
+      "relation": "isPartOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.17112491",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.15224388",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ]
+}

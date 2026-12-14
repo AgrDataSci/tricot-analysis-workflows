@@ -14,7 +14,7 @@ type: software
 authors:
   - family-names: "de Sousa"
     given-names: "Kauê"
-    affiliation: "Bioversity International (CGIAR); University of Inland Norway"
+    affiliation: "Bioversity International (CGIAR)"
     orcid: "https://orcid.org/0000-0002-7571-7845"
   - family-names: "Youngberg"
     given-names: "Brayden"
@@ -27,6 +27,7 @@ authors:
   - family-names: "Dorado-Betancourt"
     given-names: "Hugo"
     affiliation: "Wageningen University"
+    orcid: "https://orcid.org/0000-0002-0103-7505"
   - family-names: "van Etten"
     given-names: "Jacob"
     affiliation: "Bioversity International (CGIAR)"
@@ -34,7 +35,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/AgrDataSci/tricot-analysis-workflows"
 version: "0.1.0"
-date-released: "2026-10-31"
+date-released: "2026-12-14"
 keywords:
   - tricot
   - 1000FARMS

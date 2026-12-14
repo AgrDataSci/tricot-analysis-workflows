@@ -1,7 +1,7 @@
 <!-- badges: start -->
 [![Use cases](https://github.com/AgrDataSci/tricot-analysis-workflows/actions/workflows/use-cases.yml/badge.svg)](https://github.com/AgrDataSci/tricot-analysis-workflows/actions/workflows/use-cases.yml)
-[![ProjStatus](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![Lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![ProjStatus](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Lifecycle](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/LICENSE)
 <!-- badges: end -->
 
@@ -88,7 +88,7 @@ The R scripts are the source of truth. A use case with a `script/python/` folder
 Every use case carries one label.
 
 - **historical** means the code was used in a past analysis and has not been reviewed since.
-- **reviewed-not-executed** means the code and reasoning were reviewed but not run.
+- **reviewed-not-executed** means the code and reasoning were reviewed but not run. GitHub Actions still runs it, but a failure does not stop the other use cases from passing.
 - **tested-on-synthetic-data** means the workflow runs and passes its tests on synthetic data.
 - **validated-against-original-results** means the workflow reproduces the results of the original study.
 
@@ -98,7 +98,7 @@ These workflows document how our team has approached particular questions. They 
 
 ## Authors
 
-- Kauê de Sousa, Bioversity International and University of Inland Norway
+- Kauê de Sousa, Bioversity International
 - Brayden Youngberg, Bioversity International
 - Joost van Heerwaarden, Wageningen University
 - Hugo Dorado-Betancourt, Wageningen University

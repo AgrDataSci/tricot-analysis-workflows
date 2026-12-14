@@ -1,0 +1,28 @@
+# Changelog
+
+This file records every release and every correction. Corrections never replace past content silently. Each entry under Corrections says what changed, why, and which commit changed it.
+
+Changes made before this file existed are recorded in the [commit history](https://github.com/AgrDataSci/tricot-analysis-workflows/commits/main).
+
+## 0.1.0 (14 December 2026)
+
+First release, archived on Zenodo.
+
+### Added
+
+- 13 use cases, each a question-first R project with synthetic data and tests. They cover preferred varieties, the number of participants, traits that drive preference, user groups, climate and environment, on-farm against on-station results, measured traits, repeatability within segments, breakthrough products, target product profiles, consumer concepts, data synthesis of heterogeneous trials and farmer ratings as rankings.
+- 11 decision records in `decisions/`, each with the default method, its alternatives and what the results cannot support.
+- Python translations in `script/python/` of 12 use cases, written with pyPlackettLuce, pygosset and pyclimatrends and checked against reference outputs of the R workflow by `tests/test_python_parity.py`. The R scripts stay the source of truth. The ports are pinned in `requirements-python.txt` and `requirements-pygosset.txt`.
+- `SKILL.md`, `AGENTS.md` and `llms.txt`, so AI assistants route each question to a use case and decision record and run Python by default.
+- `archive/`, the original scripts of 23 projects, kept for provenance and credit. It stays on GitHub and is left out of the Zenodo deposit through `.gitattributes`.
+- `docs/paper.Rmd`, a draft software paper, and a working paper for CGSpace on Deliverable 4 of the CGIAR Digital Transformation Accelerator package AI Phenotyping Recommender for Late-Stage Breeding.
+- `.zenodo.json` and this changelog.
+
+### Known limits
+
+- `can-farmer-ratings-be-analysed-as-rankings` is labelled reviewed-not-executed. Its tree tests do not pass, so it has no Python translation yet. GitHub Actions still runs it, but its failure does not turn the run red.
+- No use case is yet validated against the results of the original study.
+
+### Corrections
+
+None yet.
