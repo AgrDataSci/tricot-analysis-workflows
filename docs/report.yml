@@ -38,16 +38,19 @@ colophon:
   licence: "CC BY 4.0"
   acknowledgements: "This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4, by the Gates Foundation through 1000FARMS (INV-031561), and by CIMMYT through the BRS grant (BRS_2026_499). We thank the Tanzania Agricultural Research Institute (TARI) and the farmers of the groundnut trials for publishing their data openly in tricot-data, and the co-authors of the studies whose scripts are kept in the archive of the repository."
   ai_statement: ""
-  generated_by: "This paper was generated with artificial intelligence through maniva (de Sousa et al. 2026), an open commons for agricultural research, following the maniva-reports standard. maniva is developed under the CGIAR Digital Transformation Accelerator. An AI assistant read the files of the repository and drafted the text from them. Every count in the text comes from the files of the repository at the date of the paper, and the numbers of the pilot come from the README of the use case that computed them."
+  generated_by: "This paper was generated with artificial intelligence through maniva (de Sousa et al. 2026), an open commons for agricultural research, following the maniva-reports standard. maniva is developed under the CGIAR Digital Transformation Accelerator. An AI assistant read the files of the repository and drafted the text from them. Every count in the text comes from the files of the repository at the date of the paper. The pilot ran the Python translation of the use case with the pinned ports, checked against the R reference values."
 
 approved: false   # set to true once the authors approve the text
 
 cover_photo: null
-figure_widths: {}
+figure_widths:     # the saved width of each figure, so its smallest text prints at 7 pt
+  fig-beat-the-check.png: 97
+  fig-what-drives-choice.png: 109
 page_break_before: []
 exclude_sections: []
 output_name: tricot-analysis-workflows-working-paper-2026
-analysis_level: none   # no new analysis, the paper describes the workflows and quotes the pilot from its use case
+analysis_level: python-checked   # the pilot ran the use case's Python translation with the pinned ports, see script/pilot-groundnut.py
+parity_check: output/tables/reference-check.csv   # 1,601 values of the groundnut outputs against the R reference of the use case
 
 data:
   source: "https://github.com/AgrDataSci/tricot-analysis-workflows"

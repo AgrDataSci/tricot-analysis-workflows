@@ -4,9 +4,9 @@
 
 - **Thirteen questions, one route each.** The workflows answer the questions breeding teams ask of late-stage on-farm testing, from which varieties farmers prefer to whether a variety fits the target product profile of the programme.
 - **Reasoning before code.** Each question follows one of 11 decision records that state the default method, its alternatives and what the results cannot support.
-- **Tested, in R and Python.** Every workflow runs on synthetic data with a known answer at each change. R is the source of truth, and 12 workflows carry a Python translation checked against 130 reference outputs of R, so AI assistants without R give the R results.
+- **Tested, in R and Python.** Every workflow runs on synthetic data with a known answer at each change. R is the source of truth, and 12 workflows carry a Python translation checked against 130 reference outputs of R, so AI assistants without R give the R results. The Python ports are released with this deliverable.
 - **Across data sources.** The workflows join farmer rankings with station trials, lab measurements, daily weather, household covariates and target product profiles.
-- **Piloted on open data.** On five groundnut trials of TARI in Tanzania, with 1,186 farmers, the product profile workflow found two varieties that beat the commercial check and showed that farmers and the profile weigh traits differently.
+- **Piloted through an AI assistant.** On five groundnut trials of TARI in Tanzania, with 1,186 farmers, an assistant ran the product profile workflow in Python, checked against R. It found two varieties that farmers prefer to the commercial check and showed that farmers and the profile weigh traits differently.
 
 ## Background
 
@@ -60,21 +60,44 @@ A user pastes the link of maniva into Claude or ChatGPT, attaches the trial data
 
 1. **Route.** `SKILL.md` matches the question to a use case and a decision record.
 2. **Read.** The assistant reads the decision record and the use case before it proposes a method, and asks for missing metadata such as the observer, units or planting dates.
-3. **Run in R or Python.** The assistant checks once whether R is there. Otherwise it installs the Python ports pyPlackettLuce, pygosset and pyclimatrends at the commits pinned in the repository, runs the parity test and then the Python translation. It reports the result as a Python translation of the R workflow, checked against R, with the port versions.
+3. **Run in R or Python.** The assistant checks once whether R is there. Otherwise it installs the Python ports pyPlackettLuce, pygosset and pyclimatrends (de Sousa 2026a, 2026b, 2026c) at the commits pinned in the repository, runs the parity test and then the Python translation. It reports the result as a Python translation of the R workflow, checked against R, with the port versions.
 4. **Report.** The answer gives the status label, the n behind each estimate, its uncertainty and what the results cannot support, and credits the team and the publications behind the method.
 
-R stays the source of truth. A change starts in R and its decision record, the R reference outputs are regenerated, and only then is the Python updated until its parity test passes. Python never carries a step that R lacks. GitHub Actions runs the R tests, the analysis and the parity tests of every use case at each change. pyClimMobTools reads ClimMob projects directly, so an assistant can start from the trial platform itself.
+R stays the source of truth. A change starts in R and its decision record, the R reference outputs are regenerated, and only then is the Python updated until its parity test passes. Python never carries a step that R lacks. GitHub Actions runs the R tests, the analysis and the parity tests of every use case at each change. pyClimMobTools (de Sousa 2026d) reads ClimMob projects directly, so an assistant can start from the trial platform itself. Each port mirrors its R package, PlackettLuce (Turner et al. 2020), gosset (de Sousa et al. 2023), climatrends and ClimMobTools, and is tested against values computed in R.
 
 ## Pilot, groundnut in Tanzania
 
-The product profile workflow ran on the five groundnut trials of the Tanzania Agricultural Research Institute (TARI) published in tricot-data, from 2021 to 2024-25. Overall preference came from 1,186 farmers. The check was Mnanje 2009, the commercial variety grown in every season. The profiles were TPP00413, TPP00414 and TPP00420 of the ESA groundnut breeding team, retrieved from GloMIP. The workflow asks four questions in turn.
+We ran the product profile workflow the way a breeding team would, through an AI assistant. The data are the five groundnut trials of the Tanzania Agricultural Research Institute (TARI) in tricot-data, from 2021 to 2024-25, with overall preference from 1,186 farmers. The check is Mnanje 2009, the commercial variety grown in every season, and the profiles are TPP00413, TPP00414 and TPP00420 of the ESA groundnut breeding team in GloMIP.
 
-- **Does it beat the check?** Of the 29 entries ranked by at least 50 farmers, TARIKA 2 and Naliendele 2016 clearly beat Mnanje 2009 over five seasons, with a probability of being preferred of 0.62 (SE 0.06) and 0.58 (SE 0.05). Fourteen entries were clearly below the check.
-- **What drives choice?** Grain colour (Kendall tau 0.69), marketability (0.66) and grain size (0.62) led, then yield (0.46). Disease resistance (0.13) barely related to overall preference, in line with Daudi et al. (2026).
-- **Does it hold across zones?** Not clearly. Every release beat the check in the Central zone and none in the Southern zone, but the Plackett-Luce tree on season and zone found no split. The zone pattern is a lead to test, not a result.
-- **Does it pass the profile gate?** No entry passed the full gate of essential traits, and 36 of the 44 that failed did so on kernel size. The profile weights put disease resistance first (0.16) where farmers put it near last (0.03).
+### The exchange
 
-For a breeding team the pilot gives three inputs to an advancement decision. Two released varieties earn their place over the check, the profile under-weights what drives farmers' choice, and the zone pattern tells where to place the next trials. The numbers come from the README of the use case, from a Python run that the R workflow reproduced within 0.005 for every reliability and Kendall tau.
+The assistant was Claude, on 14 December 2026, with the repository at its current version. We wrote the breeder's question for this paper and shortened the answer. Every step of the answer happened in that session, and every number comes from its run.
+
+> **Breeder.** We ran tricot trials of groundnut in Tanzania for five seasons. Which entries beat Mnanje 2009, what drives farmers' choice, and does anything fit our product profile TPP00420? https://github.com/AgrDataSci/maniva
+>
+> **Assistant.** Your question is about the fit to a target product profile, so I follow the use case `does-this-variety-fit-the-product-profile` and its decision record. The use case already holds your five trials, taken from tricot-data. R is not installed here, so I installed the Python ports pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 at the commits the repository pins and ran the parity test, which passed (3 of 3). The results below are the Python translation of the R workflow, checked against R.
+>
+> **Beat the check.** Of the 29 entries that at least 50 farmers ranked, TARIKA 2 and Naliendele 2016 are preferred to Mnanje 2009, with a probability of 0.62 (SE 0.05, 58 farmers) and 0.58 (SE 0.04, 128 farmers). Eighteen are not distinguishable from the check and nine are less preferred (Figure 1).
+>
+> **What drives choice.** Grain colour (Kendall tau 0.69), marketability (0.66) and grain size (0.62) follow overall preference most closely, then yield (0.45). Disease resistance (0.13) barely relates to it (Figure 2).
+>
+> **Does it hold across environments.** A Plackett-Luce tree on season and agroecological zone finds no split among the 1,178 farmers with a zone, so these data give no evidence that the ranking changes across seasons or zones.
+>
+> **Profile gate.** No entry passes the full gate of essential traits for TPP00420. Of the 46 that fail, 37 fail on grain size, and 9 entries have too few farmers for a verdict. Naliendele 2016 fails on maturity alone. The profile weights disease resistance most (0.16), where farmers weigh it 0.03, and gives grain colour and grain size 0.11 each, where farmers weigh them 0.18 and 0.16.
+>
+> **What this cannot show.** Rankings say whether farmers prefer an entry to the check, not whether it meets the maturity days or seed weight of the profile. Those need station data. Rankings do not establish adoption or market share.
+
+![Probability of being preferred to the check](output/figures/fig-beat-the-check.png)
+
+*Figure 1. Probability that a farmer prefers each entry to the commercial check Mnanje 2009, all five seasons pooled, for the 29 entries ranked by at least 50 farmers. Bars are 95% intervals. An entry is above or below the check where its interval excludes 0.5. Plackett-Luce model with pyPlackettLuce, reliability with pygosset.*
+
+![Kendall tau of each trait with overall preference](output/figures/fig-what-drives-choice.png)
+
+*Figure 2. Kendall tau between each trait ranking and the overall ranking of the same farmer, with the number of farmers who ranked both in brackets. Computed with the use case's Python translation.*
+
+### What the breeding team gets
+
+The pilot gives three inputs to an advancement decision. Two released varieties earn their place over the check. The profile weighs traits differently from the farmers who chose among the entries, which is a point to raise with the product profile team. And the one gap that stops Naliendele 2016, maturity, is a question for station data. The run took under two minutes, with the method, the checks and the limits that the team would have applied.
 
 ## Why it matters
 
@@ -98,11 +121,20 @@ In the pilot, rankings say whether farmers prefer an entry to the check, not whe
 
 ## Data and code availability
 
-The workflows, decision records, tests and Python translations are at <https://github.com/AgrDataSci/tricot-analysis-workflows> under the MIT licence, with version 0.1.0 archived on Zenodo. The archive of original project scripts stays on GitHub only. The synthetic data are written by the scripts of each use case. The pilot reads the TARI groundnut trials b22faa486952, 6cb1e0412309, 7525d0c24f31, f9d88801f7fa and c3c46a31b5cb from tricot-data under CC0 1.0. No personal data are included.
+The workflows, decision records, tests and Python translations are at <https://github.com/AgrDataSci/tricot-analysis-workflows> under the MIT licence, with version 0.1.0 archived on Zenodo. The archive of original project scripts stays on GitHub only. The synthetic data are written by the scripts of each use case.
+
+The pilot reads the TARI groundnut trials b22faa486952, 6cb1e0412309, 7525d0c24f31, f9d88801f7fa and c3c46a31b5cb from tricot-data under CC0 1.0. It ran with Python 3.13, pyPlackettLuce 0.4.5.0 and pygosset 2.0.1.0 at the commits pinned in the repository. `docs/script/pilot-groundnut.py` draws the figures from the outputs of the use case. Its reference check compares 1,601 values of the Python outputs on these data with the R reference of the use case, every reliability, Kendall tau, weight, index and gate verdict and the tree, and all match within 1e-6. The pooled overall reliabilities of Figure 1 come from the same function, on overall preference, which the R reference for these data does not hold. No personal data are included.
+
+The four Python ports are released with this deliverable, each as a Python port of its R package, and archived on Zenodo (de Sousa 2026a, 2026b, 2026c, 2026d).
 
 ## References
 
 - Daudi H, Bujiku AM, Oteng-Frimpong R, Mwololo J, Ojiewo CO, Rathore A, Das B, de Sousa K, Nabateregga M, van Etten J, Shimelis H. 2026. Analysis of genotype-by-environment interaction, farmers' preferences, and gender response in groundnut breeding in Tanzania using triadic comparison of technologies. Food and Energy Security. https://doi.org/10.1002/fes3.70228
+- de Sousa K. 2026a. pyPlackettLuce. Plackett-Luce models for rankings in Python. Version 0.4.5.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pyPlackettLuce
+- de Sousa K. 2026b. pygosset. Tools for data analysis in experimental agriculture in Python. Version 2.0.1.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pygosset
+- de Sousa K. 2026c. pyclimatrends. Climate variability indices for ecological and crop models in Python. Version 1.3.0.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pyclimatrends
+- de Sousa K. 2026d. pyClimMobTools. API client for the ClimMob platform in Python. Version 1.9.0.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pyClimMobTools
+- de Sousa K, Brown D, Steinke J, van Etten J. 2023. gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. https://doi.org/10.1016/j.softx.2023.101402
 - de Sousa K, Laporte M-A, Abate L, Abdulmalik RO, Abidin E, et al. 2025. Global multi-crop agricultural trial data supported by citizen science. tricot-data. Zenodo. https://doi.org/10.5281/zenodo.17112491
 - de Sousa K, Laporte M-A, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J. 2026. maniva. An open commons for agricultural research. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24011051
 - de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions. Version 0.1.0. https://github.com/AgrDataSci/tricot-analysis-workflows

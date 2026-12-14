@@ -1,0 +1,1602 @@
+output,id,index,value,got,ok
+reliability,yield_rank|ICGIL 14466,reliability,0.433076101031,0.43307610103067107,True
+reliability,yield_rank|ICGIL 14466,se,0.0336090868124,0.03360908626882775,True
+reliability,yield_rank|ICGIL 17105,reliability,0.519709309648,0.5197093096477752,True
+reliability,yield_rank|ICGIL 17105,se,0.039092746921,0.039092746153120694,True
+reliability,yield_rank|ICGIL 17113,reliability,0.500412404034,0.5004124040344167,True
+reliability,yield_rank|ICGIL 17113,se,0.0346163191115,0.034616318545810765,True
+reliability,yield_rank|ICGIL 17120,reliability,0.558848669946,0.5588486699463877,True
+reliability,yield_rank|ICGIL 17120,se,0.0972046390678,0.0972046390226553,True
+reliability,yield_rank|ICGIL 17123,reliability,0.353317283452,0.3533172834521216,True
+reliability,yield_rank|ICGIL 17123,se,0.0492503640963,0.04925036387823678,True
+reliability,yield_rank|ICGV 15074,reliability,0.329123460141,0.32912346014138394,True
+reliability,yield_rank|ICGV 15074,se,0.0612852913722,0.06128529123437332,True
+reliability,yield_rank|ICGV 16013,reliability,0.392791836712,0.3927918367121924,True
+reliability,yield_rank|ICGV 16013,se,0.0589978013762,0.05899780107454439,True
+reliability,yield_rank|ICGV 16017,reliability,0.407267145313,0.4072671453132598,True
+reliability,yield_rank|ICGV 16017,se,0.0629616118454,0.06296161164574643,True
+reliability,yield_rank|ICGV 16673,reliability,0.46264976655,0.4626497665501597,True
+reliability,yield_rank|ICGV 16673,se,0.070856533905,0.07085653388098256,True
+reliability,yield_rank|ICGV 171050,reliability,0.398064812152,0.39806481215244577,True
+reliability,yield_rank|ICGV 171050,se,0.0602425056577,0.060242505340228736,True
+reliability,yield_rank|ICGV-SM 02724,reliability,0.473809387334,0.47380938733436784,True
+reliability,yield_rank|ICGV-SM 02724,se,0.0776190251682,0.07761902536318,True
+reliability,yield_rank|ICGV-SM 03707,reliability,0.475704584259,0.47570458425903395,True
+reliability,yield_rank|ICGV-SM 03707,se,0.0922569358639,0.09225693577897426,True
+reliability,yield_rank|ICGV-SM 0371,reliability,0.478804986237,0.4788049862366367,True
+reliability,yield_rank|ICGV-SM 0371,se,0.0816705644895,0.08167056433429248,True
+reliability,yield_rank|ICGV-SM 05534,reliability,0.429417949691,0.4294179496912063,True
+reliability,yield_rank|ICGV-SM 05534,se,0.0311325663819,0.031132565601966034,True
+reliability,yield_rank|ICGV-SM 05657,reliability,0.432423737595,0.4324237375947679,True
+reliability,yield_rank|ICGV-SM 05657,se,0.0806192159754,0.08061921583848819,True
+reliability,yield_rank|ICGV-SM 06525,reliability,0.531010872152,0.5310108721515439,True
+reliability,yield_rank|ICGV-SM 06525,se,0.0586516500183,0.05865164983224691,True
+reliability,yield_rank|ICGV-SM 06629,reliability,0.408300127577,0.4083001275774563,True
+reliability,yield_rank|ICGV-SM 06629,se,0.0805002876847,0.08050028755018324,True
+reliability,yield_rank|ICGV-SM 10014,reliability,0.409526783927,0.40952678392734687,True
+reliability,yield_rank|ICGV-SM 10014,se,0.0389947842417,0.038994783587813164,True
+reliability,yield_rank|ICGV-SM 15607,reliability,0.389199401235,0.38919940123514724,True
+reliability,yield_rank|ICGV-SM 15607,se,0.0642274682523,0.06422746840841848,True
+reliability,yield_rank|ICGV-SM 15621,reliability,0.436736304816,0.4367363048162706,True
+reliability,yield_rank|ICGV-SM 15621,se,0.0620528029162,0.06205280273138536,True
+reliability,yield_rank|ICGV-SM 16514,reliability,0.376903835624,0.3769038356242295,True
+reliability,yield_rank|ICGV-SM 16514,se,0.0373429149525,0.03734292026384872,True
+reliability,yield_rank|ICGV-SM 16524,reliability,0.397311396088,0.39731139608784544,True
+reliability,yield_rank|ICGV-SM 16524,se,0.031279768428,0.031279767774797795,True
+reliability,yield_rank|ICGV-SM 16528,reliability,0.376713651089,0.3767136510889157,True
+reliability,yield_rank|ICGV-SM 16528,se,0.0358698543376,0.03586986002435677,True
+reliability,yield_rank|ICGV-SM 16558,reliability,0.516234088889,0.5162340888893419,True
+reliability,yield_rank|ICGV-SM 16558,se,0.0684599352945,0.06845993525475724,True
+reliability,yield_rank|ICGV-SM 16571,reliability,0.514236281673,0.514236281673156,True
+reliability,yield_rank|ICGV-SM 16571,se,0.080359618754,0.08035961860535779,True
+reliability,yield_rank|ICGV-SM 16579,reliability,0.508579193649,0.5085791936486752,True
+reliability,yield_rank|ICGV-SM 16579,se,0.0346222569687,0.034622256439766685,True
+reliability,yield_rank|ICGV-SM 16580,reliability,0.49047856961,0.4904785696099492,True
+reliability,yield_rank|ICGV-SM 16580,se,0.0418693259823,0.04186932512404712,True
+reliability,yield_rank|ICGV-SM 16584,reliability,0.492438928309,0.49243892830924246,True
+reliability,yield_rank|ICGV-SM 16584,se,0.0358458372655,0.03584583618850512,True
+reliability,yield_rank|ICGV-SM 16587,reliability,0.446105866457,0.44610586645695055,True
+reliability,yield_rank|ICGV-SM 16587,se,0.0582447423625,0.05824474219251724,True
+reliability,yield_rank|ICGV-SM 16600,reliability,0.508463259936,0.5084632599357173,True
+reliability,yield_rank|ICGV-SM 16600,se,0.0592558291202,0.059255828963291235,True
+reliability,yield_rank|ICGV-SM 16602,reliability,0.438635832969,0.43863583296945946,True
+reliability,yield_rank|ICGV-SM 16602,se,0.045296698109,0.04529669772802308,True
+reliability,yield_rank|ICGV-SM 16612,reliability,0.449597058036,0.4495970580358899,True
+reliability,yield_rank|ICGV-SM 16612,se,0.0684229273782,0.06842292710238557,True
+reliability,yield_rank|ICGV-SM 16613,reliability,0.382048135944,0.3820481359442225,True
+reliability,yield_rank|ICGV-SM 16613,se,0.0337264193866,0.033726418958410664,True
+reliability,yield_rank|ICGV-SM 16616,reliability,0.443091361283,0.44309136128309407,True
+reliability,yield_rank|ICGV-SM 16616,se,0.0710418545261,0.07104185431758131,True
+reliability,yield_rank|ICGV-SM 16617,reliability,0.423087966869,0.4230879668687934,True
+reliability,yield_rank|ICGV-SM 16617,se,0.0534988488798,0.05349884853478021,True
+reliability,yield_rank|ICGV-SM 16618,reliability,0.450599388635,0.450599388635487,True
+reliability,yield_rank|ICGV-SM 16618,se,0.0307899731116,0.030789972060448922,True
+reliability,yield_rank|ICGV-SM 16629,reliability,0.46246198992,0.4624619899197752,True
+reliability,yield_rank|ICGV-SM 16629,se,0.0705109153578,0.0705109154356508,True
+reliability,yield_rank|ICGV-SM 16630,reliability,0.407638506855,0.40763850685456676,True
+reliability,yield_rank|ICGV-SM 16630,se,0.0342591805748,0.03425918013328677,True
+reliability,yield_rank|ICGV-SM 16634,reliability,0.36667396847,0.36667396847026723,True
+reliability,yield_rank|ICGV-SM 16634,se,0.0604038376789,0.06040383748365724,True
+reliability,yield_rank|ICGV-SM 16636,reliability,0.389442046022,0.3894420460219617,True
+reliability,yield_rank|ICGV-SM 16636,se,0.0636782655631,0.0636782653783945,True
+reliability,yield_rank|ICGV-SM 16637,reliability,0.506670158725,0.5066701587254322,True
+reliability,yield_rank|ICGV-SM 16637,se,0.0445844040529,0.04458440356394289,True
+reliability,yield_rank|ICGV-SM 16645,reliability,0.452701556922,0.4527015569225073,True
+reliability,yield_rank|ICGV-SM 16645,se,0.0351822449234,0.035182244472947655,True
+reliability,yield_rank|ICGV-SM 16646,reliability,0.372464614955,0.3724646149552087,True
+reliability,yield_rank|ICGV-SM 16646,se,0.0772107426157,0.07721074249743487,True
+reliability,yield_rank|ICGV-SM 17533,reliability,0.497561575552,0.4975615755516316,True
+reliability,yield_rank|ICGV-SM 17533,se,0.064328514885,0.06432851471052364,True
+reliability,yield_rank|Local,reliability,0.406686537628,0.4066865376284544,True
+reliability,yield_rank|Local,se,0.0347101383156,0.03471013777228804,True
+reliability,yield_rank|Mangaka 2009,reliability,0.51381619936,0.5138161993598628,True
+reliability,yield_rank|Mangaka 2009,se,0.0339107526838,0.03391075155026263,True
+reliability,yield_rank|Mnanje 2009,reliability,0.5,0.5,True
+reliability,yield_rank|Mnanje 2009,se,0.0303454240848,0.030345423484890832,True
+reliability,yield_rank|NALX-22-18,reliability,0.332352737425,0.33235273742473515,True
+reliability,yield_rank|NALX-22-18,se,0.0307050801512,0.030705084935038984,True
+reliability,yield_rank|NALX-40-18,reliability,0.598186606476,0.5981866064763588,True
+reliability,yield_rank|NALX-40-18,se,0.0920683460774,0.09206834605377223,True
+reliability,yield_rank|Nachi 2015,reliability,0.540061163421,0.5400611634210883,True
+reliability,yield_rank|Nachi 2015,se,0.0757881568625,0.0757881569981807,True
+reliability,yield_rank|Naliendele 2009,reliability,0.467562112592,0.46756211259214764,True
+reliability,yield_rank|Naliendele 2009,se,0.0600072824071,0.060007282165426945,True
+reliability,yield_rank|Naliendele 2016,reliability,0.545974882461,0.5459748824611538,True
+reliability,yield_rank|Naliendele 2016,se,0.0314872866032,0.0314872858093872,True
+reliability,yield_rank|Narinut 2015,reliability,0.606373574187,0.6063735741874554,True
+reliability,yield_rank|Narinut 2015,se,0.0691902786872,0.0691902784384506,True
+reliability,yield_rank|TARIKA 1,reliability,0.558845368722,0.5588453687220707,True
+reliability,yield_rank|TARIKA 1,se,0.044844540435,0.044844540157460866,True
+reliability,yield_rank|TARIKA 2,reliability,0.525187479588,0.5251874795882128,True
+reliability,yield_rank|TARIKA 2,se,0.0523207307161,0.05232073080510263,True
+reliability,yield_rank|Tanzanut 2016,reliability,0.461736439642,0.4617364396420804,True
+reliability,yield_rank|Tanzanut 2016,se,0.0297350083334,0.02973500771977322,True
+reliability,pod_yield_rank|ICGIL 14466,reliability,0.388568234745,0.38856823474547325,True
+reliability,pod_yield_rank|ICGIL 14466,se,0.0323445348697,0.03234453419045602,True
+reliability,pod_yield_rank|ICGIL 17105,reliability,0.470937455425,0.47093745542474064,True
+reliability,pod_yield_rank|ICGIL 17105,se,0.0390652775746,0.0390652764854445,True
+reliability,pod_yield_rank|ICGIL 17113,reliability,0.473326888422,0.4733268884218235,True
+reliability,pod_yield_rank|ICGIL 17113,se,0.0350265755942,0.0350265744417792,True
+reliability,pod_yield_rank|ICGIL 17120,reliability,0.483771166863,0.4837711668630449,True
+reliability,pod_yield_rank|ICGIL 17120,se,0.0959419671455,0.0959419671320354,True
+reliability,pod_yield_rank|ICGIL 17123,reliability,0.339777802907,0.3397778029068832,True
+reliability,pod_yield_rank|ICGIL 17123,se,0.0470403715196,0.04704037134575767,True
+reliability,pod_yield_rank|ICGV 15074,reliability,0.414224928037,0.41422492803674865,True
+reliability,pod_yield_rank|ICGV 15074,se,0.068482799004,0.0684827988895465,True
+reliability,pod_yield_rank|ICGV 16013,reliability,0.400123485891,0.40012348589087426,True
+reliability,pod_yield_rank|ICGV 16013,se,0.0608761421378,0.060876141907859616,True
+reliability,pod_yield_rank|ICGV 16017,reliability,0.499293747847,0.4992937478465735,True
+reliability,pod_yield_rank|ICGV 16017,se,0.0689365385082,0.06893653830008745,True
+reliability,pod_yield_rank|ICGV 16673,reliability,0.420167690401,0.42016769040147306,True
+reliability,pod_yield_rank|ICGV 16673,se,0.0659524226903,0.06595242269749713,True
+reliability,pod_yield_rank|ICGV 171050,reliability,0.451687241772,0.45168724177207803,True
+reliability,pod_yield_rank|ICGV 171050,se,0.0629960386442,0.06299603834078871,True
+reliability,pod_yield_rank|ICGV-SM 02724,reliability,0.427624164993,0.42762416499325817,True
+reliability,pod_yield_rank|ICGV-SM 02724,se,0.0748686156337,0.0748686158354927,True
+reliability,pod_yield_rank|ICGV-SM 03707,reliability,0.418458547589,0.41845854758950546,True
+reliability,pod_yield_rank|ICGV-SM 03707,se,0.0843546538058,0.08435465374779094,True
+reliability,pod_yield_rank|ICGV-SM 05534,reliability,0.371769086057,0.371769086057213,True
+reliability,pod_yield_rank|ICGV-SM 05534,se,0.0296613113583,0.02966131022159879,True
+reliability,pod_yield_rank|ICGV-SM 06525,reliability,0.598971190909,0.5989711909086424,True
+reliability,pod_yield_rank|ICGV-SM 06525,se,0.0813362964073,0.08133629645664997,True
+reliability,pod_yield_rank|ICGV-SM 10014,reliability,0.370667698779,0.3706676987788418,True
+reliability,pod_yield_rank|ICGV-SM 10014,se,0.0376033947252,0.0376033935855663,True
+reliability,pod_yield_rank|ICGV-SM 15607,reliability,0.340633964314,0.34063396431354276,True
+reliability,pod_yield_rank|ICGV-SM 15607,se,0.0594002988729,0.059400299052301986,True
+reliability,pod_yield_rank|ICGV-SM 15621,reliability,0.496557104149,0.49655710414938825,True
+reliability,pod_yield_rank|ICGV-SM 15621,se,0.0678190892324,0.06781908919997659,True
+reliability,pod_yield_rank|ICGV-SM 16514,reliability,0.310519201247,0.3105192012466101,True
+reliability,pod_yield_rank|ICGV-SM 16514,se,0.0332999416811,0.03329994827611221,True
+reliability,pod_yield_rank|ICGV-SM 16524,reliability,0.374765364787,0.37476536478743444,True
+reliability,pod_yield_rank|ICGV-SM 16524,se,0.030027956327,0.030027955223707326,True
+reliability,pod_yield_rank|ICGV-SM 16528,reliability,0.35908223099,0.3590822309903605,True
+reliability,pod_yield_rank|ICGV-SM 16528,se,0.034926190173,0.03492619775841216,True
+reliability,pod_yield_rank|ICGV-SM 16558,reliability,0.416337453174,0.4163374531743064,True
+reliability,pod_yield_rank|ICGV-SM 16558,se,0.0642286682842,0.06422866804003008,True
+reliability,pod_yield_rank|ICGV-SM 16579,reliability,0.465841491567,0.4658414915673971,True
+reliability,pod_yield_rank|ICGV-SM 16579,se,0.0343978919357,0.03439789068773591,True
+reliability,pod_yield_rank|ICGV-SM 16580,reliability,0.42886701151,0.4288670115097111,True
+reliability,pod_yield_rank|ICGV-SM 16580,se,0.0405205696516,0.04052056840835755,True
+reliability,pod_yield_rank|ICGV-SM 16584,reliability,0.474491705534,0.47449170553369213,True
+reliability,pod_yield_rank|ICGV-SM 16584,se,0.035918278027,0.03591827644831852,True
+reliability,pod_yield_rank|ICGV-SM 16587,reliability,0.432288743949,0.4322887439490271,True
+reliability,pod_yield_rank|ICGV-SM 16587,se,0.0789914198464,0.07899141985110947,True
+reliability,pod_yield_rank|ICGV-SM 16600,reliability,0.471913635882,0.47191363588177054,True
+reliability,pod_yield_rank|ICGV-SM 16600,se,0.0835869091142,0.08358690917217848,True
+reliability,pod_yield_rank|ICGV-SM 16602,reliability,0.388405427287,0.3884054272867406,True
+reliability,pod_yield_rank|ICGV-SM 16602,se,0.0514052924501,0.05140529228869095,True
+reliability,pod_yield_rank|ICGV-SM 16612,reliability,0.517398537414,0.5173985374138655,True
+reliability,pod_yield_rank|ICGV-SM 16612,se,0.0698944298329,0.06989442953135994,True
+reliability,pod_yield_rank|ICGV-SM 16613,reliability,0.375158672861,0.3751586728614762,True
+reliability,pod_yield_rank|ICGV-SM 16613,se,0.0325826182945,0.03258261674981061,True
+reliability,pod_yield_rank|ICGV-SM 16616,reliability,0.411917490671,0.41191749067072336,True
+reliability,pod_yield_rank|ICGV-SM 16616,se,0.0676470695,0.06764706925565928,True
+reliability,pod_yield_rank|ICGV-SM 16617,reliability,0.431804279762,0.4318042797623661,True
+reliability,pod_yield_rank|ICGV-SM 16617,se,0.0678478883926,0.06784788813149789,True
+reliability,pod_yield_rank|ICGV-SM 16618,reliability,0.393217541061,0.393217541060985,True
+reliability,pod_yield_rank|ICGV-SM 16618,se,0.0320875399612,0.03208753842280904,True
+reliability,pod_yield_rank|ICGV-SM 16629,reliability,0.402502277262,0.402502277261976,True
+reliability,pod_yield_rank|ICGV-SM 16629,se,0.0643379571005,0.0643379570686467,True
+reliability,pod_yield_rank|ICGV-SM 16630,reliability,0.377338224654,0.3773382246542899,True
+reliability,pod_yield_rank|ICGV-SM 16630,se,0.0329577820312,0.03295778099865643,True
+reliability,pod_yield_rank|ICGV-SM 16634,reliability,0.382473662766,0.3824736627656631,True
+reliability,pod_yield_rank|ICGV-SM 16634,se,0.0616119793253,0.061611979115336835,True
+reliability,pod_yield_rank|ICGV-SM 16636,reliability,0.391633806377,0.39163380637689305,True
+reliability,pod_yield_rank|ICGV-SM 16636,se,0.0625367877707,0.06253678751770736,True
+reliability,pod_yield_rank|ICGV-SM 16637,reliability,0.462395978316,0.46239597831631596,True
+reliability,pod_yield_rank|ICGV-SM 16637,se,0.052956424264,0.05295642398581374,True
+reliability,pod_yield_rank|ICGV-SM 16645,reliability,0.410140023068,0.41014002306825403,True
+reliability,pod_yield_rank|ICGV-SM 16645,se,0.0335608129553,0.033560811749949127,True
+reliability,pod_yield_rank|ICGV-SM 17533,reliability,0.468661272855,0.4686612728549039,True
+reliability,pod_yield_rank|ICGV-SM 17533,se,0.0645685025249,0.06456850236221728,True
+reliability,pod_yield_rank|Local,reliability,0.384004193241,0.3840041932411342,True
+reliability,pod_yield_rank|Local,se,0.0376401017721,0.03764010087025432,True
+reliability,pod_yield_rank|Mangaka 2009,reliability,0.463504618603,0.4635046186033202,True
+reliability,pod_yield_rank|Mangaka 2009,se,0.0335596217295,0.033559620123604084,True
+reliability,pod_yield_rank|Mnanje 2009,reliability,0.5,0.5,True
+reliability,pod_yield_rank|Mnanje 2009,se,0.033181065416,0.03318106480076949,True
+reliability,pod_yield_rank|NALX-22-18,reliability,0.308483978565,0.3084839785652693,True
+reliability,pod_yield_rank|NALX-22-18,se,0.028860688607,0.028860694981601653,True
+reliability,pod_yield_rank|NALX-40-18,reliability,0.598038763655,0.5980387636551299,True
+reliability,pod_yield_rank|NALX-40-18,se,0.0948548103952,0.09485481037119636,True
+reliability,pod_yield_rank|Nachi 2015,reliability,0.428535394693,0.4285353946933887,True
+reliability,pod_yield_rank|Nachi 2015,se,0.0698209144763,0.06982091470024487,True
+reliability,pod_yield_rank|Naliendele 2009,reliability,0.477308697372,0.47730869737157594,True
+reliability,pod_yield_rank|Naliendele 2009,se,0.0829078985374,0.0829078984913667,True
+reliability,pod_yield_rank|Naliendele 2016,reliability,0.497198031536,0.49719803153626185,True
+reliability,pod_yield_rank|Naliendele 2016,se,0.0319517807704,0.03195177945278049,True
+reliability,pod_yield_rank|Narinut 2015,reliability,0.624738215519,0.6247382155191141,True
+reliability,pod_yield_rank|Narinut 2015,se,0.0704314729172,0.07043147267924232,True
+reliability,pod_yield_rank|TARIKA 1,reliability,0.462418027809,0.4624180278088583,True
+reliability,pod_yield_rank|TARIKA 1,se,0.052503139844,0.05250313971294768,True
+reliability,pod_yield_rank|TARIKA 2,reliability,0.411064787017,0.4110647870170737,True
+reliability,pod_yield_rank|TARIKA 2,se,0.0650917462274,0.06509174655033367,True
+reliability,pod_yield_rank|Tanzanut 2016,reliability,0.4171604289,0.4171604288995205,True
+reliability,pod_yield_rank|Tanzanut 2016,se,0.0291974941864,0.029197493233798333,True
+reliability,disease_resistance|ICGIL 14466,reliability,0.566682969857,0.5666829696464671,True
+reliability,disease_resistance|ICGIL 14466,se,0.0398982567977,0.03989825654009094,True
+reliability,disease_resistance|ICGIL 17105,reliability,0.581592672964,0.5815926726783626,True
+reliability,disease_resistance|ICGIL 17105,se,0.0406251319208,0.04062513165030823,True
+reliability,disease_resistance|ICGIL 17113,reliability,0.492147559903,0.4921475595999418,True
+reliability,disease_resistance|ICGIL 17113,se,0.0405278191287,0.040527818647255465,True
+reliability,disease_resistance|ICGIL 17120,reliability,0.586038703338,0.5860387030577063,True
+reliability,disease_resistance|ICGIL 17120,se,0.104545091696,0.10454509173859866,True
+reliability,disease_resistance|ICGIL 17123,reliability,0.472429247404,0.4724292473858738,True
+reliability,disease_resistance|ICGIL 17123,se,0.0629018937609,0.06290189377832489,True
+reliability,disease_resistance|ICGV 15074,reliability,0.500840670194,0.5008406701627415,True
+reliability,disease_resistance|ICGV 15074,se,0.0896005665746,0.089600566561435,True
+reliability,disease_resistance|ICGV 16013,reliability,0.49329389345,0.49329389341474733,True
+reliability,disease_resistance|ICGV 16013,se,0.0658235207447,0.06582352070879582,True
+reliability,disease_resistance|ICGV 16017,reliability,0.491801902665,0.4918019026191291,True
+reliability,disease_resistance|ICGV 16017,se,0.0786554510539,0.07865545104521743,True
+reliability,disease_resistance|ICGV 16673,reliability,0.479623799983,0.47962379947183376,True
+reliability,disease_resistance|ICGV 16673,se,0.0860144921873,0.08601449216228713,True
+reliability,disease_resistance|ICGV 171050,reliability,0.505809685092,0.5058096849309945,True
+reliability,disease_resistance|ICGV 171050,se,0.0803180185251,0.0803180184908705,True
+reliability,disease_resistance|ICGV-SM 02724,reliability,0.562844347624,0.562844347309051,True
+reliability,disease_resistance|ICGV-SM 02724,se,0.0933248073476,0.09332480730867765,True
+reliability,disease_resistance|ICGV-SM 03707,reliability,0.510798906728,0.5107989065717384,True
+reliability,disease_resistance|ICGV-SM 03707,se,0.103519478619,0.10351947864984223,True
+reliability,disease_resistance|ICGV-SM 0371,reliability,0.554438738572,0.5544387397372001,True
+reliability,disease_resistance|ICGV-SM 0371,se,0.0793809670115,0.07938096704066594,True
+reliability,disease_resistance|ICGV-SM 05534,reliability,0.580983465219,0.5809834650917579,True
+reliability,disease_resistance|ICGV-SM 05534,se,0.0361573784247,0.03615737827476917,True
+reliability,disease_resistance|ICGV-SM 05657,reliability,0.690597908664,0.6905979101770912,True
+reliability,disease_resistance|ICGV-SM 05657,se,0.0742310497794,0.07423104967900107,True
+reliability,disease_resistance|ICGV-SM 06525,reliability,0.597309516876,0.5973095168985679,True
+reliability,disease_resistance|ICGV-SM 06525,se,0.0597263759105,0.05972637598087349,True
+reliability,disease_resistance|ICGV-SM 06629,reliability,0.425711176287,0.4257111774081757,True
+reliability,disease_resistance|ICGV-SM 06629,se,0.0833938395673,0.08339383967594716,True
+reliability,disease_resistance|ICGV-SM 10014,reliability,0.559491552175,0.5594915519345598,True
+reliability,disease_resistance|ICGV-SM 10014,se,0.0464189289167,0.04641892856712326,True
+reliability,disease_resistance|ICGV-SM 15607,reliability,0.492710472981,0.49271047253800665,True
+reliability,disease_resistance|ICGV-SM 15607,se,0.0851466186157,0.08514661854691158,True
+reliability,disease_resistance|ICGV-SM 15621,reliability,0.604602451053,0.6046024508380173,True
+reliability,disease_resistance|ICGV-SM 15621,se,0.0771137745627,0.07711377454756374,True
+reliability,disease_resistance|ICGV-SM 16514,reliability,0.596473437883,0.5964734381256962,True
+reliability,disease_resistance|ICGV-SM 16514,se,0.0411480593564,0.04114806110790592,True
+reliability,disease_resistance|ICGV-SM 16524,reliability,0.584110803555,0.5841108032413918,True
+reliability,disease_resistance|ICGV-SM 16524,se,0.039455754708,0.03945575430525161,True
+reliability,disease_resistance|ICGV-SM 16528,reliability,0.606270921831,0.6062709219943958,True
+reliability,disease_resistance|ICGV-SM 16528,se,0.0402459071438,0.04024590910335535,True
+reliability,disease_resistance|ICGV-SM 16558,reliability,0.712727081352,0.712727079499577,True
+reliability,disease_resistance|ICGV-SM 16558,se,0.0770888917462,0.07708889188145163,True
+reliability,disease_resistance|ICGV-SM 16571,reliability,0.652098522979,0.6520985241337193,True
+reliability,disease_resistance|ICGV-SM 16571,se,0.0776060602932,0.07760606025500305,True
+reliability,disease_resistance|ICGV-SM 16579,reliability,0.548795277208,0.5487952769138548,True
+reliability,disease_resistance|ICGV-SM 16579,se,0.0413761718331,0.041376171397649264,True
+reliability,disease_resistance|ICGV-SM 16580,reliability,0.650794981329,0.6507949808032022,True
+reliability,disease_resistance|ICGV-SM 16580,se,0.0555740112196,0.055574011033643456,True
+reliability,disease_resistance|ICGV-SM 16584,reliability,0.599962706158,0.5999627059528466,True
+reliability,disease_resistance|ICGV-SM 16584,se,0.043617049048,0.04361704884686157,True
+reliability,disease_resistance|ICGV-SM 16587,reliability,0.569348965884,0.5693489663268083,True
+reliability,disease_resistance|ICGV-SM 16587,se,0.0623700477054,0.06237004774129984,True
+reliability,disease_resistance|ICGV-SM 16600,reliability,0.560648690353,0.5606486906269481,True
+reliability,disease_resistance|ICGV-SM 16600,se,0.0642330264427,0.06423302649720236,True
+reliability,disease_resistance|ICGV-SM 16602,reliability,0.670495209953,0.6704952105283286,True
+reliability,disease_resistance|ICGV-SM 16602,se,0.0470230335918,0.04702303355968318,True
+reliability,disease_resistance|ICGV-SM 16612,reliability,0.517036244961,0.5170362453322488,True
+reliability,disease_resistance|ICGV-SM 16612,se,0.0745118861105,0.07451188608150211,True
+reliability,disease_resistance|ICGV-SM 16613,reliability,0.554764408609,0.5547644083236092,True
+reliability,disease_resistance|ICGV-SM 16613,se,0.04090077104,0.040900770644884954,True
+reliability,disease_resistance|ICGV-SM 16616,reliability,0.417640881287,0.4176408814117746,True
+reliability,disease_resistance|ICGV-SM 16616,se,0.0723685237994,0.07236852379403091,True
+reliability,disease_resistance|ICGV-SM 16617,reliability,0.499211395788,0.49921139677938836,True
+reliability,disease_resistance|ICGV-SM 16617,se,0.0566921064717,0.05669210644904288,True
+reliability,disease_resistance|ICGV-SM 16618,reliability,0.58393662619,0.5839366261095836,True
+reliability,disease_resistance|ICGV-SM 16618,se,0.0357951634077,0.03579516301763852,True
+reliability,disease_resistance|ICGV-SM 16629,reliability,0.478030944008,0.478030943680562,True
+reliability,disease_resistance|ICGV-SM 16629,se,0.102607091325,0.10260709129429119,True
+reliability,disease_resistance|ICGV-SM 16630,reliability,0.572972090899,0.5729720905673222,True
+reliability,disease_resistance|ICGV-SM 16630,se,0.0405468132097,0.04054681291563211,True
+reliability,disease_resistance|ICGV-SM 16634,reliability,0.512023601319,0.5120236013452469,True
+reliability,disease_resistance|ICGV-SM 16634,se,0.0812524460994,0.08125244610913335,True
+reliability,disease_resistance|ICGV-SM 16636,reliability,0.541062819953,0.5410628197957146,True
+reliability,disease_resistance|ICGV-SM 16636,se,0.0865254037214,0.08652540373536105,True
+reliability,disease_resistance|ICGV-SM 16637,reliability,0.417106826957,0.41710682743045047,True
+reliability,disease_resistance|ICGV-SM 16637,se,0.0517592749392,0.051759274975415936,True
+reliability,disease_resistance|ICGV-SM 16645,reliability,0.59324312553,0.5932431252097791,True
+reliability,disease_resistance|ICGV-SM 16645,se,0.041561460154,0.04156145981480697,True
+reliability,disease_resistance|ICGV-SM 16646,reliability,0.620448573391,0.6204485743973387,True
+reliability,disease_resistance|ICGV-SM 16646,se,0.0799888253927,0.07998882537884511,True
+reliability,disease_resistance|ICGV-SM 17533,reliability,0.474869644765,0.4748696446998367,True
+reliability,disease_resistance|ICGV-SM 17533,se,0.0851376387262,0.08513763870015328,True
+reliability,disease_resistance|Local,reliability,0.441725631595,0.44172563167939216,True
+reliability,disease_resistance|Local,se,0.0443021035571,0.044302103471538734,True
+reliability,disease_resistance|Mangaka 2009,reliability,0.554514947946,0.5545149477174034,True
+reliability,disease_resistance|Mangaka 2009,se,0.0406963781214,0.04069637780112323,True
+reliability,disease_resistance|Mnanje 2009,reliability,0.5,0.5,True
+reliability,disease_resistance|Mnanje 2009,se,0.0334185975605,0.03341859748191445,True
+reliability,disease_resistance|NALX-22-18,reliability,0.502253791516,0.5022537915574568,True
+reliability,disease_resistance|NALX-22-18,se,0.0383450006675,0.03834500243199135,True
+reliability,disease_resistance|NALX-40-18,reliability,0.541211856659,0.5412118564164649,True
+reliability,disease_resistance|NALX-40-18,se,0.104595723972,0.10459572401686834,True
+reliability,disease_resistance|Nachi 2015,reliability,0.591218844076,0.5912188437057189,True
+reliability,disease_resistance|Nachi 2015,se,0.0838219939294,0.08382199389732037,True
+reliability,disease_resistance|Naliendele 2009,reliability,0.485431811384,0.4854318131550269,True
+reliability,disease_resistance|Naliendele 2009,se,0.0649994231842,0.06499942320796076,True
+reliability,disease_resistance|Naliendele 2016,reliability,0.553849105789,0.5538491055355929,True
+reliability,disease_resistance|Naliendele 2016,se,0.0350400618727,0.03504006137917959,True
+reliability,disease_resistance|Narinut 2015,reliability,0.530836068351,0.5308360682290554,True
+reliability,disease_resistance|Narinut 2015,se,0.0777223688686,0.07772236880616651,True
+reliability,disease_resistance|TARIKA 1,reliability,0.595688924327,0.5956889244260172,True
+reliability,disease_resistance|TARIKA 1,se,0.0427809898633,0.042780989945263026,True
+reliability,disease_resistance|TARIKA 2,reliability,0.608424695656,0.6084246956695446,True
+reliability,disease_resistance|TARIKA 2,se,0.0450957568472,0.04509575677284983,True
+reliability,disease_resistance|Tanzanut 2016,reliability,0.558299414194,0.5582994139169775,True
+reliability,disease_resistance|Tanzanut 2016,se,0.0354365920149,0.03543659155603118,True
+reliability,drought_tolerance|ICGIL 14466,reliability,0.52462580744,0.52462580758087,True
+reliability,drought_tolerance|ICGIL 14466,se,0.0505806662856,0.050580665473038355,True
+reliability,drought_tolerance|ICGIL 17105,reliability,0.566409002355,0.566409003281741,True
+reliability,drought_tolerance|ICGIL 17105,se,0.0533568218806,0.053356821199937565,True
+reliability,drought_tolerance|ICGIL 17113,reliability,0.5332000417,0.5332000424798425,True
+reliability,drought_tolerance|ICGIL 17113,se,0.0531910616718,0.053191060101063725,True
+reliability,drought_tolerance|ICGIL 17120,reliability,0.505179945663,0.5051799456423374,True
+reliability,drought_tolerance|ICGIL 17120,se,0.111824081579,0.11182408195547766,True
+reliability,drought_tolerance|ICGIL 17123,reliability,0.43646955177,0.43646955129196385,True
+reliability,drought_tolerance|ICGIL 17123,se,0.0632257145022,0.06322571516283632,True
+reliability,drought_tolerance|ICGV 15074,reliability,0.38478463757,0.3847846365879828,True
+reliability,drought_tolerance|ICGV 15074,se,0.0916167379302,0.09161673781189733,True
+reliability,drought_tolerance|ICGV 16013,reliability,0.435854420795,0.435854419928621,True
+reliability,drought_tolerance|ICGV 16013,se,0.0779043661186,0.07790436607104184,True
+reliability,drought_tolerance|ICGV 16017,reliability,0.542387162159,0.5423871611379099,True
+reliability,drought_tolerance|ICGV 16017,se,0.0840924022985,0.08409240245392563,True
+reliability,drought_tolerance|ICGV 16673,reliability,0.483774590592,0.4837745906226377,True
+reliability,drought_tolerance|ICGV 16673,se,0.0833171917316,0.08331719108529229,True
+reliability,drought_tolerance|ICGV 171050,reliability,0.410426852914,0.4104268520669476,True
+reliability,drought_tolerance|ICGV 171050,se,0.0842161957121,0.08421619561394034,True
+reliability,drought_tolerance|ICGV-SM 02724,reliability,0.523244195591,0.5232441955194815,True
+reliability,drought_tolerance|ICGV-SM 02724,se,0.090338895952,0.09033889541705192,True
+reliability,drought_tolerance|ICGV-SM 03707,reliability,0.455724012687,0.4557240127938937,True
+reliability,drought_tolerance|ICGV-SM 03707,se,0.100223267387,0.10022326779726026,True
+reliability,drought_tolerance|ICGV-SM 0371,reliability,0.431184312077,0.4311843113452959,True
+reliability,drought_tolerance|ICGV-SM 0371,se,0.0747346431495,0.07473464452784034,True
+reliability,drought_tolerance|ICGV-SM 05534,reliability,0.430197277032,0.4301972772627147,True
+reliability,drought_tolerance|ICGV-SM 05534,se,0.046030332621,0.04603033245799798,True
+reliability,drought_tolerance|ICGV-SM 05657,reliability,0.578753797019,0.5787537962014643,True
+reliability,drought_tolerance|ICGV-SM 05657,se,0.0801833848098,0.08018338628745186,True
+reliability,drought_tolerance|ICGV-SM 06525,reliability,0.504627599553,0.504627599148546,True
+reliability,drought_tolerance|ICGV-SM 06525,se,0.0648683043363,0.06486830604057592,True
+reliability,drought_tolerance|ICGV-SM 06629,reliability,0.498962416872,0.4989624161155052,True
+reliability,drought_tolerance|ICGV-SM 06629,se,0.0806989800564,0.08069898140500587,True
+reliability,drought_tolerance|ICGV-SM 10014,reliability,0.517783219334,0.5177832199914815,True
+reliability,drought_tolerance|ICGV-SM 10014,se,0.0618255984257,0.061825597161811185,True
+reliability,drought_tolerance|ICGV-SM 15607,reliability,0.410774944101,0.4107749440949713,True
+reliability,drought_tolerance|ICGV-SM 15607,se,0.0833117296908,0.0833117291999379,True
+reliability,drought_tolerance|ICGV-SM 15621,reliability,0.554946158617,0.5549461576306813,True
+reliability,drought_tolerance|ICGV-SM 15621,se,0.0785164642384,0.07851646443109772,True
+reliability,drought_tolerance|ICGV-SM 16514,reliability,0.610070921067,0.6100709211751653,True
+reliability,drought_tolerance|ICGV-SM 16514,se,0.0479856057498,0.04798560480390768,True
+reliability,drought_tolerance|ICGV-SM 16524,reliability,0.598257586367,0.5982575867633452,True
+reliability,drought_tolerance|ICGV-SM 16524,se,0.046932261251,0.046932260158650485,True
+reliability,drought_tolerance|ICGV-SM 16528,reliability,0.493198785065,0.4931987857092991,True
+reliability,drought_tolerance|ICGV-SM 16528,se,0.0531428721661,0.053142870622743754,True
+reliability,drought_tolerance|ICGV-SM 16558,reliability,0.555085321786,0.5550853217384206,True
+reliability,drought_tolerance|ICGV-SM 16558,se,0.0906486997031,0.09064869914113066,True
+reliability,drought_tolerance|ICGV-SM 16571,reliability,0.598694942594,0.5986949418506915,True
+reliability,drought_tolerance|ICGV-SM 16571,se,0.0804235207904,0.080423522105598,True
+reliability,drought_tolerance|ICGV-SM 16579,reliability,0.60036403657,0.6003640370372995,True
+reliability,drought_tolerance|ICGV-SM 16579,se,0.0505213815084,0.050521379928947674,True
+reliability,drought_tolerance|ICGV-SM 16580,reliability,0.574976273061,0.5749762724225069,True
+reliability,drought_tolerance|ICGV-SM 16580,se,0.108513699477,0.10851369941346345,True
+reliability,drought_tolerance|ICGV-SM 16584,reliability,0.538142636834,0.5381426368475057,True
+reliability,drought_tolerance|ICGV-SM 16584,se,0.0515674592292,0.051567458143769396,True
+reliability,drought_tolerance|ICGV-SM 16587,reliability,0.555305854878,0.5553058544824816,True
+reliability,drought_tolerance|ICGV-SM 16587,se,0.0636417868131,0.06364178862863251,True
+reliability,drought_tolerance|ICGV-SM 16600,reliability,0.524812913393,0.5248129129623853,True
+reliability,drought_tolerance|ICGV-SM 16600,se,0.0649546532064,0.06495465482727603,True
+reliability,drought_tolerance|ICGV-SM 16602,reliability,0.498477000811,0.49847700034445114,True
+reliability,drought_tolerance|ICGV-SM 16602,se,0.0500828954768,0.05008289715664188,True
+reliability,drought_tolerance|ICGV-SM 16612,reliability,0.463521403181,0.4635214022370681,True
+reliability,drought_tolerance|ICGV-SM 16612,se,0.0823463830967,0.08234638325690347,True
+reliability,drought_tolerance|ICGV-SM 16613,reliability,0.444638037274,0.44463803785454153,True
+reliability,drought_tolerance|ICGV-SM 16613,se,0.0489194441322,0.04891944250466934,True
+reliability,drought_tolerance|ICGV-SM 16616,reliability,0.312340999874,0.3123409990932199,True
+reliability,drought_tolerance|ICGV-SM 16616,se,0.0770497359087,0.0770497358922427,True
+reliability,drought_tolerance|ICGV-SM 16617,reliability,0.559073340438,0.559073339533838,True
+reliability,drought_tolerance|ICGV-SM 16617,se,0.0613387220059,0.061338723340719714,True
+reliability,drought_tolerance|ICGV-SM 16618,reliability,0.617983351079,0.6179833508616396,True
+reliability,drought_tolerance|ICGV-SM 16618,se,0.0398854687443,0.03988546846757046,True
+reliability,drought_tolerance|ICGV-SM 16629,reliability,0.52757010346,0.5275701035596119,True
+reliability,drought_tolerance|ICGV-SM 16629,se,0.0928449593695,0.09284495878902033,True
+reliability,drought_tolerance|ICGV-SM 16630,reliability,0.551869461921,0.5518694624937779,True
+reliability,drought_tolerance|ICGV-SM 16630,se,0.0493244721558,0.049324470244144325,True
+reliability,drought_tolerance|ICGV-SM 16634,reliability,0.467978590027,0.4679785892228391,True
+reliability,drought_tolerance|ICGV-SM 16634,se,0.085520924027,0.08552092406012413,True
+reliability,drought_tolerance|ICGV-SM 16636,reliability,0.493148284374,0.4931482832699816,True
+reliability,drought_tolerance|ICGV-SM 16636,se,0.0927360219794,0.09273602191956148,True
+reliability,drought_tolerance|ICGV-SM 16637,reliability,0.462803124935,0.46280312438374066,True
+reliability,drought_tolerance|ICGV-SM 16637,se,0.0512868638635,0.05128686553742762,True
+reliability,drought_tolerance|ICGV-SM 16645,reliability,0.4729918883,0.4729918889094957,True
+reliability,drought_tolerance|ICGV-SM 16645,se,0.0508018875373,0.050801885808857805,True
+reliability,drought_tolerance|ICGV-SM 16646,reliability,0.509089622651,0.5090896219806489,True
+reliability,drought_tolerance|ICGV-SM 16646,se,0.0859533663606,0.08595336740724369,True
+reliability,drought_tolerance|ICGV-SM 17533,reliability,0.660342273923,0.6603422726359154,True
+reliability,drought_tolerance|ICGV-SM 17533,se,0.0853339286314,0.0853339286222895,True
+reliability,drought_tolerance|Local,reliability,0.39309989933,0.3930998991164451,True
+reliability,drought_tolerance|Local,se,0.0521794999597,0.05217950122740972,True
+reliability,drought_tolerance|Mangaka 2009,reliability,0.562766946145,0.5627669462689739,True
+reliability,drought_tolerance|Mangaka 2009,se,0.0495297411867,0.049529740521189414,True
+reliability,drought_tolerance|Mnanje 2009,reliability,0.5,0.5,True
+reliability,drought_tolerance|Mnanje 2009,se,0.037775645033,0.03777564630495489,True
+reliability,drought_tolerance|NALX-22-18,reliability,0.466143864596,0.46614386499223676,True
+reliability,drought_tolerance|NALX-22-18,se,0.0438208640999,0.043820863249665054,True
+reliability,drought_tolerance|NALX-40-18,reliability,0.528558616845,0.5285586173423537,True
+reliability,drought_tolerance|NALX-40-18,se,0.103785498937,0.10378549944334775,True
+reliability,drought_tolerance|Nachi 2015,reliability,0.425072413435,0.4250724135456775,True
+reliability,drought_tolerance|Nachi 2015,se,0.0919481754017,0.09194817490677087,True
+reliability,drought_tolerance|Naliendele 2009,reliability,0.448890416847,0.4488904166102156,True
+reliability,drought_tolerance|Naliendele 2009,se,0.0660745077187,0.06607450908749546,True
+reliability,drought_tolerance|Naliendele 2016,reliability,0.515210234929,0.5152102348952149,True
+reliability,drought_tolerance|Naliendele 2016,se,0.0428870319563,0.04288703053691928,True
+reliability,drought_tolerance|Narinut 2015,reliability,0.685263775796,0.6852637747746351,True
+reliability,drought_tolerance|Narinut 2015,se,0.0852579422811,0.0852579424390345,True
+reliability,drought_tolerance|TARIKA 1,reliability,0.5329458744,0.5329458746490209,True
+reliability,drought_tolerance|TARIKA 1,se,0.0442296961868,0.04422969714949149,True
+reliability,drought_tolerance|TARIKA 2,reliability,0.477172662836,0.4771726630623362,True
+reliability,drought_tolerance|TARIKA 2,se,0.0496278114381,0.04962781189063875,True
+reliability,drought_tolerance|Tanzanut 2016,reliability,0.538946358725,0.5389463589240253,True
+reliability,drought_tolerance|Tanzanut 2016,se,0.0408926096727,0.04089260763818747,True
+reliability,maturity|ICGIL 14466,reliability,0.509284259122,0.5092842591216369,True
+reliability,maturity|ICGIL 14466,se,0.0360715051784,0.03607150458516395,True
+reliability,maturity|ICGIL 17105,reliability,0.688672213844,0.6886722138440068,True
+reliability,maturity|ICGIL 17105,se,0.0359461704554,0.035946169857894894,True
+reliability,maturity|ICGIL 17113,reliability,0.507465806331,0.5074658063307635,True
+reliability,maturity|ICGIL 17113,se,0.0363248766021,0.036324876040837895,True
+reliability,maturity|ICGIL 17120,reliability,0.674979635472,0.6749796354724793,True
+reliability,maturity|ICGIL 17120,se,0.0879004966127,0.0879004965693857,True
+reliability,maturity|ICGIL 17123,reliability,0.563358967074,0.5633589670735287,True
+reliability,maturity|ICGIL 17123,se,0.0517074695593,0.05170746930129888,True
+reliability,maturity|ICGV 15074,reliability,0.526366382677,0.5263663826774403,True
+reliability,maturity|ICGV 15074,se,0.0696569492784,0.06965694915260023,True
+reliability,maturity|ICGV 16013,reliability,0.4858895195,0.4858895194995171,True
+reliability,maturity|ICGV 16013,se,0.064711051306,0.06471105109126901,True
+reliability,maturity|ICGV 16017,reliability,0.418149920263,0.4181499202631507,True
+reliability,maturity|ICGV 16017,se,0.0678459404071,0.06784594018566226,True
+reliability,maturity|ICGV 16673,reliability,0.366687521026,0.3666875210264425,True
+reliability,maturity|ICGV 16673,se,0.0672687517201,0.0672687517907617,True
+reliability,maturity|ICGV 171050,reliability,0.557357694022,0.5573576940221538,True
+reliability,maturity|ICGV 171050,se,0.0627679578306,0.06276795750077874,True
+reliability,maturity|ICGV-SM 02724,reliability,0.447573832508,0.4475738325081056,True
+reliability,maturity|ICGV-SM 02724,se,0.0827868280016,0.08278682818936928,True
+reliability,maturity|ICGV-SM 03707,reliability,0.527940772255,0.527940772254677,True
+reliability,maturity|ICGV-SM 03707,se,0.0868685347433,0.08686853469424155,True
+reliability,maturity|ICGV-SM 0371,reliability,0.652542482455,0.6525424824553686,True
+reliability,maturity|ICGV-SM 0371,se,0.0816130327063,0.08161303256966101,True
+reliability,maturity|ICGV-SM 05534,reliability,0.594230565158,0.5942305651581251,True
+reliability,maturity|ICGV-SM 05534,se,0.0320661870773,0.032066186140643715,True
+reliability,maturity|ICGV-SM 05657,reliability,0.338213659132,0.33821365913218815,True
+reliability,maturity|ICGV-SM 05657,se,0.0798207205264,0.0798207204560204,True
+reliability,maturity|ICGV-SM 06525,reliability,0.660942239156,0.6609422391559748,True
+reliability,maturity|ICGV-SM 06525,se,0.0529051263558,0.05290512610924125,True
+reliability,maturity|ICGV-SM 06629,reliability,0.532254406791,0.5322544067911035,True
+reliability,maturity|ICGV-SM 06629,se,0.0848325943708,0.08483259423270073,True
+reliability,maturity|ICGV-SM 10014,reliability,0.595969379809,0.5959693798089449,True
+reliability,maturity|ICGV-SM 10014,se,0.0409233382817,0.04092333736272269,True
+reliability,maturity|ICGV-SM 15607,reliability,0.510094015952,0.5100940159516814,True
+reliability,maturity|ICGV-SM 15607,se,0.0688439339756,0.06884393420112306,True
+reliability,maturity|ICGV-SM 15621,reliability,0.560547759293,0.5605477592925775,True
+reliability,maturity|ICGV-SM 15621,se,0.0672978838937,0.06729788377394574,True
+reliability,maturity|ICGV-SM 16514,reliability,0.618064432429,0.6180644324287293,True
+reliability,maturity|ICGV-SM 16514,se,0.0377163976435,0.037716403508169294,True
+reliability,maturity|ICGV-SM 16524,reliability,0.599308878126,0.5993088781264538,True
+reliability,maturity|ICGV-SM 16524,se,0.0325469482699,0.032546947621849065,True
+reliability,maturity|ICGV-SM 16528,reliability,0.562271969086,0.5622719690863514,True
+reliability,maturity|ICGV-SM 16528,se,0.0375387491951,0.03753875599861223,True
+reliability,maturity|ICGV-SM 16558,reliability,0.536830570798,0.5368305707981028,True
+reliability,maturity|ICGV-SM 16558,se,0.0701920466597,0.07019204665021378,True
+reliability,maturity|ICGV-SM 16571,reliability,0.621687673853,0.6216876738533671,True
+reliability,maturity|ICGV-SM 16571,se,0.0805304922275,0.08053049208915197,True
+reliability,maturity|ICGV-SM 16579,reliability,0.664054399268,0.6640543992682844,True
+reliability,maturity|ICGV-SM 16579,se,0.0327249979402,0.03272499740240553,True
+reliability,maturity|ICGV-SM 16580,reliability,0.607460459323,0.6074604593233246,True
+reliability,maturity|ICGV-SM 16580,se,0.0445348309636,0.044534830150617655,True
+reliability,maturity|ICGV-SM 16584,reliability,0.69539874345,0.6953987434497959,True
+reliability,maturity|ICGV-SM 16584,se,0.0322438788411,0.03224387764680392,True
+reliability,maturity|ICGV-SM 16587,reliability,0.481670699743,0.4816706997431088,True
+reliability,maturity|ICGV-SM 16587,se,0.0603315059479,0.060331505774676664,True
+reliability,maturity|ICGV-SM 16600,reliability,0.698122475118,0.6981224751175038,True
+reliability,maturity|ICGV-SM 16600,se,0.0550963218418,0.055096321761635814,True
+reliability,maturity|ICGV-SM 16602,reliability,0.58108541329,0.5810854132896649,True
+reliability,maturity|ICGV-SM 16602,se,0.0449993195042,0.04499931916281197,True
+reliability,maturity|ICGV-SM 16612,reliability,0.571706724742,0.571706724742443,True
+reliability,maturity|ICGV-SM 16612,se,0.0691519764552,0.06915197615590418,True
+reliability,maturity|ICGV-SM 16613,reliability,0.554209492743,0.5542094927427687,True
+reliability,maturity|ICGV-SM 16613,se,0.0360653529952,0.03606535230259178,True
+reliability,maturity|ICGV-SM 16616,reliability,0.547770900183,0.5477709001831214,True
+reliability,maturity|ICGV-SM 16616,se,0.0700847616706,0.0700847614044734,True
+reliability,maturity|ICGV-SM 16617,reliability,0.560905482679,0.5609054826789309,True
+reliability,maturity|ICGV-SM 16617,se,0.0543924691023,0.054392468784343784,True
+reliability,maturity|ICGV-SM 16618,reliability,0.636059739219,0.6360597392193381,True
+reliability,maturity|ICGV-SM 16618,se,0.0304999601186,0.030499958977697972,True
+reliability,maturity|ICGV-SM 16629,reliability,0.63871067428,0.6387106742797153,True
+reliability,maturity|ICGV-SM 16629,se,0.0706648424281,0.07066484247067673,True
+reliability,maturity|ICGV-SM 16630,reliability,0.421806676032,0.42180667603165134,True
+reliability,maturity|ICGV-SM 16630,se,0.0356265218269,0.035626521595565674,True
+reliability,maturity|ICGV-SM 16634,reliability,0.636947936333,0.6369479363329296,True
+reliability,maturity|ICGV-SM 16634,se,0.0623383681174,0.06233836785785285,True
+reliability,maturity|ICGV-SM 16636,reliability,0.484462896159,0.4844628961594387,True
+reliability,maturity|ICGV-SM 16636,se,0.07154293023,0.07154293006923146,True
+reliability,maturity|ICGV-SM 16637,reliability,0.645910615196,0.645910615196114,True
+reliability,maturity|ICGV-SM 16637,se,0.0423912982164,0.0423912977422739,True
+reliability,maturity|ICGV-SM 16645,reliability,0.600223448549,0.6002234485486241,True
+reliability,maturity|ICGV-SM 16645,se,0.0350357437603,0.035035743029054656,True
+reliability,maturity|ICGV-SM 16646,reliability,0.646518568447,0.6465185684465662,True
+reliability,maturity|ICGV-SM 16646,se,0.0819495917353,0.08194959159838144,True
+reliability,maturity|ICGV-SM 17533,reliability,0.663125619718,0.6631256197177889,True
+reliability,maturity|ICGV-SM 17533,se,0.0589658505363,0.05896585029094814,True
+reliability,maturity|Local,reliability,0.465601345814,0.4656013458138268,True
+reliability,maturity|Local,se,0.0363524316104,0.036352431065760804,True
+reliability,maturity|Mangaka 2009,reliability,0.58729689339,0.5872968933895993,True
+reliability,maturity|Mangaka 2009,se,0.0343254381849,0.03432543686127432,True
+reliability,maturity|Mnanje 2009,reliability,0.5,0.5,True
+reliability,maturity|Mnanje 2009,se,0.0312577631331,0.03125776247227807,True
+reliability,maturity|NALX-22-18,reliability,0.453039019923,0.4530390199231245,True
+reliability,maturity|NALX-22-18,se,0.0343267263928,0.034326732289685136,True
+reliability,maturity|NALX-40-18,reliability,0.652948983066,0.6529489830656159,True
+reliability,maturity|NALX-40-18,se,0.088421984346,0.08842198430486836,True
+reliability,maturity|Nachi 2015,reliability,0.466002132502,0.46600213250164874,True
+reliability,maturity|Nachi 2015,se,0.075413583771,0.07541358386424896,True
+reliability,maturity|Naliendele 2009,reliability,0.536233092393,0.5362330923929955,True
+reliability,maturity|Naliendele 2009,se,0.0632181986806,0.06321819846359916,True
+reliability,maturity|Naliendele 2016,reliability,0.431959642311,0.4319596423114123,True
+reliability,maturity|Naliendele 2016,se,0.0322737052296,0.03227370469509966,True
+reliability,maturity|Narinut 2015,reliability,0.598667146949,0.5986671469485165,True
+reliability,maturity|Narinut 2015,se,0.0697266263842,0.06972662614838443,True
+reliability,maturity|TARIKA 1,reliability,0.644111834057,0.6441118340568424,True
+reliability,maturity|TARIKA 1,se,0.0417434556498,0.0417434554814089,True
+reliability,maturity|TARIKA 2,reliability,0.546582794346,0.5465827943461806,True
+reliability,maturity|TARIKA 2,se,0.0536708595357,0.05367085951135242,True
+reliability,maturity|Tanzanut 2016,reliability,0.580494300978,0.580494300978485,True
+reliability,maturity|Tanzanut 2016,se,0.0304227575389,0.03042275652995252,True
+reliability,grain_size|ICGIL 14466,reliability,0.279206028003,0.27920602784482845,True
+reliability,grain_size|ICGIL 14466,se,0.0302715606374,0.03027156026407543,True
+reliability,grain_size|ICGIL 17105,reliability,0.368001019566,0.3680010191135501,True
+reliability,grain_size|ICGIL 17105,se,0.0365812589931,0.03658125831873499,True
+reliability,grain_size|ICGIL 17113,reliability,0.421591440355,0.4215914395533138,True
+reliability,grain_size|ICGIL 17113,se,0.0360920155045,0.03609201499538284,True
+reliability,grain_size|ICGIL 17120,reliability,0.468792879858,0.4687928805547302,True
+reliability,grain_size|ICGIL 17120,se,0.097578069507,0.09757806957216647,True
+reliability,grain_size|ICGIL 17123,reliability,0.378756541915,0.3787565425260416,True
+reliability,grain_size|ICGIL 17123,se,0.0521809892673,0.05218098926000547,True
+reliability,grain_size|ICGV 15074,reliability,0.357843159839,0.35784316057614407,True
+reliability,grain_size|ICGV 15074,se,0.0691899942176,0.0691899942666932,True
+reliability,grain_size|ICGV 16013,reliability,0.300690317919,0.3006903187174834,True
+reliability,grain_size|ICGV 16013,se,0.0635066014294,0.06350660145241746,True
+reliability,grain_size|ICGV 16017,reliability,0.357227356487,0.3572273575359747,True
+reliability,grain_size|ICGV 16017,se,0.0707354088427,0.07073540884898044,True
+reliability,grain_size|ICGV 16673,reliability,0.309098796408,0.309098794834424,True
+reliability,grain_size|ICGV 16673,se,0.0625998424989,0.06259984231712196,True
+reliability,grain_size|ICGV 171050,reliability,0.313885787343,0.3138857889490505,True
+reliability,grain_size|ICGV 171050,se,0.0578901711772,0.057890171199557305,True
+reliability,grain_size|ICGV-SM 02724,reliability,0.535658573778,0.5356585726345988,True
+reliability,grain_size|ICGV-SM 02724,se,0.0888114432193,0.08881144329522933,True
+reliability,grain_size|ICGV-SM 03707,reliability,0.432209639967,0.4322096404000422,True
+reliability,grain_size|ICGV-SM 03707,se,0.0893971220433,0.08939712209745154,True
+reliability,grain_size|ICGV-SM 0371,reliability,0.469486132557,0.4694861350888498,True
+reliability,grain_size|ICGV-SM 0371,se,0.0835636100913,0.08356361016841884,True
+reliability,grain_size|ICGV-SM 05534,reliability,0.380807466191,0.38080746599383314,True
+reliability,grain_size|ICGV-SM 05534,se,0.0317087427189,0.03170874230772791,True
+reliability,grain_size|ICGV-SM 05657,reliability,0.226045837793,0.22604583904968858,True
+reliability,grain_size|ICGV-SM 05657,se,0.0601379825476,0.060137982761155034,True
+reliability,grain_size|ICGV-SM 06525,reliability,0.481424403802,0.48142440501683936,True
+reliability,grain_size|ICGV-SM 06525,se,0.0598599552297,0.05985995526465293,True
+reliability,grain_size|ICGV-SM 06629,reliability,0.421024193007,0.4210241968280351,True
+reliability,grain_size|ICGV-SM 06629,se,0.0825274258474,0.08252742605735469,True
+reliability,grain_size|ICGV-SM 10014,reliability,0.392878350154,0.3928783497130432,True
+reliability,grain_size|ICGV-SM 10014,se,0.0394075925848,0.03940759182713127,True
+reliability,grain_size|ICGV-SM 15607,reliability,0.330829312424,0.3308293118318839,True
+reliability,grain_size|ICGV-SM 15607,se,0.063464753022,0.06346475306105975,True
+reliability,grain_size|ICGV-SM 15621,reliability,0.429470397329,0.42947039889137967,True
+reliability,grain_size|ICGV-SM 15621,se,0.0709787816349,0.07097878167611194,True
+reliability,grain_size|ICGV-SM 16514,reliability,0.369860083673,0.3698600831567113,True
+reliability,grain_size|ICGV-SM 16514,se,0.0388369444819,0.03883694765804918,True
+reliability,grain_size|ICGV-SM 16524,reliability,0.335158060296,0.3351580596030692,True
+reliability,grain_size|ICGV-SM 16524,se,0.0299507690636,0.02995076846667427,True
+reliability,grain_size|ICGV-SM 16528,reliability,0.362618358101,0.36261835739297277,True
+reliability,grain_size|ICGV-SM 16528,se,0.0380923273201,0.038092330775028216,True
+reliability,grain_size|ICGV-SM 16558,reliability,0.590595104295,0.5905951036594077,True
+reliability,grain_size|ICGV-SM 16558,se,0.0794250223773,0.0794250223672841,True
+reliability,grain_size|ICGV-SM 16571,reliability,0.381944915784,0.3819449177098468,True
+reliability,grain_size|ICGV-SM 16571,se,0.074703588233,0.07470358837403263,True
+reliability,grain_size|ICGV-SM 16579,reliability,0.450868569681,0.45086856871130093,True
+reliability,grain_size|ICGV-SM 16579,se,0.0367876486886,0.03678764833698833,True
+reliability,grain_size|ICGV-SM 16580,reliability,0.361970700029,0.3619707003058882,True
+reliability,grain_size|ICGV-SM 16580,se,0.0432780536069,0.043278053183391174,True
+reliability,grain_size|ICGV-SM 16584,reliability,0.413267205247,0.4132672049733679,True
+reliability,grain_size|ICGV-SM 16584,se,0.037531289994,0.03753128920072407,True
+reliability,grain_size|ICGV-SM 16587,reliability,0.475698778947,0.4756987800196211,True
+reliability,grain_size|ICGV-SM 16587,se,0.0570772799494,0.05707727997054568,True
+reliability,grain_size|ICGV-SM 16600,reliability,0.534648950189,0.5346489509724689,True
+reliability,grain_size|ICGV-SM 16600,se,0.0620676543256,0.06206765437180356,True
+reliability,grain_size|ICGV-SM 16602,reliability,0.308008663065,0.3080086637276547,True
+reliability,grain_size|ICGV-SM 16602,se,0.0414246864385,0.0414246864948713,True
+reliability,grain_size|ICGV-SM 16612,reliability,0.554139890082,0.5541398911149877,True
+reliability,grain_size|ICGV-SM 16612,se,0.0851628647425,0.08516286464005884,True
+reliability,grain_size|ICGV-SM 16613,reliability,0.324073566248,0.3240735656610268,True
+reliability,grain_size|ICGV-SM 16613,se,0.0325768556733,0.032576855062890875,True
+reliability,grain_size|ICGV-SM 16616,reliability,0.343766156311,0.3437661570502878,True
+reliability,grain_size|ICGV-SM 16616,se,0.0672517211578,0.0672517211563512,True
+reliability,grain_size|ICGV-SM 16617,reliability,0.449390625139,0.449390626900347,True
+reliability,grain_size|ICGV-SM 16617,se,0.0547051692107,0.05470516913900503,True
+reliability,grain_size|ICGV-SM 16618,reliability,0.356989982276,0.356989981901651,True
+reliability,grain_size|ICGV-SM 16618,se,0.0297870286432,0.02978702792210397,True
+reliability,grain_size|ICGV-SM 16629,reliability,0.288702916033,0.288702914482614,True
+reliability,grain_size|ICGV-SM 16629,se,0.0600289382263,0.0600289379845971,True
+reliability,grain_size|ICGV-SM 16630,reliability,0.49182326789,0.49182326698080003,True
+reliability,grain_size|ICGV-SM 16630,se,0.037620562661,0.037620561930672425,True
+reliability,grain_size|ICGV-SM 16634,reliability,0.362435515473,0.36243551640047267,True
+reliability,grain_size|ICGV-SM 16634,se,0.0657596994903,0.06575969945449683,True
+reliability,grain_size|ICGV-SM 16636,reliability,0.436589514553,0.43658951499174536,True
+reliability,grain_size|ICGV-SM 16636,se,0.0773075785529,0.07730757855668452,True
+reliability,grain_size|ICGV-SM 16637,reliability,0.46182926872,0.4618292696616394,True
+reliability,grain_size|ICGV-SM 16637,se,0.046662482714,0.04666248260123529,True
+reliability,grain_size|ICGV-SM 16645,reliability,0.387726349256,0.3877263484637645,True
+reliability,grain_size|ICGV-SM 16645,se,0.0362826317547,0.03628263142943694,True
+reliability,grain_size|ICGV-SM 16646,reliability,0.389432783931,0.3894327859263048,True
+reliability,grain_size|ICGV-SM 16646,se,0.07715391062,0.0771539107408376,True
+reliability,grain_size|ICGV-SM 17533,reliability,0.380459045717,0.3804590462454779,True
+reliability,grain_size|ICGV-SM 17533,se,0.0668176383301,0.06681763834897186,True
+reliability,grain_size|Local,reliability,0.417998854364,0.41799885427916333,True
+reliability,grain_size|Local,se,0.0365061871463,0.036506186798413165,True
+reliability,grain_size|Mangaka 2009,reliability,0.441502452172,0.44150245190164095,True
+reliability,grain_size|Mangaka 2009,se,0.0363256899356,0.036325689210188306,True
+reliability,grain_size|Mnanje 2009,reliability,0.5,0.5,True
+reliability,grain_size|Mnanje 2009,se,0.0319103767745,0.031910376350976544,True
+reliability,grain_size|NALX-22-18,reliability,0.321796169722,0.32179616927539445,True
+reliability,grain_size|NALX-22-18,se,0.0310967985371,0.031096801461112766,True
+reliability,grain_size|NALX-40-18,reliability,0.460976970397,0.46097697081650874,True
+reliability,grain_size|NALX-40-18,se,0.0878143829674,0.08781438303028655,True
+reliability,grain_size|Nachi 2015,reliability,0.396794753807,0.39679475261096825,True
+reliability,grain_size|Nachi 2015,se,0.0736449881903,0.07364498817047865,True
+reliability,grain_size|Naliendele 2009,reliability,0.437501321079,0.43750132213300813,True
+reliability,grain_size|Naliendele 2009,se,0.0609409987288,0.060940998751456754,True
+reliability,grain_size|Naliendele 2016,reliability,0.524773951491,0.5247739507922777,True
+reliability,grain_size|Naliendele 2016,se,0.0357166476934,0.035716647253197176,True
+reliability,grain_size|Narinut 2015,reliability,0.458596249182,0.4585962501704835,True
+reliability,grain_size|Narinut 2015,se,0.0829802363117,0.08298023628763962,True
+reliability,grain_size|TARIKA 1,reliability,0.390660677307,0.3906606772705985,True
+reliability,grain_size|TARIKA 1,se,0.0422434467007,0.042243446799101414,True
+reliability,grain_size|TARIKA 2,reliability,0.414720542488,0.41472054251823587,True
+reliability,grain_size|TARIKA 2,se,0.0506331408349,0.05063314106325273,True
+reliability,grain_size|Tanzanut 2016,reliability,0.394133454849,0.3941334544806413,True
+reliability,grain_size|Tanzanut 2016,se,0.0310739826727,0.031073981964847397,True
+reliability,grain_color|ICGIL 14466,reliability,0.35945998473,0.3594599848361308,True
+reliability,grain_color|ICGIL 14466,se,0.0348675929025,0.034867592334301756,True
+reliability,grain_color|ICGIL 17105,reliability,0.448348951402,0.44834895142542064,True
+reliability,grain_color|ICGIL 17105,se,0.0396086986772,0.039608698049872326,True
+reliability,grain_color|ICGIL 17113,reliability,0.396859235296,0.39685923546173574,True
+reliability,grain_color|ICGIL 17113,se,0.0370469125272,0.037046912171767865,True
+reliability,grain_color|ICGIL 17120,reliability,0.562202092763,0.5622020927455569,True
+reliability,grain_color|ICGIL 17120,se,0.101098617907,0.10109861792595554,True
+reliability,grain_color|ICGIL 17123,reliability,0.383805694402,0.38380569417643917,True
+reliability,grain_color|ICGIL 17123,se,0.0561817884496,0.05618178839764454,True
+reliability,grain_color|ICGV 15074,reliability,0.315013533821,0.3150135334790192,True
+reliability,grain_color|ICGV 15074,se,0.0728070916969,0.07280709168656574,True
+reliability,grain_color|ICGV 16013,reliability,0.413496568016,0.4134965677252745,True
+reliability,grain_color|ICGV 16013,se,0.0710272755751,0.07102727550789761,True
+reliability,grain_color|ICGV 16017,reliability,0.418409596961,0.41840959695298563,True
+reliability,grain_color|ICGV 16017,se,0.0811187485039,0.08111874843925815,True
+reliability,grain_color|ICGV 16673,reliability,0.371495982489,0.371495982749749,True
+reliability,grain_color|ICGV 16673,se,0.0691364451865,0.06913644523548557,True
+reliability,grain_color|ICGV 171050,reliability,0.408762808532,0.4087628085375697,True
+reliability,grain_color|ICGV 171050,se,0.0686165909418,0.06861659082798577,True
+reliability,grain_color|ICGV-SM 02724,reliability,0.571976519672,0.5719765201038712,True
+reliability,grain_color|ICGV-SM 02724,se,0.0901816660478,0.09018166613673728,True
+reliability,grain_color|ICGV-SM 03707,reliability,0.458370727436,0.45837072683438834,True
+reliability,grain_color|ICGV-SM 03707,se,0.0914145429792,0.09141454295008011,True
+reliability,grain_color|ICGV-SM 0371,reliability,0.644228914363,0.6442289142505069,True
+reliability,grain_color|ICGV-SM 0371,se,0.0845379609191,0.08453796093071175,True
+reliability,grain_color|ICGV-SM 05534,reliability,0.489823436209,0.4898234362901822,True
+reliability,grain_color|ICGV-SM 05534,se,0.0343649497056,0.034364949224087615,True
+reliability,grain_color|ICGV-SM 05657,reliability,0.289699534088,0.2896995340240705,True
+reliability,grain_color|ICGV-SM 05657,se,0.0707489023189,0.07074890230781006,True
+reliability,grain_color|ICGV-SM 06525,reliability,0.455405632389,0.45540563221390146,True
+reliability,grain_color|ICGV-SM 06525,se,0.0586005546061,0.058600554627302515,True
+reliability,grain_color|ICGV-SM 06629,reliability,0.442955140716,0.4429551406701041,True
+reliability,grain_color|ICGV-SM 06629,se,0.0831618716075,0.08316187159546684,True
+reliability,grain_color|ICGV-SM 10014,reliability,0.427664369788,0.42766436992661977,True
+reliability,grain_color|ICGV-SM 10014,se,0.041036217009,0.04103621626779236,True
+reliability,grain_color|ICGV-SM 15607,reliability,0.359072926581,0.3590729268157232,True
+reliability,grain_color|ICGV-SM 15607,se,0.0690713311417,0.06907133125295895,True
+reliability,grain_color|ICGV-SM 15621,reliability,0.508141251807,0.508141251840559,True
+reliability,grain_color|ICGV-SM 15621,se,0.0787283183828,0.07872831838035543,True
+reliability,grain_color|ICGV-SM 16514,reliability,0.474203308241,0.474203308378532,True
+reliability,grain_color|ICGV-SM 16514,se,0.0432691732227,0.043269176012541655,True
+reliability,grain_color|ICGV-SM 16524,reliability,0.399700135042,0.39970013509407104,True
+reliability,grain_color|ICGV-SM 16524,se,0.033846588141,0.03384658759669512,True
+reliability,grain_color|ICGV-SM 16528,reliability,0.464761056815,0.46476105701786863,True
+reliability,grain_color|ICGV-SM 16528,se,0.0422395844275,0.04223958754997137,True
+reliability,grain_color|ICGV-SM 16558,reliability,0.457887985557,0.4578879858592653,True
+reliability,grain_color|ICGV-SM 16558,se,0.0766354178135,0.07663541784828126,True
+reliability,grain_color|ICGV-SM 16571,reliability,0.335664823578,0.3356648235070615,True
+reliability,grain_color|ICGV-SM 16571,se,0.0721644821815,0.0721644821751189,True
+reliability,grain_color|ICGV-SM 16579,reliability,0.490488663485,0.49048866367469157,True
+reliability,grain_color|ICGV-SM 16579,se,0.0390631361981,0.039063135899952806,True
+reliability,grain_color|ICGV-SM 16580,reliability,0.407661089448,0.4076610894951064,True
+reliability,grain_color|ICGV-SM 16580,se,0.0471113069473,0.047111306563905386,True
+reliability,grain_color|ICGV-SM 16584,reliability,0.449330019525,0.4493300196318686,True
+reliability,grain_color|ICGV-SM 16584,se,0.0386032142581,0.038603213528689395,True
+reliability,grain_color|ICGV-SM 16587,reliability,0.525455061508,0.5254550612680094,True
+reliability,grain_color|ICGV-SM 16587,se,0.05992433461,0.05992433463923491,True
+reliability,grain_color|ICGV-SM 16600,reliability,0.561376395799,0.5613763957209119,True
+reliability,grain_color|ICGV-SM 16600,se,0.0621023543886,0.06210235441480677,True
+reliability,grain_color|ICGV-SM 16602,reliability,0.351323995911,0.3513239957960103,True
+reliability,grain_color|ICGV-SM 16602,se,0.0447916541061,0.04479165408937219,True
+reliability,grain_color|ICGV-SM 16612,reliability,0.618865182041,0.6188651819799122,True
+reliability,grain_color|ICGV-SM 16612,se,0.08817784642,0.0881778463582864,True
+reliability,grain_color|ICGV-SM 16613,reliability,0.423943828015,0.4239438281801444,True
+reliability,grain_color|ICGV-SM 16613,se,0.0382842120473,0.03828421159145351,True
+reliability,grain_color|ICGV-SM 16616,reliability,0.381688417374,0.3816884174177532,True
+reliability,grain_color|ICGV-SM 16616,se,0.0759852898817,0.07598528983694297,True
+reliability,grain_color|ICGV-SM 16617,reliability,0.483771431911,0.48377143187046323,True
+reliability,grain_color|ICGV-SM 16617,se,0.0575578787687,0.057557878678102026,True
+reliability,grain_color|ICGV-SM 16618,reliability,0.462328002263,0.46232800238545785,True
+reliability,grain_color|ICGV-SM 16618,se,0.0332082584665,0.033208257844201894,True
+reliability,grain_color|ICGV-SM 16629,reliability,0.356523682787,0.3565236829990961,True
+reliability,grain_color|ICGV-SM 16629,se,0.0687532814707,0.06875328147083881,True
+reliability,grain_color|ICGV-SM 16630,reliability,0.448622201463,0.4486222016305168,True
+reliability,grain_color|ICGV-SM 16630,se,0.0377113371737,0.03771133679518496,True
+reliability,grain_color|ICGV-SM 16634,reliability,0.443409680235,0.4434096801849229,True
+reliability,grain_color|ICGV-SM 16634,se,0.0766442462153,0.07664424612088133,True
+reliability,grain_color|ICGV-SM 16636,reliability,0.447045954018,0.447045953659948,True
+reliability,grain_color|ICGV-SM 16636,se,0.0760474265431,0.07604742652096136,True
+reliability,grain_color|ICGV-SM 16637,reliability,0.517921338557,0.517921338377288,True
+reliability,grain_color|ICGV-SM 16637,se,0.048690171898,0.048690171801341275,True
+reliability,grain_color|ICGV-SM 16645,reliability,0.410655254098,0.4106552542531312,True
+reliability,grain_color|ICGV-SM 16645,se,0.03848519468,0.03848519427027153,True
+reliability,grain_color|ICGV-SM 16646,reliability,0.366154087846,0.36615408782212455,True
+reliability,grain_color|ICGV-SM 16646,se,0.0776762915619,0.07767629154372785,True
+reliability,grain_color|ICGV-SM 17533,reliability,0.514249245127,0.5142492452236852,True
+reliability,grain_color|ICGV-SM 17533,se,0.0759155393264,0.0759155393207313,True
+reliability,grain_color|Local,reliability,0.393510259378,0.393510259410836,True
+reliability,grain_color|Local,se,0.0367671990751,0.03676719886663887,True
+reliability,grain_color|Mangaka 2009,reliability,0.497593483362,0.4975934834667881,True
+reliability,grain_color|Mangaka 2009,se,0.0371256961809,0.03712569566660345,True
+reliability,grain_color|Mnanje 2009,reliability,0.5,0.5,True
+reliability,grain_color|Mnanje 2009,se,0.0329345594055,0.03293455919720795,True
+reliability,grain_color|NALX-22-18,reliability,0.348826562882,0.3488265630029388,True
+reliability,grain_color|NALX-22-18,se,0.0336457483272,0.033645750715844025,True
+reliability,grain_color|NALX-40-18,reliability,0.491128763042,0.4911287622361276,True
+reliability,grain_color|NALX-40-18,se,0.0953413636891,0.09534136370578516,True
+reliability,grain_color|Nachi 2015,reliability,0.497691321372,0.49769132164995455,True
+reliability,grain_color|Nachi 2015,se,0.0851018724338,0.08510187248643475,True
+reliability,grain_color|Naliendele 2009,reliability,0.494989049679,0.4949890495745524,True
+reliability,grain_color|Naliendele 2009,se,0.0623806711136,0.06238067109995821,True
+reliability,grain_color|Naliendele 2016,reliability,0.606300609875,0.6063006102304636,True
+reliability,grain_color|Naliendele 2016,se,0.0361938997378,0.03619389941265516,True
+reliability,grain_color|Narinut 2015,reliability,0.523150177087,0.5231501772092018,True
+reliability,grain_color|Narinut 2015,se,0.0861994985951,0.08619949851420228,True
+reliability,grain_color|TARIKA 1,reliability,0.487498448997,0.48749844893714905,True
+reliability,grain_color|TARIKA 1,se,0.0444838868026,0.04448388684559096,True
+reliability,grain_color|TARIKA 2,reliability,0.553288976881,0.5532889768454288,True
+reliability,grain_color|TARIKA 2,se,0.0532054010328,0.053205401262562124,True
+reliability,grain_color|Tanzanut 2016,reliability,0.453739964414,0.45373996453470367,True
+reliability,grain_color|Tanzanut 2016,se,0.0331773801205,0.03317737959565786,True
+reliability,shelling|ICGIL 14466,reliability,0.468161058699,0.4681610586986706,True
+reliability,shelling|ICGIL 14466,se,0.0358856739854,0.03588567281111754,True
+reliability,shelling|ICGIL 17105,reliability,0.572061696816,0.5720616968162842,True
+reliability,shelling|ICGIL 17105,se,0.0397581714975,0.03975817025913042,True
+reliability,shelling|ICGIL 17113,reliability,0.522002478148,0.5220024781480502,True
+reliability,shelling|ICGIL 17113,se,0.03742087782,0.037420876082197185,True
+reliability,shelling|ICGIL 17120,reliability,0.553866382418,0.5538663824182739,True
+reliability,shelling|ICGIL 17120,se,0.09756939298,0.0975693930476646,True
+reliability,shelling|ICGIL 17123,reliability,0.454210193217,0.4542101932171338,True
+reliability,shelling|ICGIL 17123,se,0.0551767273302,0.05517672722603717,True
+reliability,shelling|ICGV 15074,reliability,0.55011484231,0.5501148423102182,True
+reliability,shelling|ICGV 15074,se,0.0825483892607,0.08254838903232514,True
+reliability,shelling|ICGV 16013,reliability,0.573276739681,0.5732767396813933,True
+reliability,shelling|ICGV 16013,se,0.0755031706537,0.07550317039817517,True
+reliability,shelling|ICGV 16017,reliability,0.448904936411,0.44890493641102924,True
+reliability,shelling|ICGV 16017,se,0.0758388914474,0.0758388912149573,True
+reliability,shelling|ICGV 16673,reliability,0.510196510216,0.510196510216255,True
+reliability,shelling|ICGV 16673,se,0.0768277000066,0.07682770005139677,True
+reliability,shelling|ICGV 171050,reliability,0.55104073845,0.551040738450458,True
+reliability,shelling|ICGV 171050,se,0.0708864116301,0.07088641114569105,True
+reliability,shelling|ICGV-SM 02724,reliability,0.644956130008,0.644956130008133,True
+reliability,shelling|ICGV-SM 02724,se,0.089950608394,0.08995060872174532,True
+reliability,shelling|ICGV-SM 03707,reliability,0.495757502787,0.4957575027874178,True
+reliability,shelling|ICGV-SM 03707,se,0.0923734845623,0.09237348449632327,True
+reliability,shelling|ICGV-SM 05534,reliability,0.537085499282,0.537085499281904,True
+reliability,shelling|ICGV-SM 05534,se,0.0337847562054,0.03378475438654327,True
+reliability,shelling|ICGV-SM 06525,reliability,0.529084555065,0.5290845550653682,True
+reliability,shelling|ICGV-SM 06525,se,0.0847091927719,0.08470919300212693,True
+reliability,shelling|ICGV-SM 10014,reliability,0.586065863903,0.5860658639031042,True
+reliability,shelling|ICGV-SM 10014,se,0.0403643446087,0.040364342422533506,True
+reliability,shelling|ICGV-SM 15607,reliability,0.639882750407,0.6398827504068118,True
+reliability,shelling|ICGV-SM 15607,se,0.0765642772644,0.07656427754765549,True
+reliability,shelling|ICGV-SM 15621,reliability,0.576865782004,0.5768657820040668,True
+reliability,shelling|ICGV-SM 15621,se,0.0738487544245,0.07384875426900483,True
+reliability,shelling|ICGV-SM 16514,reliability,0.564612128503,0.5646121285029851,True
+reliability,shelling|ICGV-SM 16514,se,0.0404257491115,0.04042576018217159,True
+reliability,shelling|ICGV-SM 16524,reliability,0.523893903383,0.5238939033827384,True
+reliability,shelling|ICGV-SM 16524,se,0.0333590648239,0.033359063120101395,True
+reliability,shelling|ICGV-SM 16528,reliability,0.537715520484,0.5377155204843069,True
+reliability,shelling|ICGV-SM 16528,se,0.0397603549391,0.03976036685335327,True
+reliability,shelling|ICGV-SM 16558,reliability,0.658010030137,0.6580100301365799,True
+reliability,shelling|ICGV-SM 16558,se,0.0691248585272,0.06912485854256989,True
+reliability,shelling|ICGV-SM 16579,reliability,0.569802175878,0.569802175877912,True
+reliability,shelling|ICGV-SM 16579,se,0.0354783738302,0.03547837247126073,True
+reliability,shelling|ICGV-SM 16580,reliability,0.603924413608,0.6039244136084989,True
+reliability,shelling|ICGV-SM 16580,se,0.0453633882876,0.04536338652044103,True
+reliability,shelling|ICGV-SM 16584,reliability,0.531351203367,0.5313512033668626,True
+reliability,shelling|ICGV-SM 16584,se,0.0367263546263,0.036726351934527224,True
+reliability,shelling|ICGV-SM 16587,reliability,0.484962048726,0.48496204872578036,True
+reliability,shelling|ICGV-SM 16587,se,0.083526567653,0.08352656770747219,True
+reliability,shelling|ICGV-SM 16600,reliability,0.460338747788,0.46033874778790673,True
+reliability,shelling|ICGV-SM 16600,se,0.0843367543936,0.08433675451126887,True
+reliability,shelling|ICGV-SM 16602,reliability,0.427000805069,0.42700080506869476,True
+reliability,shelling|ICGV-SM 16602,se,0.0575020632299,0.05750206284203757,True
+reliability,shelling|ICGV-SM 16612,reliability,0.514459020038,0.5144590200376417,True
+reliability,shelling|ICGV-SM 16612,se,0.0777299315744,0.07772993120833144,True
+reliability,shelling|ICGV-SM 16613,reliability,0.498245591987,0.4982455919869939,True
+reliability,shelling|ICGV-SM 16613,se,0.0371020124194,0.0371020101522318,True
+reliability,shelling|ICGV-SM 16616,reliability,0.291467083518,0.2914670835183831,True
+reliability,shelling|ICGV-SM 16616,se,0.0722655608215,0.07226556065224266,True
+reliability,shelling|ICGV-SM 16617,reliability,0.628132383202,0.6281323832017935,True
+reliability,shelling|ICGV-SM 16617,se,0.0736769675131,0.07367696716851724,True
+reliability,shelling|ICGV-SM 16618,reliability,0.530579876277,0.530579876276525,True
+reliability,shelling|ICGV-SM 16618,se,0.0353145831403,0.03531458058940529,True
+reliability,shelling|ICGV-SM 16629,reliability,0.644302221715,0.6443022217152224,True
+reliability,shelling|ICGV-SM 16629,se,0.0778838624215,0.0778838623498126,True
+reliability,shelling|ICGV-SM 16630,reliability,0.545616243818,0.5456162438184602,True
+reliability,shelling|ICGV-SM 16630,se,0.0365014343546,0.036501432489346786,True
+reliability,shelling|ICGV-SM 16634,reliability,0.39236630979,0.39236630978986603,True
+reliability,shelling|ICGV-SM 16634,se,0.0766478161948,0.07664781596800274,True
+reliability,shelling|ICGV-SM 16636,reliability,0.51316985447,0.5131698544702661,True
+reliability,shelling|ICGV-SM 16636,se,0.0731269491362,0.07312694883643411,True
+reliability,shelling|ICGV-SM 16637,reliability,0.617839326945,0.617839326945062,True
+reliability,shelling|ICGV-SM 16637,se,0.0562473408548,0.0562473407249231,True
+reliability,shelling|ICGV-SM 16645,reliability,0.53617976137,0.5361797613696466,True
+reliability,shelling|ICGV-SM 16645,se,0.036980255677,0.03698025398975202,True
+reliability,shelling|ICGV-SM 17533,reliability,0.556197608342,0.5561976083424212,True
+reliability,shelling|ICGV-SM 17533,se,0.0700337266034,0.07003372627645638,True
+reliability,shelling|Local,reliability,0.471738760238,0.47173876023755823,True
+reliability,shelling|Local,se,0.0433272756898,0.04332727481188253,True
+reliability,shelling|Mangaka 2009,reliability,0.590528329451,0.5905283294507347,True
+reliability,shelling|Mangaka 2009,se,0.0352747706195,0.03527476833496601,True
+reliability,shelling|Mnanje 2009,reliability,0.5,0.5,True
+reliability,shelling|Mnanje 2009,se,0.0332866228077,0.03328662160661444,True
+reliability,shelling|NALX-22-18,reliability,0.484593230275,0.48459323027520407,True
+reliability,shelling|NALX-22-18,se,0.0346481279457,0.034648138912742266,True
+reliability,shelling|NALX-40-18,reliability,0.517623870996,0.51762387099551,True
+reliability,shelling|NALX-40-18,se,0.0906714334924,0.09067143356571744,True
+reliability,shelling|Nachi 2015,reliability,0.483342301221,0.48334230122096966,True
+reliability,shelling|Nachi 2015,se,0.0788854643378,0.07888546481056358,True
+reliability,shelling|Naliendele 2009,reliability,0.565984289577,0.5659842895770486,True
+reliability,shelling|Naliendele 2009,se,0.0849597284723,0.08495972853984707,True
+reliability,shelling|Naliendele 2016,reliability,0.560820580901,0.5608205809011326,True
+reliability,shelling|Naliendele 2016,se,0.0325968727766,0.03259687097178077,True
+reliability,shelling|Narinut 2015,reliability,0.36851742924,0.36851742923987496,True
+reliability,shelling|Narinut 2015,se,0.0719938600977,0.07199385977778133,True
+reliability,shelling|TARIKA 1,reliability,0.508701330041,0.5087013300412346,True
+reliability,shelling|TARIKA 1,se,0.0519467264205,0.051946726665808574,True
+reliability,shelling|TARIKA 2,reliability,0.457086711549,0.457086711549063,True
+reliability,shelling|TARIKA 2,se,0.0696655648319,0.0696655654526887,True
+reliability,shelling|Tanzanut 2016,reliability,0.506373165585,0.5063731655854513,True
+reliability,shelling|Tanzanut 2016,se,0.0315268595243,0.03152685707386499,True
+reliability,haulm_yield|ICGIL 14466,reliability,0.476233096992,0.4762330969923979,True
+reliability,haulm_yield|ICGIL 14466,se,0.0344189180797,0.034418917562507145,True
+reliability,haulm_yield|ICGIL 17105,reliability,0.518759268844,0.5187592688441981,True
+reliability,haulm_yield|ICGIL 17105,se,0.0397912539411,0.03979125287723878,True
+reliability,haulm_yield|ICGIL 17113,reliability,0.458062281469,0.4580622814691729,True
+reliability,haulm_yield|ICGIL 17113,se,0.0348057733529,0.03480577236307386,True
+reliability,haulm_yield|ICGIL 17120,reliability,0.375321172204,0.375321172204316,True
+reliability,haulm_yield|ICGIL 17120,se,0.0850519623295,0.08505196232693568,True
+reliability,haulm_yield|ICGIL 17123,reliability,0.422207841694,0.4222078416935662,True
+reliability,haulm_yield|ICGIL 17123,se,0.0516508820861,0.05165088195556078,True
+reliability,haulm_yield|ICGV 15074,reliability,0.295810055372,0.29581005537197613,True
+reliability,haulm_yield|ICGV 15074,se,0.0574387302382,0.05743873021489651,True
+reliability,haulm_yield|ICGV 16013,reliability,0.428869820356,0.42886982035604676,True
+reliability,haulm_yield|ICGV 16013,se,0.0622898617205,0.06228986153576527,True
+reliability,haulm_yield|ICGV 16017,reliability,0.412026034941,0.4120260349412731,True
+reliability,haulm_yield|ICGV 16017,se,0.0649792959412,0.06497929587900275,True
+reliability,haulm_yield|ICGV 16673,reliability,0.475517900722,0.4755179007215147,True
+reliability,haulm_yield|ICGV 16673,se,0.0687100029402,0.0687100028663652,True
+reliability,haulm_yield|ICGV 171050,reliability,0.398674647553,0.39867464755345516,True
+reliability,haulm_yield|ICGV 171050,se,0.0645165427142,0.0645165425256306,True
+reliability,haulm_yield|ICGV-SM 02724,reliability,0.478265161194,0.4782651611940813,True
+reliability,haulm_yield|ICGV-SM 02724,se,0.081015335362,0.08101533536360389,True
+reliability,haulm_yield|ICGV-SM 03707,reliability,0.387449432788,0.3874494327880413,True
+reliability,haulm_yield|ICGV-SM 03707,se,0.083936177767,0.0839361777670718,True
+reliability,haulm_yield|ICGV-SM 05534,reliability,0.399117975247,0.39911797524679504,True
+reliability,haulm_yield|ICGV-SM 05534,se,0.0308177073534,0.030817706567948244,True
+reliability,haulm_yield|ICGV-SM 06525,reliability,0.614069861487,0.6140698614867097,True
+reliability,haulm_yield|ICGV-SM 06525,se,0.081555611557,0.08155561160804059,True
+reliability,haulm_yield|ICGV-SM 10014,reliability,0.433004937126,0.43300493712624283,True
+reliability,haulm_yield|ICGV-SM 10014,se,0.0401039566604,0.04010395569155267,True
+reliability,haulm_yield|ICGV-SM 15607,reliability,0.428901231836,0.4289012318357288,True
+reliability,haulm_yield|ICGV-SM 15607,se,0.0630653721746,0.06306537234040538,True
+reliability,haulm_yield|ICGV-SM 15621,reliability,0.558224677092,0.5582246770917461,True
+reliability,haulm_yield|ICGV-SM 15621,se,0.0694119641809,0.06941196424422502,True
+reliability,haulm_yield|ICGV-SM 16514,reliability,0.395014633259,0.39501463325935565,True
+reliability,haulm_yield|ICGV-SM 16514,se,0.0373837174268,0.03738372377588073,True
+reliability,haulm_yield|ICGV-SM 16524,reliability,0.418625053557,0.41862505355650154,True
+reliability,haulm_yield|ICGV-SM 16524,se,0.0317275570422,0.03172755589409959,True
+reliability,haulm_yield|ICGV-SM 16528,reliability,0.402877169366,0.40287716936566703,True
+reliability,haulm_yield|ICGV-SM 16528,se,0.0363962178711,0.036396224922668585,True
+reliability,haulm_yield|ICGV-SM 16558,reliability,0.514040537014,0.5140405370141553,True
+reliability,haulm_yield|ICGV-SM 16558,se,0.0696044113463,0.06960441114859878,True
+reliability,haulm_yield|ICGV-SM 16579,reliability,0.490852274586,0.49085227458623887,True
+reliability,haulm_yield|ICGV-SM 16579,se,0.0344197285735,0.03441972723881842,True
+reliability,haulm_yield|ICGV-SM 16580,reliability,0.485617879833,0.48561787983307964,True
+reliability,haulm_yield|ICGV-SM 16580,se,0.0417107007734,0.041710699843865884,True
+reliability,haulm_yield|ICGV-SM 16584,reliability,0.470434338581,0.4704343385811222,True
+reliability,haulm_yield|ICGV-SM 16584,se,0.0358749239335,0.03587492246838325,True
+reliability,haulm_yield|ICGV-SM 16587,reliability,0.635185008332,0.6351850083320524,True
+reliability,haulm_yield|ICGV-SM 16587,se,0.0832057287995,0.08320572881135146,True
+reliability,haulm_yield|ICGV-SM 16600,reliability,0.488680049036,0.48868004903627876,True
+reliability,haulm_yield|ICGV-SM 16600,se,0.0846113214304,0.08461132150405543,True
+reliability,haulm_yield|ICGV-SM 16602,reliability,0.286405431721,0.2864054317212522,True
+reliability,haulm_yield|ICGV-SM 16602,se,0.0462075216493,0.04620752162576394,True
+reliability,haulm_yield|ICGV-SM 16612,reliability,0.45301645975,0.45301645975042837,True
+reliability,haulm_yield|ICGV-SM 16612,se,0.071280486674,0.071280486516617,True
+reliability,haulm_yield|ICGV-SM 16613,reliability,0.423394788541,0.4233947885410734,True
+reliability,haulm_yield|ICGV-SM 16613,se,0.0341470977076,0.03414709610424249,True
+reliability,haulm_yield|ICGV-SM 16616,reliability,0.349995553009,0.34999555300885477,True
+reliability,haulm_yield|ICGV-SM 16616,se,0.0648827292926,0.06488272915871918,True
+reliability,haulm_yield|ICGV-SM 16617,reliability,0.52579513942,0.5257951394200581,True
+reliability,haulm_yield|ICGV-SM 16617,se,0.0700213926672,0.07002139254842926,True
+reliability,haulm_yield|ICGV-SM 16618,reliability,0.479016414863,0.47901641486322233,True
+reliability,haulm_yield|ICGV-SM 16618,se,0.0349016259155,0.03490162418635662,True
+reliability,haulm_yield|ICGV-SM 16629,reliability,0.452916577727,0.452916577726682,True
+reliability,haulm_yield|ICGV-SM 16629,se,0.0706794876327,0.07067948755922182,True
+reliability,haulm_yield|ICGV-SM 16630,reliability,0.464022874938,0.464022874938176,True
+reliability,haulm_yield|ICGV-SM 16630,se,0.0346419715763,0.034641970113912346,True
+reliability,haulm_yield|ICGV-SM 16634,reliability,0.48594552408,0.485945524079534,True
+reliability,haulm_yield|ICGV-SM 16634,se,0.0667480257625,0.06674802564323234,True
+reliability,haulm_yield|ICGV-SM 16636,reliability,0.452473502848,0.45247350284799126,True
+reliability,haulm_yield|ICGV-SM 16636,se,0.0686265902732,0.06862659014724637,True
+reliability,haulm_yield|ICGV-SM 16637,reliability,0.544762969302,0.5447629693024809,True
+reliability,haulm_yield|ICGV-SM 16637,se,0.0568583345805,0.056858334491240115,True
+reliability,haulm_yield|ICGV-SM 16645,reliability,0.449460449683,0.44946044968298926,True
+reliability,haulm_yield|ICGV-SM 16645,se,0.0348115115118,0.0348115103063662,True
+reliability,haulm_yield|ICGV-SM 17533,reliability,0.498417025131,0.4984170251312151,True
+reliability,haulm_yield|ICGV-SM 17533,se,0.0661562563035,0.06615625618860338,True
+reliability,haulm_yield|Local,reliability,0.397982658783,0.3979826587830089,True
+reliability,haulm_yield|Local,se,0.0381460641049,0.0381460633375692,True
+reliability,haulm_yield|Mangaka 2009,reliability,0.490099345484,0.49009934548404005,True
+reliability,haulm_yield|Mangaka 2009,se,0.0342271668624,0.034227165670449256,True
+reliability,haulm_yield|Mnanje 2009,reliability,0.5,0.5,True
+reliability,haulm_yield|Mnanje 2009,se,0.0329387197165,0.03293871926933112,True
+reliability,haulm_yield|NALX-22-18,reliability,0.339513769903,0.33951376990323956,True
+reliability,haulm_yield|NALX-22-18,se,0.0307675121916,0.030767518169768693,True
+reliability,haulm_yield|NALX-40-18,reliability,0.483782219177,0.48378221917725645,True
+reliability,haulm_yield|NALX-40-18,se,0.0908008374769,0.09080083746756068,True
+reliability,haulm_yield|Nachi 2015,reliability,0.456364919607,0.4563649196072006,True
+reliability,haulm_yield|Nachi 2015,se,0.0720154924347,0.0720154925225831,True
+reliability,haulm_yield|Naliendele 2009,reliability,0.452981538553,0.45298153855325834,True
+reliability,haulm_yield|Naliendele 2009,se,0.0831615941569,0.0831615941226948,True
+reliability,haulm_yield|Naliendele 2016,reliability,0.473530442724,0.4735304427237654,True
+reliability,haulm_yield|Naliendele 2016,se,0.0316724748638,0.03167247383219207,True
+reliability,haulm_yield|Narinut 2015,reliability,0.484607671397,0.4846076713970341,True
+reliability,haulm_yield|Narinut 2015,se,0.0696077848482,0.06960778468321954,True
+reliability,haulm_yield|TARIKA 1,reliability,0.501010609851,0.5010106098512468,True
+reliability,haulm_yield|TARIKA 1,se,0.0544895367896,0.05448953676368207,True
+reliability,haulm_yield|TARIKA 2,reliability,0.505174781167,0.5051747811670385,True
+reliability,haulm_yield|TARIKA 2,se,0.0677704099924,0.06777041025864056,True
+reliability,haulm_yield|Tanzanut 2016,reliability,0.504777626918,0.5047776269183405,True
+reliability,haulm_yield|Tanzanut 2016,se,0.0305001947109,0.030500193453879942,True
+reliability,oil_content|ICGIL 14466,reliability,0.515840813935,0.5158408139351744,True
+reliability,oil_content|ICGIL 14466,se,0.0350767718941,0.03507677063041076,True
+reliability,oil_content|ICGIL 17105,reliability,0.571860066652,0.5718600666521155,True
+reliability,oil_content|ICGIL 17105,se,0.0396841671358,0.03968416579635703,True
+reliability,oil_content|ICGIL 17113,reliability,0.578697417703,0.5786974177030648,True
+reliability,oil_content|ICGIL 17113,se,0.0364263969922,0.036426395987062654,True
+reliability,oil_content|ICGIL 17120,reliability,0.5550582708,0.5550582708001162,True
+reliability,oil_content|ICGIL 17120,se,0.0961432663124,0.0961432663112089,True
+reliability,oil_content|ICGIL 17123,reliability,0.474906368741,0.4749063687411197,True
+reliability,oil_content|ICGIL 17123,se,0.0590557759674,0.05905577583936927,True
+reliability,oil_content|ICGV 15074,reliability,0.467564039418,0.4675640394181313,True
+reliability,oil_content|ICGV 15074,se,0.0820380009893,0.0820380009932637,True
+reliability,oil_content|ICGV 16013,reliability,0.432563952274,0.43256395227417976,True
+reliability,oil_content|ICGV 16013,se,0.0739533592586,0.07395335908734307,True
+reliability,oil_content|ICGV 16017,reliability,0.48182286167,0.4818228616698835,True
+reliability,oil_content|ICGV 16017,se,0.0767406731874,0.07674067301665632,True
+reliability,oil_content|ICGV 16673,reliability,0.459783540048,0.45978354004847094,True
+reliability,oil_content|ICGV 16673,se,0.0825060242637,0.08250602422012598,True
+reliability,oil_content|ICGV 171050,reliability,0.532950854895,0.5329508548954981,True
+reliability,oil_content|ICGV 171050,se,0.0705028449307,0.07050284470066964,True
+reliability,oil_content|ICGV-SM 02724,reliability,0.605652358955,0.6056523589545595,True
+reliability,oil_content|ICGV-SM 02724,se,0.0938818236437,0.09388182383216492,True
+reliability,oil_content|ICGV-SM 03707,reliability,0.602540113772,0.6025401137720465,True
+reliability,oil_content|ICGV-SM 03707,se,0.0893701083539,0.08937010835300763,True
+reliability,oil_content|ICGV-SM 05534,reliability,0.514353744271,0.5143537442707709,True
+reliability,oil_content|ICGV-SM 05534,se,0.0332269513718,0.03322695022917843,True
+reliability,oil_content|ICGV-SM 06525,reliability,0.530609695326,0.5306096953260147,True
+reliability,oil_content|ICGV-SM 06525,se,0.0816962448639,0.08169624491379884,True
+reliability,oil_content|ICGV-SM 10014,reliability,0.577510658039,0.5775106580391615,True
+reliability,oil_content|ICGV-SM 10014,se,0.0405796943219,0.040579692356956465,True
+reliability,oil_content|ICGV-SM 15607,reliability,0.466239898218,0.46623989821776135,True
+reliability,oil_content|ICGV-SM 15607,se,0.076247710788,0.07624771100993932,True
+reliability,oil_content|ICGV-SM 15621,reliability,0.433011642551,0.4330116425508455,True
+reliability,oil_content|ICGV-SM 15621,se,0.0747297631346,0.0747297630712564,True
+reliability,oil_content|ICGV-SM 16514,reliability,0.443134767256,0.44313476725575357,True
+reliability,oil_content|ICGV-SM 16514,se,0.0404509238136,0.04045093147140871,True
+reliability,oil_content|ICGV-SM 16524,reliability,0.491584589732,0.4915845897322665,True
+reliability,oil_content|ICGV-SM 16524,se,0.033855759623,0.03385575828397591,True
+reliability,oil_content|ICGV-SM 16528,reliability,0.499582260481,0.4995822604810137,True
+reliability,oil_content|ICGV-SM 16528,se,0.03985017922,0.03985018740901669,True
+reliability,oil_content|ICGV-SM 16558,reliability,0.520292489479,0.5202924894793419,True
+reliability,oil_content|ICGV-SM 16558,se,0.07498059862,0.07498059860032247,True
+reliability,oil_content|ICGV-SM 16579,reliability,0.548644368264,0.5486443682643272,True
+reliability,oil_content|ICGV-SM 16579,se,0.0360325975653,0.036032596189967014,True
+reliability,oil_content|ICGV-SM 16580,reliability,0.530337063783,0.530337063782917,True
+reliability,oil_content|ICGV-SM 16580,se,0.0458086413269,0.04580863999364604,True
+reliability,oil_content|ICGV-SM 16584,reliability,0.561900595255,0.5619005952546826,True
+reliability,oil_content|ICGV-SM 16584,se,0.0375257454821,0.03752574391189578,True
+reliability,oil_content|ICGV-SM 16587,reliability,0.505865587645,0.5058655876453797,True
+reliability,oil_content|ICGV-SM 16587,se,0.0814484281038,0.081448428166491,True
+reliability,oil_content|ICGV-SM 16600,reliability,0.550015393746,0.5500153937461237,True
+reliability,oil_content|ICGV-SM 16600,se,0.0846024583436,0.08460245842957598,True
+reliability,oil_content|ICGV-SM 16602,reliability,0.589284677132,0.5892846771323742,True
+reliability,oil_content|ICGV-SM 16602,se,0.0587305509954,0.058730550950538696,True
+reliability,oil_content|ICGV-SM 16612,reliability,0.644651921805,0.6446519218054263,True
+reliability,oil_content|ICGV-SM 16612,se,0.0773164455928,0.07731644540989824,True
+reliability,oil_content|ICGV-SM 16613,reliability,0.489078113625,0.4890781136247594,True
+reliability,oil_content|ICGV-SM 16613,se,0.0369348918965,0.03693489058812144,True
+reliability,oil_content|ICGV-SM 16616,reliability,0.531225278159,0.5312252781591728,True
+reliability,oil_content|ICGV-SM 16616,se,0.0773458682409,0.07734586807415555,True
+reliability,oil_content|ICGV-SM 16617,reliability,0.471572562601,0.4715725626006743,True
+reliability,oil_content|ICGV-SM 16617,se,0.0767397238765,0.07673972371226784,True
+reliability,oil_content|ICGV-SM 16618,reliability,0.524331548727,0.5243315487269159,True
+reliability,oil_content|ICGV-SM 16618,se,0.0358539612436,0.035853959092339904,True
+reliability,oil_content|ICGV-SM 16629,reliability,0.43306123895,0.43306123894950344,True
+reliability,oil_content|ICGV-SM 16629,se,0.074199844547,0.0741998445360269,True
+reliability,oil_content|ICGV-SM 16630,reliability,0.441335207282,0.44133520728230147,True
+reliability,oil_content|ICGV-SM 16630,se,0.0360145550285,0.03601455393715042,True
+reliability,oil_content|ICGV-SM 16634,reliability,0.458863208774,0.4588632087744925,True
+reliability,oil_content|ICGV-SM 16634,se,0.0761422128261,0.07614221262214232,True
+reliability,oil_content|ICGV-SM 16636,reliability,0.4564229471,0.4564229471001824,True
+reliability,oil_content|ICGV-SM 16636,se,0.077777997951,0.07777799792603862,True
+reliability,oil_content|ICGV-SM 16637,reliability,0.634527323618,0.6345273236180348,True
+reliability,oil_content|ICGV-SM 16637,se,0.0557586045665,0.05575860443177327,True
+reliability,oil_content|ICGV-SM 16645,reliability,0.524479743147,0.524479743146684,True
+reliability,oil_content|ICGV-SM 16645,se,0.0386439850977,0.03864398406231012,True
+reliability,oil_content|ICGV-SM 17533,reliability,0.554296355461,0.5542963554607403,True
+reliability,oil_content|ICGV-SM 17533,se,0.0706040140847,0.07060401401769767,True
+reliability,oil_content|Local,reliability,0.389015868002,0.3890158680018618,True
+reliability,oil_content|Local,se,0.0393858491904,0.03938584849699689,True
+reliability,oil_content|Mangaka 2009,reliability,0.568032578113,0.568032578113228,True
+reliability,oil_content|Mangaka 2009,se,0.0362271480883,0.03622714650439385,True
+reliability,oil_content|Mnanje 2009,reliability,0.5,0.5,True
+reliability,oil_content|Mnanje 2009,se,0.0338963053181,0.03389630463540344,True
+reliability,oil_content|NALX-22-18,reliability,0.431034110672,0.43103411067156144,True
+reliability,oil_content|NALX-22-18,se,0.0344914237524,0.03449143135151911,True
+reliability,oil_content|NALX-40-18,reliability,0.640707208448,0.6407072084484041,True
+reliability,oil_content|NALX-40-18,se,0.0886174306545,0.08861743072047168,True
+reliability,oil_content|Nachi 2015,reliability,0.464759110584,0.4647591105837686,True
+reliability,oil_content|Nachi 2015,se,0.0826261559375,0.08262615602800699,True
+reliability,oil_content|Naliendele 2009,reliability,0.549589131127,0.5495891311273011,True
+reliability,oil_content|Naliendele 2009,se,0.0860615480577,0.08606154802050986,True
+reliability,oil_content|Naliendele 2016,reliability,0.549102405351,0.5491024053507507,True
+reliability,oil_content|Naliendele 2016,se,0.0333068752453,0.033306874127076225,True
+reliability,oil_content|Narinut 2015,reliability,0.571767291982,0.571767291981576,True
+reliability,oil_content|Narinut 2015,se,0.081655270874,0.08165527074292467,True
+reliability,oil_content|TARIKA 1,reliability,0.467597599235,0.4675975992347596,True
+reliability,oil_content|TARIKA 1,se,0.0533649473455,0.05336494743303166,True
+reliability,oil_content|TARIKA 2,reliability,0.51145653371,0.5114565337103282,True
+reliability,oil_content|TARIKA 2,se,0.0686179362399,0.06861793637578217,True
+reliability,oil_content|Tanzanut 2016,reliability,0.478984303942,0.47898430394228597,True
+reliability,oil_content|Tanzanut 2016,se,0.0323779615393,0.032377960336398004,True
+reliability,vigor|ICGIL 14466,reliability,0.448879569575,0.4488795696511581,True
+reliability,vigor|ICGIL 14466,se,0.0271508005177,0.027150800410001397,True
+reliability,vigor|ICGIL 17105,reliability,0.471255909681,0.4712559096802747,True
+reliability,vigor|ICGIL 17105,se,0.0285526515593,0.028552651392769357,True
+reliability,vigor|ICGIL 17113,reliability,0.44547252265,0.4454725227317918,True
+reliability,vigor|ICGIL 17113,se,0.02693355422,0.02693355387017149,True
+reliability,vigor|ICGIL 17120,reliability,0.551552982029,0.5515529799617925,True
+reliability,vigor|ICGIL 17120,se,0.0856002904762,0.0856002905161582,True
+reliability,vigor|ICGIL 17123,reliability,0.352446355117,0.3524463546912428,True
+reliability,vigor|ICGIL 17123,se,0.0425897003468,0.042589700378194206,True
+reliability,vigor|ICGV 15074,reliability,0.409904983548,0.40990498355788396,True
+reliability,vigor|ICGV 15074,se,0.059400647058,0.05940064714030363,True
+reliability,vigor|ICGV 16013,reliability,0.382172821288,0.3821728213296301,True
+reliability,vigor|ICGV 16013,se,0.0506610740404,0.050661074120222915,True
+reliability,vigor|ICGV 16017,reliability,0.296526348041,0.2965263480561924,True
+reliability,vigor|ICGV 16017,se,0.0473743002791,0.04737430034570514,True
+reliability,vigor|ICGV 16673,reliability,0.336528653436,0.33652865351044425,True
+reliability,vigor|ICGV 16673,se,0.051573080391,0.051573080339931465,True
+reliability,vigor|ICGV 171050,reliability,0.292149823623,0.2921498236538779,True
+reliability,vigor|ICGV 171050,se,0.0462969869186,0.04629698697978277,True
+reliability,vigor|ICGV-SM 02724,reliability,0.474663456327,0.47466345640882135,True
+reliability,vigor|ICGV-SM 02724,se,0.0616344545984,0.06163445454534788,True
+reliability,vigor|ICGV-SM 03707,reliability,0.498194437084,0.49819443548928316,True
+reliability,vigor|ICGV-SM 03707,se,0.0784101338242,0.07841013381630918,True
+reliability,vigor|ICGV-SM 05534,reliability,0.498994584417,0.4989945844126648,True
+reliability,vigor|ICGV-SM 05534,se,0.0252897944574,0.025289794349693306,True
+reliability,vigor|ICGV-SM 06525,reliability,0.545953126108,0.5459531246189886,True
+reliability,vigor|ICGV-SM 06525,se,0.0762772365169,0.07627723654887997,True
+reliability,vigor|ICGV-SM 10014,reliability,0.427265819642,0.42726581972306416,True
+reliability,vigor|ICGV-SM 10014,se,0.0299204610455,0.029920460676496674,True
+reliability,vigor|ICGV-SM 15607,reliability,0.420771425528,0.420771425603672,True
+reliability,vigor|ICGV-SM 15607,se,0.0563425753608,0.056342575318098775,True
+reliability,vigor|ICGV-SM 15621,reliability,0.457833036763,0.4578330367807924,True
+reliability,vigor|ICGV-SM 15621,se,0.0546004672813,0.05460046737292534,True
+reliability,vigor|ICGV-SM 16514,reliability,0.535752038976,0.535752039051418,True
+reliability,vigor|ICGV-SM 16514,se,0.0277780272978,0.027778028290467383,True
+reliability,vigor|ICGV-SM 16524,reliability,0.507164582119,0.507164582124953,True
+reliability,vigor|ICGV-SM 16524,se,0.0261282757283,0.02612827550087049,True
+reliability,vigor|ICGV-SM 16528,reliability,0.504586854367,0.504586854452983,True
+reliability,vigor|ICGV-SM 16528,se,0.0273860766487,0.02738607778754165,True
+reliability,vigor|ICGV-SM 16558,reliability,0.386789341744,0.3867893418209656,True
+reliability,vigor|ICGV-SM 16558,se,0.0549351956347,0.05493519558552512,True
+reliability,vigor|ICGV-SM 16579,reliability,0.546566373611,0.5465663736954052,True
+reliability,vigor|ICGV-SM 16579,se,0.0278816793559,0.02788167899735816,True
+reliability,vigor|ICGV-SM 16580,reliability,0.558068634105,0.5580686341317297,True
+reliability,vigor|ICGV-SM 16580,se,0.0394111923158,0.03941119224610434,True
+reliability,vigor|ICGV-SM 16584,reliability,0.577310523549,0.5773105236209372,True
+reliability,vigor|ICGV-SM 16584,se,0.0282760011862,0.028276001043400223,True
+reliability,vigor|ICGV-SM 16587,reliability,0.533181771724,0.5331817700532471,True
+reliability,vigor|ICGV-SM 16587,se,0.0759011796113,0.07590117963288906,True
+reliability,vigor|ICGV-SM 16600,reliability,0.593484699819,0.5934846986000634,True
+reliability,vigor|ICGV-SM 16600,se,0.0798872258066,0.07988722585079477,True
+reliability,vigor|ICGV-SM 16602,reliability,0.513544565852,0.5135445655832265,True
+reliability,vigor|ICGV-SM 16602,se,0.0465690118906,0.04656901196692903,True
+reliability,vigor|ICGV-SM 16612,reliability,0.49298218265,0.49298218261674204,True
+reliability,vigor|ICGV-SM 16612,se,0.0562679320452,0.05626793213839454,True
+reliability,vigor|ICGV-SM 16613,reliability,0.524704659119,0.5247046592019411,True
+reliability,vigor|ICGV-SM 16613,se,0.0269120463262,0.026912046007823154,True
+reliability,vigor|ICGV-SM 16616,reliability,0.398720391818,0.3987203918694721,True
+reliability,vigor|ICGV-SM 16616,se,0.0543737949875,0.0543737950657866,True
+reliability,vigor|ICGV-SM 16617,reliability,0.512343726143,0.5123437260821714,True
+reliability,vigor|ICGV-SM 16617,se,0.0552605704343,0.05526057051817651,True
+reliability,vigor|ICGV-SM 16618,reliability,0.524431028455,0.5244310285373099,True
+reliability,vigor|ICGV-SM 16618,se,0.0268994714324,0.026899471091727967,True
+reliability,vigor|ICGV-SM 16629,reliability,0.493622935324,0.4936229354088335,True
+reliability,vigor|ICGV-SM 16629,se,0.0618189348076,0.06181893473971978,True
+reliability,vigor|ICGV-SM 16630,reliability,0.493345985845,0.4933459859281468,True
+reliability,vigor|ICGV-SM 16630,se,0.0267307815757,0.02673078122434569,True
+reliability,vigor|ICGV-SM 16634,reliability,0.386295976568,0.3862959767132025,True
+reliability,vigor|ICGV-SM 16634,se,0.0510723598514,0.05107235993013376,True
+reliability,vigor|ICGV-SM 16636,reliability,0.398454661521,0.3984546615626892,True
+reliability,vigor|ICGV-SM 16636,se,0.0529158393965,0.05291583947956796,True
+reliability,vigor|ICGV-SM 16637,reliability,0.539106985568,0.5391069854134178,True
+reliability,vigor|ICGV-SM 16637,se,0.0473947322008,0.04739473227646712,True
+reliability,vigor|ICGV-SM 16645,reliability,0.499709118979,0.4997091190594759,True
+reliability,vigor|ICGV-SM 16645,se,0.0280016802001,0.028001679902366294,True
+reliability,vigor|ICGV-SM 17533,reliability,0.451738324322,0.4517383243285081,True
+reliability,vigor|ICGV-SM 17533,se,0.05636583769,0.05636583778312271,True
+reliability,vigor|Local,reliability,0.487219404017,0.48721940397304164,True
+reliability,vigor|Local,se,0.0337548420529,0.03375484185293137,True
+reliability,vigor|Mangaka 2009,reliability,0.535899313705,0.5358993137765697,True
+reliability,vigor|Mangaka 2009,se,0.0272449837799,0.02724498365068606,True
+reliability,vigor|Mnanje 2009,reliability,0.5,0.5,True
+reliability,vigor|Mnanje 2009,se,0.0249874343105,0.02498743420871352,True
+reliability,vigor|NALX-22-18,reliability,0.39882916769,0.39882916768461385,True
+reliability,vigor|NALX-22-18,se,0.0254766890662,0.02547668998787772,True
+reliability,vigor|NALX-40-18,reliability,0.429886857126,0.4298868554233928,True
+reliability,vigor|NALX-40-18,se,0.0828740336793,0.0828740335958405,True
+reliability,vigor|Nachi 2015,reliability,0.476583958933,0.47658395901841955,True
+reliability,vigor|Nachi 2015,se,0.0551620813928,0.05516208133959455,True
+reliability,vigor|Naliendele 2009,reliability,0.466706963277,0.46670696181256155,True
+reliability,vigor|Naliendele 2009,se,0.0809484518038,0.08094845176762422,True
+reliability,vigor|Naliendele 2016,reliability,0.510956345395,0.5109563454757827,True
+reliability,vigor|Naliendele 2016,se,0.0237097703514,0.02370977021514581,True
+reliability,vigor|Narinut 2015,reliability,0.549257886344,0.5492578864052604,True
+reliability,vigor|Narinut 2015,se,0.0561898689536,0.05618986903664058,True
+reliability,vigor|TARIKA 1,reliability,0.518747263364,0.5187472633282308,True
+reliability,vigor|TARIKA 1,se,0.0374645584708,0.037464558476108245,True
+reliability,vigor|TARIKA 2,reliability,0.458401079459,0.4584010795427168,True
+reliability,vigor|TARIKA 2,se,0.0396490638087,0.03964906371195648,True
+reliability,vigor|Tanzanut 2016,reliability,0.47171274677,0.4717127468285756,True
+reliability,vigor|Tanzanut 2016,se,0.0233682401484,0.023368239969670634,True
+kendall,grain_color,kendall_tau,0.688359303391,0.6883593033913841,True
+kendall,marketability,kendall_tau,0.660583941606,0.6605839416058394,True
+kendall,grain_size,kendall_tau,0.616306954436,0.6163069544364509,True
+kendall,yield_rank,kendall_tau,0.454919236417,0.4549192364170338,True
+kendall,pod_yield_rank,kendall_tau,0.392904953146,0.392904953145917,True
+kendall,oil_content,kendall_tau,0.388070175439,0.3880701754385965,True
+kendall,haulm_yield,kendall_tau,0.340122199593,0.34012219959266804,True
+kendall,maturity,kendall_tau,0.264053479186,0.26405347918565786,True
+kendall,harvest_labour,kendall_tau,0.259827420901,0.2598274209012464,True
+kendall,shelling,kendall_tau,0.236766809728,0.23676680972818312,True
+kendall,drought_tolerance,kendall_tau,0.157181571816,0.15718157181571815,True
+kendall,disease_resistance,kendall_tau,0.127230857801,0.12723085780080598,True
+kendall,vigor,kendall_tau,0.122518822724,0.12251882272416154,True
+kendall,germination,kendall_tau,0.112546125461,0.11254612546125461,True
+kendall,flowering,kendall_tau,0.0793650793651,0.07936507936507936,True
+weights,TPP00413|disease_resistance,w_profile,0.157894736842,0.15789473684210525,True
+weights,TPP00413|disease_resistance,w_farmer,0.0335840206236,0.033584020623583344,True
+weights,TPP00413|drought_tolerance,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00413|drought_tolerance,w_farmer,0.0414898495597,0.04148984955969451,True
+weights,TPP00413|grain_color,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00413|grain_color,w_farmer,0.181700205761,0.18170020576081708,True
+weights,TPP00413|grain_size,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00413|grain_size,w_farmer,0.162681175196,0.16268117519616762,True
+weights,TPP00413|haulm_yield,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00413|haulm_yield,w_farmer,0.0897790926124,0.0897790926124396,True
+weights,TPP00413|maturity,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00413|maturity,w_farmer,0.0696998954812,0.06969989548120371,True
+weights,TPP00413|oil_content,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00413|oil_content,w_farmer,0.102435501895,0.10243550189476809,True
+weights,TPP00413|pod_yield_rank,w_profile,0.0789473684211,0.07894736842105263,True
+weights,TPP00413|pod_yield_rank,w_farmer,0.103711696028,0.10371169602754131,True
+weights,TPP00413|shelling,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00413|shelling,w_farmer,0.0624972711678,0.06249727116782013,True
+weights,TPP00413|vigor,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00413|vigor,w_farmer,0.0323402257932,0.03234022579323777,True
+weights,TPP00413|yield_rank,w_profile,0.0789473684211,0.07894736842105263,True
+weights,TPP00413|yield_rank,w_farmer,0.120081065883,0.12008106588272696,True
+weights,TPP00414|disease_resistance,w_profile,0.157894736842,0.15789473684210525,True
+weights,TPP00414|disease_resistance,w_farmer,0.0335840206236,0.033584020623583344,True
+weights,TPP00414|drought_tolerance,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00414|drought_tolerance,w_farmer,0.0414898495597,0.04148984955969451,True
+weights,TPP00414|grain_color,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00414|grain_color,w_farmer,0.181700205761,0.18170020576081708,True
+weights,TPP00414|grain_size,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00414|grain_size,w_farmer,0.162681175196,0.16268117519616762,True
+weights,TPP00414|haulm_yield,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00414|haulm_yield,w_farmer,0.0897790926124,0.0897790926124396,True
+weights,TPP00414|maturity,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00414|maturity,w_farmer,0.0696998954812,0.06969989548120371,True
+weights,TPP00414|oil_content,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00414|oil_content,w_farmer,0.102435501895,0.10243550189476809,True
+weights,TPP00414|pod_yield_rank,w_profile,0.0789473684211,0.07894736842105263,True
+weights,TPP00414|pod_yield_rank,w_farmer,0.103711696028,0.10371169602754131,True
+weights,TPP00414|shelling,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00414|shelling,w_farmer,0.0624972711678,0.06249727116782013,True
+weights,TPP00414|vigor,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00414|vigor,w_farmer,0.0323402257932,0.03234022579323777,True
+weights,TPP00414|yield_rank,w_profile,0.0789473684211,0.07894736842105263,True
+weights,TPP00414|yield_rank,w_farmer,0.120081065883,0.12008106588272696,True
+weights,TPP00420|disease_resistance,w_profile,0.157894736842,0.15789473684210525,True
+weights,TPP00420|disease_resistance,w_farmer,0.0335840206236,0.033584020623583344,True
+weights,TPP00420|drought_tolerance,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00420|drought_tolerance,w_farmer,0.0414898495597,0.04148984955969451,True
+weights,TPP00420|grain_color,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00420|grain_color,w_farmer,0.181700205761,0.18170020576081708,True
+weights,TPP00420|grain_size,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00420|grain_size,w_farmer,0.162681175196,0.16268117519616762,True
+weights,TPP00420|haulm_yield,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00420|haulm_yield,w_farmer,0.0897790926124,0.0897790926124396,True
+weights,TPP00420|maturity,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00420|maturity,w_farmer,0.0696998954812,0.06969989548120371,True
+weights,TPP00420|oil_content,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00420|oil_content,w_farmer,0.102435501895,0.10243550189476809,True
+weights,TPP00420|pod_yield_rank,w_profile,0.0789473684211,0.07894736842105263,True
+weights,TPP00420|pod_yield_rank,w_farmer,0.103711696028,0.10371169602754131,True
+weights,TPP00420|shelling,w_profile,0.105263157895,0.10526315789473684,True
+weights,TPP00420|shelling,w_farmer,0.0624972711678,0.06249727116782013,True
+weights,TPP00420|vigor,w_profile,0.0526315789474,0.05263157894736842,True
+weights,TPP00420|vigor,w_farmer,0.0323402257932,0.03234022579323777,True
+weights,TPP00420|yield_rank,w_profile,0.0789473684211,0.07894736842105263,True
+weights,TPP00420|yield_rank,w_farmer,0.120081065883,0.12008106588272696,True
+gate,TPP00413|ICGV-SM 0371,index_profile,0.542112590238,0.5421125907877279,True
+gate,TPP00413|ICGV-SM 0371,index_farmer,0.546455849865,0.546455850521464,True
+gate,TPP00413|ICGV-SM 16612,index_profile,0.528296691181,0.5282966912404254,True
+gate,TPP00413|ICGV-SM 16612,index_farmer,0.541490011232,0.5414900113613607,True
+gate,TPP00413|NALX-40-18,index_profile,0.540780227295,0.5407802271793639,True
+gate,TPP00413|NALX-40-18,index_farmer,0.539018746458,0.5390187463376184,True
+gate,TPP00413|Narinut 2015,index_profile,0.542799910307,0.5427999103008587,True
+gate,TPP00413|Narinut 2015,index_farmer,0.538125618899,0.5381256190373949,True
+gate,TPP00413|ICGV-SM 16600,index_profile,0.544383711682,0.5443837116900998,True
+gate,TPP00413|ICGV-SM 16600,index_farmer,0.536419308518,0.5364193085832535,True
+gate,TPP00413|ICGV-SM 06525,index_profile,0.549500167793,0.5495001677852083,True
+gate,TPP00413|ICGV-SM 06525,index_farmer,0.534221731499,0.5342217316002138,True
+gate,TPP00413|Naliendele 2016,index_profile,0.528317153729,0.5283171536533792,True
+gate,TPP00413|Naliendele 2016,index_farmer,0.53308121596,0.5330812159036836,True
+gate,TPP00413|ICGIL 17120,index_profile,0.543895798032,0.5438957979484341,True
+gate,TPP00413|ICGIL 17120,index_farmer,0.526389422899,0.5263894229321459,True
+gate,TPP00413|ICGV-SM 16637,index_profile,0.517680227033,0.5176802271218734,True
+gate,TPP00413|ICGV-SM 16637,index_farmer,0.526218928023,0.5262189281311057,True
+gate,TPP00413|ICGV-SM 02724,index_profile,0.528741202682,0.5287412025539177,True
+gate,TPP00413|ICGV-SM 02724,index_farmer,0.524759966819,0.5247599667003435,True
+gate,TPP00413|ICGV-SM 16558,index_profile,0.555525207923,0.5555252075943273,True
+gate,TPP00413|ICGV-SM 16558,index_farmer,0.521908933221,0.5219089331106748,True
+gate,TPP00413|ICGV-SM 16579,index_profile,0.539222924509,0.5392229244342434,True
+gate,TPP00413|ICGV-SM 16579,index_farmer,0.515034044447,0.5150340443362897,True
+gate,TPP00413|Mangaka 2009,index_profile,0.530680711428,0.5306807113908578,True
+gate,TPP00413|Mangaka 2009,index_farmer,0.511338803253,0.5113388032282372,True
+gate,TPP00413|ICGV-SM 17533,index_profile,0.522481184077,0.5224811839979134,True
+gate,TPP00413|ICGV-SM 17533,index_farmer,0.504148623848,0.5041486238960212,True
+gate,TPP00413|ICGV-SM 16587,index_profile,0.512950319398,0.5129503194262144,True
+gate,TPP00413|ICGV-SM 16587,index_farmer,0.503394729763,0.5033947298388761,True
+gate,TPP00413|Mnanje 2009,index_profile,0.5,0.5,True
+gate,TPP00413|Mnanje 2009,index_farmer,0.5,0.5,True
+gate,TPP00413|ICGV-SM 16584,index_profile,0.53236363913,0.5323636390851835,True
+gate,TPP00413|ICGV-SM 16584,index_farmer,0.499835009692,0.4998350096632281,True
+gate,TPP00413|ICGIL 17105,index_profile,0.530505746297,0.5305057463043398,True
+gate,TPP00413|ICGIL 17105,index_farmer,0.49975905798,0.4997590579393262,True
+gate,TPP00413|TARIKA 1,index_profile,0.522850193149,0.5228501931788618,True
+gate,TPP00413|TARIKA 1,index_farmer,0.495656334137,0.49565633413331767,True
+gate,TPP00413|ICGV-SM 15621,index_profile,0.522250501111,0.5222505011423398,True
+gate,TPP00413|ICGV-SM 15621,index_farmer,0.493870024355,0.49387002456782225,True
+gate,TPP00413|TARIKA 2,index_profile,0.505388855653,0.5053888556831125,True
+gate,TPP00413|TARIKA 2,index_farmer,0.493162084674,0.4931620846852976,True
+gate,TPP00413|ICGV-SM 16617,index_profile,0.508012132222,0.5080121324609767,True
+gate,TPP00413|ICGV-SM 16617,index_farmer,0.486990274402,0.4869902746753068,True
+gate,TPP00413|Naliendele 2009,index_profile,0.490003980063,0.4900039803410226,True
+gate,TPP00413|Naliendele 2009,index_farmer,0.486494823119,0.48649482327386234,True
+gate,TPP00413|ICGV-SM 16580,index_profile,0.527232250754,0.5272322506393408,True
+gate,TPP00413|ICGV-SM 16580,index_farmer,0.478100928321,0.47810092833152956,True
+gate,TPP00413|ICGV-SM 16618,index_profile,0.513326114073,0.5133261140152701,True
+gate,TPP00413|ICGV-SM 16618,index_farmer,0.473390465965,0.4733904659169833,True
+gate,TPP00413|ICGIL 17113,index_profile,0.483237991783,0.48323799175450677,True
+gate,TPP00413|ICGIL 17113,index_farmer,0.471328970703,0.4713289706272409,True
+gate,TPP00413|ICGV-SM 03707,index_profile,0.479043721677,0.47904372156201236,True
+gate,TPP00413|ICGV-SM 03707,index_farmer,0.470582174397,0.4705821743063035,True
+gate,TPP00413|Nachi 2015,index_profile,0.482213958063,0.4822139579240368,True
+gate,TPP00413|Nachi 2015,index_farmer,0.468449170207,0.4684491700576547,True
+gate,TPP00413|Tanzanut 2016,index_profile,0.494531195375,0.494531195329429,True
+gate,TPP00413|Tanzanut 2016,index_farmer,0.468129805103,0.468129805065539,True
+gate,TPP00413|ICGV-SM 16645,index_profile,0.492799708502,0.49279970845231336,True
+gate,TPP00413|ICGV-SM 16645,index_farmer,0.459720463222,0.4597204631381552,True
+gate,TPP00413|ICGV-SM 10014,index_profile,0.490908955861,0.49090895586514843,True
+gate,TPP00413|ICGV-SM 10014,index_farmer,0.459529106065,0.4595291060405908,True
+gate,TPP00413|ICGV-SM 05534,index_profile,0.485341354787,0.48534135477903445,True
+gate,TPP00413|ICGV-SM 05534,index_farmer,0.458075891316,0.45807589130416104,True
+gate,TPP00413|ICGV-SM 16630,index_profile,0.48497690212,0.48497690205391,True
+gate,TPP00413|ICGV-SM 16630,index_farmer,0.458071148924,0.4580711488214876,True
+gate,TPP00413|ICGV-SM 16571,index_profile,0.528290776245,0.5282907767002261,True
+gate,TPP00413|ICGV-SM 16571,index_farmer,0.45129798538,0.45129798588641173,True
+gate,TPP00413|ICGV-SM 16514,index_profile,0.498319897699,0.49831989771232227,True
+gate,TPP00413|ICGV-SM 16514,index_farmer,0.445688199236,0.4456881991923677,True
+gate,TPP00413|ICGV-SM 16636,index_profile,0.465841387214,0.46584138708416056,True
+gate,TPP00413|ICGV-SM 16636,index_farmer,0.444367989114,0.44436798907031794,True
+gate,TPP00413|ICGV-SM 06629,index_profile,0.4543980828,0.4543980835520166,True
+gate,TPP00413|ICGV-SM 06629,index_farmer,0.443348416837,0.44334841785420354,True
+gate,TPP00413|ICGV-SM 16528,index_profile,0.482667592207,0.48266759225175604,True
+gate,TPP00413|ICGV-SM 16528,index_farmer,0.443198732044,0.44319873200019483,True
+gate,TPP00413|ICGV-SM 16524,index_profile,0.486339942306,0.4863399422310617,True
+gate,TPP00413|ICGV-SM 16524,index_farmer,0.437020052194,0.43702005209685424,True
+gate,TPP00413|ICGV-SM 16629,index_profile,0.474882062176,0.4748820619985185,True
+gate,TPP00413|ICGV-SM 16629,index_farmer,0.43273944383,0.43273944361271927,True
+gate,TPP00413|ICGV-SM 16634,index_profile,0.452482790734,0.45248279075362774,True
+gate,TPP00413|ICGV-SM 16634,index_farmer,0.431880390083,0.43188039019695096,True
+gate,TPP00413|ICGV-SM 16646,index_profile,0.499394621468,0.4993946219180895,True
+gate,TPP00413|ICGV-SM 16646,index_farmer,0.429441134386,0.42944113492214386,True
+gate,TPP00413|ICGV 171050,index_profile,0.447304222356,0.4473042224123664,True
+gate,TPP00413|ICGV 171050,index_farmer,0.427116806457,0.42711680668022184,True
+gate,TPP00413|ICGV 16017,index_profile,0.441883170366,0.44188317036139935,True
+gate,TPP00413|ICGV 16017,index_farmer,0.426984355878,0.4269843560034859,True
+gate,TPP00413|ICGV-SM 16613,index_profile,0.459342212255,0.4593422122314791,True
+gate,TPP00413|ICGV-SM 16613,index_farmer,0.426462986335,0.4264629862869288,True
+gate,TPP00413|ICGV-SM 16602,index_profile,0.472267050065,0.47226705015047854,True
+gate,TPP00413|ICGV-SM 16602,index_farmer,0.419969574653,0.41996957473106833,True
+gate,TPP00413|ICGIL 14466,index_profile,0.455523324722,0.4555233247024539,True
+gate,TPP00413|ICGIL 14466,index_farmer,0.41870586968,0.4187058696748785,True
+gate,TPP00413|Local,index_profile,0.424701534744,0.4247015347271648,True
+gate,TPP00413|Local,index_farmer,0.412578191004,0.41257819098882065,True
+gate,TPP00413|ICGV 16013,index_profile,0.438488231052,0.4384882310112252,True
+gate,TPP00413|ICGV 16013,index_farmer,0.412231424968,0.41223142500912346,True
+gate,TPP00413|ICGV 16673,index_profile,0.427233393739,0.4272333935274946,True
+gate,TPP00413|ICGV 16673,index_farmer,0.41121377088,0.4112137706579942,True
+gate,TPP00413|ICGV-SM 15607,index_profile,0.441584311673,0.4415843115682296,True
+gate,TPP00413|ICGV-SM 15607,index_farmer,0.410134870068,0.4101348700014895,True
+gate,TPP00413|ICGIL 17123,index_profile,0.428404886003,0.42840488596801435,True
+gate,TPP00413|ICGIL 17123,index_farmer,0.408598773426,0.40859877344993745,True
+gate,TPP00413|ICGV-SM 16616,index_profile,0.398391803121,0.39839180314363587,True
+gate,TPP00413|ICGV-SM 16616,index_farmer,0.403318522369,0.40331852247032046,True
+gate,TPP00413|ICGV 15074,index_profile,0.424161514928,0.4241615148613171,True
+gate,TPP00413|ICGV 15074,index_farmer,0.389496228993,0.38949622900962527,True
+gate,TPP00413|NALX-22-18,index_profile,0.4097995364,0.40979953641339945,True
+gate,TPP00413|NALX-22-18,index_farmer,0.37323783124,0.37323783120653714,True
+gate,TPP00413|ICGV-SM 05657,index_profile,0.446868399076,0.4468683994990598,True
+gate,TPP00413|ICGV-SM 05657,index_farmer,0.348168223642,0.34816822398590885,True
+gate,TPP00414|ICGV-SM 0371,index_profile,0.542112590238,0.5421125907877279,True
+gate,TPP00414|ICGV-SM 0371,index_farmer,0.546455849865,0.546455850521464,True
+gate,TPP00414|ICGV-SM 16612,index_profile,0.528296691181,0.5282966912404254,True
+gate,TPP00414|ICGV-SM 16612,index_farmer,0.541490011232,0.5414900113613607,True
+gate,TPP00414|NALX-40-18,index_profile,0.540780227295,0.5407802271793639,True
+gate,TPP00414|NALX-40-18,index_farmer,0.539018746458,0.5390187463376184,True
+gate,TPP00414|Narinut 2015,index_profile,0.542799910307,0.5427999103008587,True
+gate,TPP00414|Narinut 2015,index_farmer,0.538125618899,0.5381256190373949,True
+gate,TPP00414|ICGV-SM 16600,index_profile,0.544383711682,0.5443837116900998,True
+gate,TPP00414|ICGV-SM 16600,index_farmer,0.536419308518,0.5364193085832535,True
+gate,TPP00414|ICGV-SM 06525,index_profile,0.549500167793,0.5495001677852083,True
+gate,TPP00414|ICGV-SM 06525,index_farmer,0.534221731499,0.5342217316002138,True
+gate,TPP00414|Naliendele 2016,index_profile,0.528317153729,0.5283171536533792,True
+gate,TPP00414|Naliendele 2016,index_farmer,0.53308121596,0.5330812159036836,True
+gate,TPP00414|ICGIL 17120,index_profile,0.543895798032,0.5438957979484341,True
+gate,TPP00414|ICGIL 17120,index_farmer,0.526389422899,0.5263894229321459,True
+gate,TPP00414|ICGV-SM 16637,index_profile,0.517680227033,0.5176802271218734,True
+gate,TPP00414|ICGV-SM 16637,index_farmer,0.526218928023,0.5262189281311057,True
+gate,TPP00414|ICGV-SM 02724,index_profile,0.528741202682,0.5287412025539177,True
+gate,TPP00414|ICGV-SM 02724,index_farmer,0.524759966819,0.5247599667003435,True
+gate,TPP00414|ICGV-SM 16558,index_profile,0.555525207923,0.5555252075943273,True
+gate,TPP00414|ICGV-SM 16558,index_farmer,0.521908933221,0.5219089331106748,True
+gate,TPP00414|ICGV-SM 16579,index_profile,0.539222924509,0.5392229244342434,True
+gate,TPP00414|ICGV-SM 16579,index_farmer,0.515034044447,0.5150340443362897,True
+gate,TPP00414|Mangaka 2009,index_profile,0.530680711428,0.5306807113908578,True
+gate,TPP00414|Mangaka 2009,index_farmer,0.511338803253,0.5113388032282372,True
+gate,TPP00414|ICGV-SM 17533,index_profile,0.522481184077,0.5224811839979134,True
+gate,TPP00414|ICGV-SM 17533,index_farmer,0.504148623848,0.5041486238960212,True
+gate,TPP00414|ICGV-SM 16587,index_profile,0.512950319398,0.5129503194262144,True
+gate,TPP00414|ICGV-SM 16587,index_farmer,0.503394729763,0.5033947298388761,True
+gate,TPP00414|Mnanje 2009,index_profile,0.5,0.5,True
+gate,TPP00414|Mnanje 2009,index_farmer,0.5,0.5,True
+gate,TPP00414|ICGV-SM 16584,index_profile,0.53236363913,0.5323636390851835,True
+gate,TPP00414|ICGV-SM 16584,index_farmer,0.499835009692,0.4998350096632281,True
+gate,TPP00414|ICGIL 17105,index_profile,0.530505746297,0.5305057463043398,True
+gate,TPP00414|ICGIL 17105,index_farmer,0.49975905798,0.4997590579393262,True
+gate,TPP00414|TARIKA 1,index_profile,0.522850193149,0.5228501931788618,True
+gate,TPP00414|TARIKA 1,index_farmer,0.495656334137,0.49565633413331767,True
+gate,TPP00414|ICGV-SM 15621,index_profile,0.522250501111,0.5222505011423398,True
+gate,TPP00414|ICGV-SM 15621,index_farmer,0.493870024355,0.49387002456782225,True
+gate,TPP00414|TARIKA 2,index_profile,0.505388855653,0.5053888556831125,True
+gate,TPP00414|TARIKA 2,index_farmer,0.493162084674,0.4931620846852976,True
+gate,TPP00414|ICGV-SM 16617,index_profile,0.508012132222,0.5080121324609767,True
+gate,TPP00414|ICGV-SM 16617,index_farmer,0.486990274402,0.4869902746753068,True
+gate,TPP00414|Naliendele 2009,index_profile,0.490003980063,0.4900039803410226,True
+gate,TPP00414|Naliendele 2009,index_farmer,0.486494823119,0.48649482327386234,True
+gate,TPP00414|ICGV-SM 16580,index_profile,0.527232250754,0.5272322506393408,True
+gate,TPP00414|ICGV-SM 16580,index_farmer,0.478100928321,0.47810092833152956,True
+gate,TPP00414|ICGV-SM 16618,index_profile,0.513326114073,0.5133261140152701,True
+gate,TPP00414|ICGV-SM 16618,index_farmer,0.473390465965,0.4733904659169833,True
+gate,TPP00414|ICGIL 17113,index_profile,0.483237991783,0.48323799175450677,True
+gate,TPP00414|ICGIL 17113,index_farmer,0.471328970703,0.4713289706272409,True
+gate,TPP00414|ICGV-SM 03707,index_profile,0.479043721677,0.47904372156201236,True
+gate,TPP00414|ICGV-SM 03707,index_farmer,0.470582174397,0.4705821743063035,True
+gate,TPP00414|Nachi 2015,index_profile,0.482213958063,0.4822139579240368,True
+gate,TPP00414|Nachi 2015,index_farmer,0.468449170207,0.4684491700576547,True
+gate,TPP00414|Tanzanut 2016,index_profile,0.494531195375,0.494531195329429,True
+gate,TPP00414|Tanzanut 2016,index_farmer,0.468129805103,0.468129805065539,True
+gate,TPP00414|ICGV-SM 16645,index_profile,0.492799708502,0.49279970845231336,True
+gate,TPP00414|ICGV-SM 16645,index_farmer,0.459720463222,0.4597204631381552,True
+gate,TPP00414|ICGV-SM 10014,index_profile,0.490908955861,0.49090895586514843,True
+gate,TPP00414|ICGV-SM 10014,index_farmer,0.459529106065,0.4595291060405908,True
+gate,TPP00414|ICGV-SM 05534,index_profile,0.485341354787,0.48534135477903445,True
+gate,TPP00414|ICGV-SM 05534,index_farmer,0.458075891316,0.45807589130416104,True
+gate,TPP00414|ICGV-SM 16630,index_profile,0.48497690212,0.48497690205391,True
+gate,TPP00414|ICGV-SM 16630,index_farmer,0.458071148924,0.4580711488214876,True
+gate,TPP00414|ICGV-SM 16571,index_profile,0.528290776245,0.5282907767002261,True
+gate,TPP00414|ICGV-SM 16571,index_farmer,0.45129798538,0.45129798588641173,True
+gate,TPP00414|ICGV-SM 16514,index_profile,0.498319897699,0.49831989771232227,True
+gate,TPP00414|ICGV-SM 16514,index_farmer,0.445688199236,0.4456881991923677,True
+gate,TPP00414|ICGV-SM 16636,index_profile,0.465841387214,0.46584138708416056,True
+gate,TPP00414|ICGV-SM 16636,index_farmer,0.444367989114,0.44436798907031794,True
+gate,TPP00414|ICGV-SM 06629,index_profile,0.4543980828,0.4543980835520166,True
+gate,TPP00414|ICGV-SM 06629,index_farmer,0.443348416837,0.44334841785420354,True
+gate,TPP00414|ICGV-SM 16528,index_profile,0.482667592207,0.48266759225175604,True
+gate,TPP00414|ICGV-SM 16528,index_farmer,0.443198732044,0.44319873200019483,True
+gate,TPP00414|ICGV-SM 16524,index_profile,0.486339942306,0.4863399422310617,True
+gate,TPP00414|ICGV-SM 16524,index_farmer,0.437020052194,0.43702005209685424,True
+gate,TPP00414|ICGV-SM 16629,index_profile,0.474882062176,0.4748820619985185,True
+gate,TPP00414|ICGV-SM 16629,index_farmer,0.43273944383,0.43273944361271927,True
+gate,TPP00414|ICGV-SM 16634,index_profile,0.452482790734,0.45248279075362774,True
+gate,TPP00414|ICGV-SM 16634,index_farmer,0.431880390083,0.43188039019695096,True
+gate,TPP00414|ICGV-SM 16646,index_profile,0.499394621468,0.4993946219180895,True
+gate,TPP00414|ICGV-SM 16646,index_farmer,0.429441134386,0.42944113492214386,True
+gate,TPP00414|ICGV 171050,index_profile,0.447304222356,0.4473042224123664,True
+gate,TPP00414|ICGV 171050,index_farmer,0.427116806457,0.42711680668022184,True
+gate,TPP00414|ICGV 16017,index_profile,0.441883170366,0.44188317036139935,True
+gate,TPP00414|ICGV 16017,index_farmer,0.426984355878,0.4269843560034859,True
+gate,TPP00414|ICGV-SM 16613,index_profile,0.459342212255,0.4593422122314791,True
+gate,TPP00414|ICGV-SM 16613,index_farmer,0.426462986335,0.4264629862869288,True
+gate,TPP00414|ICGV-SM 16602,index_profile,0.472267050065,0.47226705015047854,True
+gate,TPP00414|ICGV-SM 16602,index_farmer,0.419969574653,0.41996957473106833,True
+gate,TPP00414|ICGIL 14466,index_profile,0.455523324722,0.4555233247024539,True
+gate,TPP00414|ICGIL 14466,index_farmer,0.41870586968,0.4187058696748785,True
+gate,TPP00414|Local,index_profile,0.424701534744,0.4247015347271648,True
+gate,TPP00414|Local,index_farmer,0.412578191004,0.41257819098882065,True
+gate,TPP00414|ICGV 16013,index_profile,0.438488231052,0.4384882310112252,True
+gate,TPP00414|ICGV 16013,index_farmer,0.412231424968,0.41223142500912346,True
+gate,TPP00414|ICGV 16673,index_profile,0.427233393739,0.4272333935274946,True
+gate,TPP00414|ICGV 16673,index_farmer,0.41121377088,0.4112137706579942,True
+gate,TPP00414|ICGV-SM 15607,index_profile,0.441584311673,0.4415843115682296,True
+gate,TPP00414|ICGV-SM 15607,index_farmer,0.410134870068,0.4101348700014895,True
+gate,TPP00414|ICGIL 17123,index_profile,0.428404886003,0.42840488596801435,True
+gate,TPP00414|ICGIL 17123,index_farmer,0.408598773426,0.40859877344993745,True
+gate,TPP00414|ICGV-SM 16616,index_profile,0.398391803121,0.39839180314363587,True
+gate,TPP00414|ICGV-SM 16616,index_farmer,0.403318522369,0.40331852247032046,True
+gate,TPP00414|ICGV 15074,index_profile,0.424161514928,0.4241615148613171,True
+gate,TPP00414|ICGV 15074,index_farmer,0.389496228993,0.38949622900962527,True
+gate,TPP00414|NALX-22-18,index_profile,0.4097995364,0.40979953641339945,True
+gate,TPP00414|NALX-22-18,index_farmer,0.37323783124,0.37323783120653714,True
+gate,TPP00414|ICGV-SM 05657,index_profile,0.446868399076,0.4468683994990598,True
+gate,TPP00414|ICGV-SM 05657,index_farmer,0.348168223642,0.34816822398590885,True
+gate,TPP00420|ICGV-SM 0371,index_profile,0.542112590238,0.5421125907877279,True
+gate,TPP00420|ICGV-SM 0371,index_farmer,0.546455849865,0.546455850521464,True
+gate,TPP00420|ICGV-SM 16612,index_profile,0.528296691181,0.5282966912404254,True
+gate,TPP00420|ICGV-SM 16612,index_farmer,0.541490011232,0.5414900113613607,True
+gate,TPP00420|NALX-40-18,index_profile,0.540780227295,0.5407802271793639,True
+gate,TPP00420|NALX-40-18,index_farmer,0.539018746458,0.5390187463376184,True
+gate,TPP00420|Narinut 2015,index_profile,0.542799910307,0.5427999103008587,True
+gate,TPP00420|Narinut 2015,index_farmer,0.538125618899,0.5381256190373949,True
+gate,TPP00420|ICGV-SM 16600,index_profile,0.544383711682,0.5443837116900998,True
+gate,TPP00420|ICGV-SM 16600,index_farmer,0.536419308518,0.5364193085832535,True
+gate,TPP00420|ICGV-SM 06525,index_profile,0.549500167793,0.5495001677852083,True
+gate,TPP00420|ICGV-SM 06525,index_farmer,0.534221731499,0.5342217316002138,True
+gate,TPP00420|Naliendele 2016,index_profile,0.528317153729,0.5283171536533792,True
+gate,TPP00420|Naliendele 2016,index_farmer,0.53308121596,0.5330812159036836,True
+gate,TPP00420|ICGIL 17120,index_profile,0.543895798032,0.5438957979484341,True
+gate,TPP00420|ICGIL 17120,index_farmer,0.526389422899,0.5263894229321459,True
+gate,TPP00420|ICGV-SM 16637,index_profile,0.517680227033,0.5176802271218734,True
+gate,TPP00420|ICGV-SM 16637,index_farmer,0.526218928023,0.5262189281311057,True
+gate,TPP00420|ICGV-SM 02724,index_profile,0.528741202682,0.5287412025539177,True
+gate,TPP00420|ICGV-SM 02724,index_farmer,0.524759966819,0.5247599667003435,True
+gate,TPP00420|ICGV-SM 16558,index_profile,0.555525207923,0.5555252075943273,True
+gate,TPP00420|ICGV-SM 16558,index_farmer,0.521908933221,0.5219089331106748,True
+gate,TPP00420|ICGV-SM 16579,index_profile,0.539222924509,0.5392229244342434,True
+gate,TPP00420|ICGV-SM 16579,index_farmer,0.515034044447,0.5150340443362897,True
+gate,TPP00420|Mangaka 2009,index_profile,0.530680711428,0.5306807113908578,True
+gate,TPP00420|Mangaka 2009,index_farmer,0.511338803253,0.5113388032282372,True
+gate,TPP00420|ICGV-SM 17533,index_profile,0.522481184077,0.5224811839979134,True
+gate,TPP00420|ICGV-SM 17533,index_farmer,0.504148623848,0.5041486238960212,True
+gate,TPP00420|ICGV-SM 16587,index_profile,0.512950319398,0.5129503194262144,True
+gate,TPP00420|ICGV-SM 16587,index_farmer,0.503394729763,0.5033947298388761,True
+gate,TPP00420|Mnanje 2009,index_profile,0.5,0.5,True
+gate,TPP00420|Mnanje 2009,index_farmer,0.5,0.5,True
+gate,TPP00420|ICGV-SM 16584,index_profile,0.53236363913,0.5323636390851835,True
+gate,TPP00420|ICGV-SM 16584,index_farmer,0.499835009692,0.4998350096632281,True
+gate,TPP00420|ICGIL 17105,index_profile,0.530505746297,0.5305057463043398,True
+gate,TPP00420|ICGIL 17105,index_farmer,0.49975905798,0.4997590579393262,True
+gate,TPP00420|TARIKA 1,index_profile,0.522850193149,0.5228501931788618,True
+gate,TPP00420|TARIKA 1,index_farmer,0.495656334137,0.49565633413331767,True
+gate,TPP00420|ICGV-SM 15621,index_profile,0.522250501111,0.5222505011423398,True
+gate,TPP00420|ICGV-SM 15621,index_farmer,0.493870024355,0.49387002456782225,True
+gate,TPP00420|TARIKA 2,index_profile,0.505388855653,0.5053888556831125,True
+gate,TPP00420|TARIKA 2,index_farmer,0.493162084674,0.4931620846852976,True
+gate,TPP00420|ICGV-SM 16617,index_profile,0.508012132222,0.5080121324609767,True
+gate,TPP00420|ICGV-SM 16617,index_farmer,0.486990274402,0.4869902746753068,True
+gate,TPP00420|Naliendele 2009,index_profile,0.490003980063,0.4900039803410226,True
+gate,TPP00420|Naliendele 2009,index_farmer,0.486494823119,0.48649482327386234,True
+gate,TPP00420|ICGV-SM 16580,index_profile,0.527232250754,0.5272322506393408,True
+gate,TPP00420|ICGV-SM 16580,index_farmer,0.478100928321,0.47810092833152956,True
+gate,TPP00420|ICGV-SM 16618,index_profile,0.513326114073,0.5133261140152701,True
+gate,TPP00420|ICGV-SM 16618,index_farmer,0.473390465965,0.4733904659169833,True
+gate,TPP00420|ICGIL 17113,index_profile,0.483237991783,0.48323799175450677,True
+gate,TPP00420|ICGIL 17113,index_farmer,0.471328970703,0.4713289706272409,True
+gate,TPP00420|ICGV-SM 03707,index_profile,0.479043721677,0.47904372156201236,True
+gate,TPP00420|ICGV-SM 03707,index_farmer,0.470582174397,0.4705821743063035,True
+gate,TPP00420|Nachi 2015,index_profile,0.482213958063,0.4822139579240368,True
+gate,TPP00420|Nachi 2015,index_farmer,0.468449170207,0.4684491700576547,True
+gate,TPP00420|Tanzanut 2016,index_profile,0.494531195375,0.494531195329429,True
+gate,TPP00420|Tanzanut 2016,index_farmer,0.468129805103,0.468129805065539,True
+gate,TPP00420|ICGV-SM 16645,index_profile,0.492799708502,0.49279970845231336,True
+gate,TPP00420|ICGV-SM 16645,index_farmer,0.459720463222,0.4597204631381552,True
+gate,TPP00420|ICGV-SM 10014,index_profile,0.490908955861,0.49090895586514843,True
+gate,TPP00420|ICGV-SM 10014,index_farmer,0.459529106065,0.4595291060405908,True
+gate,TPP00420|ICGV-SM 05534,index_profile,0.485341354787,0.48534135477903445,True
+gate,TPP00420|ICGV-SM 05534,index_farmer,0.458075891316,0.45807589130416104,True
+gate,TPP00420|ICGV-SM 16630,index_profile,0.48497690212,0.48497690205391,True
+gate,TPP00420|ICGV-SM 16630,index_farmer,0.458071148924,0.4580711488214876,True
+gate,TPP00420|ICGV-SM 16571,index_profile,0.528290776245,0.5282907767002261,True
+gate,TPP00420|ICGV-SM 16571,index_farmer,0.45129798538,0.45129798588641173,True
+gate,TPP00420|ICGV-SM 16514,index_profile,0.498319897699,0.49831989771232227,True
+gate,TPP00420|ICGV-SM 16514,index_farmer,0.445688199236,0.4456881991923677,True
+gate,TPP00420|ICGV-SM 16636,index_profile,0.465841387214,0.46584138708416056,True
+gate,TPP00420|ICGV-SM 16636,index_farmer,0.444367989114,0.44436798907031794,True
+gate,TPP00420|ICGV-SM 06629,index_profile,0.4543980828,0.4543980835520166,True
+gate,TPP00420|ICGV-SM 06629,index_farmer,0.443348416837,0.44334841785420354,True
+gate,TPP00420|ICGV-SM 16528,index_profile,0.482667592207,0.48266759225175604,True
+gate,TPP00420|ICGV-SM 16528,index_farmer,0.443198732044,0.44319873200019483,True
+gate,TPP00420|ICGV-SM 16524,index_profile,0.486339942306,0.4863399422310617,True
+gate,TPP00420|ICGV-SM 16524,index_farmer,0.437020052194,0.43702005209685424,True
+gate,TPP00420|ICGV-SM 16629,index_profile,0.474882062176,0.4748820619985185,True
+gate,TPP00420|ICGV-SM 16629,index_farmer,0.43273944383,0.43273944361271927,True
+gate,TPP00420|ICGV-SM 16634,index_profile,0.452482790734,0.45248279075362774,True
+gate,TPP00420|ICGV-SM 16634,index_farmer,0.431880390083,0.43188039019695096,True
+gate,TPP00420|ICGV-SM 16646,index_profile,0.499394621468,0.4993946219180895,True
+gate,TPP00420|ICGV-SM 16646,index_farmer,0.429441134386,0.42944113492214386,True
+gate,TPP00420|ICGV 171050,index_profile,0.447304222356,0.4473042224123664,True
+gate,TPP00420|ICGV 171050,index_farmer,0.427116806457,0.42711680668022184,True
+gate,TPP00420|ICGV 16017,index_profile,0.441883170366,0.44188317036139935,True
+gate,TPP00420|ICGV 16017,index_farmer,0.426984355878,0.4269843560034859,True
+gate,TPP00420|ICGV-SM 16613,index_profile,0.459342212255,0.4593422122314791,True
+gate,TPP00420|ICGV-SM 16613,index_farmer,0.426462986335,0.4264629862869288,True
+gate,TPP00420|ICGV-SM 16602,index_profile,0.472267050065,0.47226705015047854,True
+gate,TPP00420|ICGV-SM 16602,index_farmer,0.419969574653,0.41996957473106833,True
+gate,TPP00420|ICGIL 14466,index_profile,0.455523324722,0.4555233247024539,True
+gate,TPP00420|ICGIL 14466,index_farmer,0.41870586968,0.4187058696748785,True
+gate,TPP00420|Local,index_profile,0.424701534744,0.4247015347271648,True
+gate,TPP00420|Local,index_farmer,0.412578191004,0.41257819098882065,True
+gate,TPP00420|ICGV 16013,index_profile,0.438488231052,0.4384882310112252,True
+gate,TPP00420|ICGV 16013,index_farmer,0.412231424968,0.41223142500912346,True
+gate,TPP00420|ICGV 16673,index_profile,0.427233393739,0.4272333935274946,True
+gate,TPP00420|ICGV 16673,index_farmer,0.41121377088,0.4112137706579942,True
+gate,TPP00420|ICGV-SM 15607,index_profile,0.441584311673,0.4415843115682296,True
+gate,TPP00420|ICGV-SM 15607,index_farmer,0.410134870068,0.4101348700014895,True
+gate,TPP00420|ICGIL 17123,index_profile,0.428404886003,0.42840488596801435,True
+gate,TPP00420|ICGIL 17123,index_farmer,0.408598773426,0.40859877344993745,True
+gate,TPP00420|ICGV-SM 16616,index_profile,0.398391803121,0.39839180314363587,True
+gate,TPP00420|ICGV-SM 16616,index_farmer,0.403318522369,0.40331852247032046,True
+gate,TPP00420|ICGV 15074,index_profile,0.424161514928,0.4241615148613171,True
+gate,TPP00420|ICGV 15074,index_farmer,0.389496228993,0.38949622900962527,True
+gate,TPP00420|NALX-22-18,index_profile,0.4097995364,0.40979953641339945,True
+gate,TPP00420|NALX-22-18,index_farmer,0.37323783124,0.37323783120653714,True
+gate,TPP00420|ICGV-SM 05657,index_profile,0.446868399076,0.4468683994990598,True
+gate,TPP00420|ICGV-SM 05657,index_farmer,0.348168223642,0.34816822398590885,True
+gate,all,verdict,168.0,168.0,True
+tree,all,terminal_nodes,1.0,1.0,True

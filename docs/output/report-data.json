@@ -32,7 +32,7 @@
     "Bioversity International",
     "Wageningen University"
   ],
-  "status": "Draft for review by the authors",
+  "status": null,
   "licence": "CC BY 4.0",
   "handle": null,
   "data_source": "https://github.com/AgrDataSci/tricot-analysis-workflows",
@@ -41,5 +41,14 @@
   "overview": [],
   "reporting_fields": [],
   "prms_candidates": [],
-  "figures": []
+  "figures": [
+    {
+      "file": "figures/fig-beat-the-check.png",
+      "data": "figure-data/fig-beat-the-check.csv"
+    },
+    {
+      "file": "figures/fig-what-drives-choice.png",
+      "data": "figure-data/fig-what-drives-choice.csv"
+    }
+  ]
 }
