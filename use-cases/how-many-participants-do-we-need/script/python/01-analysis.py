@@ -69,12 +69,13 @@ print(pd.DataFrame({"n": sub_sizes,
 # 5. Outputs --------------------------------------------------------------
 curve.to_csv(os.path.join("output", "design-curve.csv"), index=False)
 
+# Okabe-Ito blue and orange, colour-blind safe, as in the R workflow
 fig, ax = plt.subplots(figsize=(8, 5))
 ax.fill_between(curve["n"], curve["tau_lower"], curve["tau_upper"],
-                color="#1E4532", alpha=0.15, linewidth=0)
-ax.plot(curve["n"], curve["tau"], "o-", color="#1E4532", lw=2,
+                color="#0072B2", alpha=0.15, linewidth=0)
+ax.plot(curve["n"], curve["tau"], "o-", color="#0072B2", lw=2,
         label="Kendall tau with the true order")
-ax.plot(curve["n"], curve["p_winner"], "s-", color="#D9952B", lw=2,
+ax.plot(curve["n"], curve["p_winner"], "s-", color="#E69F00", lw=2,
         label="Chance of finding the best item")
 for v in (n_now, n_registered):
     ax.axvline(v, linestyle=":", color="grey")

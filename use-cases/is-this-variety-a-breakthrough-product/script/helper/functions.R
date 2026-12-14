@@ -23,7 +23,7 @@
 #   - Plots on one farm share the farm effect, so their ratio is free of it.
 #   - Yield ratios are stable on the log scale, with one residual variance for
 #     all varieties and trials. Eskridge and Mumm let the variance of the
-#     differences vary by variety. Tricot data seldom have enough direct pairs
+#     differences vary by variety. tricot data seldom have enough direct pairs
 #     with the check for that, so the model-based reliability cannot show that
 #     one variety is less stable than another. The direct win share can, when
 #     there are enough pairs.

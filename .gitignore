@@ -4,3 +4,8 @@
 .RData
 .Rproj.user/
 __pycache__/
+
+# Working paper, render files of maniva-reports
+docs/report.html
+docs/report-docx.md
+docs/output/*.zip

@@ -1,7 +1,7 @@
 <!-- badges: start -->
 [![Use cases](https://github.com/AgrDataSci/tricot-analysis-workflows/actions/workflows/use-cases.yml/badge.svg)](https://github.com/AgrDataSci/tricot-analysis-workflows/actions/workflows/use-cases.yml)
-[![ProjStatus](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![Lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![ProjStatus](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Lifecycle](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/LICENSE)
 <!-- badges: end -->
 
@@ -9,7 +9,7 @@
 
 # Analytical workflows for product testing with users in agriculture
 
-*AI-ready reasoning from rankings to decisions*
+*From rankings and measurements to breeding and product decisions*
 
 > Kauê de Sousa, Brayden Youngberg, Joost van Heerwaarden, Hugo Dorado-Betancourt, Jacob van Etten
 
@@ -34,7 +34,7 @@ Attach your trial data, or name a crop or trial from tricot-data. The assistant 
 
 ## About 1000FARMS
 
-1000FARMS is the Africa-wide on-farm trial network behind most of the data these workflows were built on. It runs decentralized on-farm testing with the tricot approach and ClimMob, with CGIAR centres and national agricultural research and extension systems (NARES), and it continues the development of [ClimMob](https://github.com/AgrDataSci/tricot-knowledge-base/blob/main/papers/quiros-2024-compag.md)). The team also refers to tricot trial data from before the project as 1000FARMS data, since it comes from the same network.
+1000FARMS is the Africa-wide on-farm trial network behind most of the data these workflows were built on. It runs decentralized on-farm testing with the tricot approach and ClimMob, with CGIAR centres and national agricultural research and extension systems (NARES), and it continues the development of [ClimMob](https://github.com/AgrDataSci/tricot-knowledge-base/blob/main/papers/quiros-2024-compag.md). The team also refers to tricot trial data from before the project as 1000FARMS data, since it comes from the same network.
 
 These workflows record how researchers at Bioversity International and Wageningen University analyse that data, so partners and AI assistants can reuse the reasoning, not just the code. The trial data are published in [tricot-data](https://github.com/AgrDataSci/tricot-data) and the evidence base in [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base).
 
@@ -68,6 +68,7 @@ Start from your scientific question, not from a method name.
 - `decisions/` holds the methodological decision records. Each states the default approach, the alternatives, and what the results cannot support.
 - `use-cases/` holds generic, question-first workflows with synthetic data and tests. Each use case is its own RStudio project and follows the layout of [template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis) (`data/`, `script/`, `output/`), plus `tests/`. New use cases start from `use-cases/_template/`.
 - `SKILL.md` lets AI assistants use these workflows without cloning the repository. It routes each question to a use case and decision record. `llms.txt` lists the core files.
+- `docs/` holds a short software paper and a working paper for CGSpace on the CGIAR Digital Transformation Accelerator. `CHANGELOG.md` records each release.
 - `archive/` holds the original project scripts from about ten years of work. They are kept for provenance and credit, are not maintained and are not a source of code to reuse. Use the use cases instead. AI assistants leave the archive alone unless the user asks for it.
 
 ## Running a use case
@@ -88,7 +89,7 @@ The R scripts are the source of truth. A use case with a `script/python/` folder
 Every use case carries one label.
 
 - **historical** means the code was used in a past analysis and has not been reviewed since.
-- **reviewed-not-executed** means the code and reasoning were reviewed but not run.
+- **reviewed-not-executed** means the code and reasoning were reviewed but not run. GitHub Actions still runs it, but a failure does not stop the other use cases from passing.
 - **tested-on-synthetic-data** means the workflow runs and passes its tests on synthetic data.
 - **validated-against-original-results** means the workflow reproduces the results of the original study.
 
@@ -98,7 +99,7 @@ These workflows document how our team has approached particular questions. They 
 
 ## Authors
 
-- Kauê de Sousa, Bioversity International and University of Inland Norway
+- Kauê de Sousa, Bioversity International
 - Brayden Youngberg, Bioversity International
 - Joost van Heerwaarden, Wageningen University
 - Hugo Dorado-Betancourt, Wageningen University

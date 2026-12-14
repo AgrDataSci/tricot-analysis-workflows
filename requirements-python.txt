@@ -1,5 +1,5 @@
-# Python ports of maniva, pinned to the commits the parity tests of every
-# use case passed with. Install in two steps, because pygosset asks for the
+# Python ports of maniva, pinned to the release tags the parity tests of
+# every use case passed with. Each release is archived on Zenodo. Install in two steps, because pygosset asks for the
 # newest pyPlackettLuce and pip refuses two different sources for one package.
 #
 #   pip install -r requirements-python.txt
@@ -10,11 +10,11 @@
 # (ClimMobTools 1.9.0). pyClimMobTools reads ClimMob projects. No use case
 # needs it, and it goes in without its rankings extra, as pyPlackettLuce is
 # pinned above.
-# To move to newer ports, change the commits here and in
+# To move to newer ports, change the tags here and in
 # requirements-pygosset.txt, and merge only when every parity test passes.
-pyplackettluce @ git+https://github.com/AgrDataSci/pyPlackettLuce@3c83d7a10f46494c3e4ec4c86953bde349f1325f
-pyclimatrends[parquet] @ git+https://github.com/AgrDataSci/pyclimatrends@023d12cae6105d39ff1dea2e3eebe7e25481ee27
-pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools@b089e5324fe8b14b1700a5d530fc203ec8c58e7d
+pyplackettluce @ git+https://github.com/AgrDataSci/pyPlackettLuce@v0.4.5.0
+pyclimatrends[parquet] @ git+https://github.com/AgrDataSci/pyclimatrends@v1.3.0.0
+pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools@v1.9.0.0
 matplotlib
 statsmodels
 pytest

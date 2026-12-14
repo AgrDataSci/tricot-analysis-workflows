@@ -31,7 +31,7 @@ test_that("a rater with only ties is dropped and the rest become grouped ranking
   expect_equal(gp$raters, c("r1", "r2"))
   expect_equal(length(gp$G), 2L)
   # r1 has five comparisons and r2 three
-  expect_equal(unname(table(attr(gp$G, "index"))), c(5L, 3L))
+  expect_equal(as.vector(table(attr(gp$G, "index"))), c(5L, 3L))
 })
 
 test_that("rankings with ties report the largest tie set", {

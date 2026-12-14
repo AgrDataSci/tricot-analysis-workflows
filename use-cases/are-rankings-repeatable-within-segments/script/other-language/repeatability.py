@@ -460,7 +460,7 @@ def build_segments(X, k, log=(), seed=1, stability_runs=50):
 
 # ----------------------------------------------------------- simulation ----
 def simulate_segments(n=1200, seed=2026, share=0.5, contrast=1.0):
-    """Tricot rankings of eight concepts from two segments with a known answer.
+    """tricot rankings of eight concepts from two segments with a known answer.
 
     Segment "market" prefers concepts C1 to C3 and segment "home" prefers C6
     to C8. Their preferences partly cancel in the pooled data, so the pooled

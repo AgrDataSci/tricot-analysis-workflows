@@ -1,19 +1,20 @@
 cff-version: 1.2.0
 message: "If you use these workflows, please cite them as below."
-title: "Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions"
+title: "Analytical workflows for product testing with users in agriculture. From rankings and measurements to breeding and product decisions"
 abstract: >-
   Tested R workflows for the main questions asked of tricot, on-farm ranking
   and consumer concept testing data, from Bioversity International and
   Wageningen University. Each use case starts from a scientific question,
   links to a decision record with the default method, its alternatives and
   what the results cannot support, and runs with synthetic data and tests.
-  The repository works as a Claude skill and is readable by people and other
-  AI tools.
+  R is the source of truth, and each use case but one carries a Python
+  translation checked against R reference outputs. The repository works as a
+  skill for AI assistants and is the analysis layer of maniva.
 type: software
 authors:
   - family-names: "de Sousa"
     given-names: "Kauê"
-    affiliation: "Bioversity International (CGIAR); University of Inland Norway"
+    affiliation: "Bioversity International (CGIAR)"
     orcid: "https://orcid.org/0000-0002-7571-7845"
   - family-names: "Youngberg"
     given-names: "Brayden"
@@ -26,6 +27,7 @@ authors:
   - family-names: "Dorado-Betancourt"
     given-names: "Hugo"
     affiliation: "Wageningen University"
+    orcid: "https://orcid.org/0000-0002-0103-7505"
   - family-names: "van Etten"
     given-names: "Jacob"
     affiliation: "Bioversity International (CGIAR)"
@@ -33,7 +35,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/AgrDataSci/tricot-analysis-workflows"
 version: "0.1.0"
-date-released: "2026-10-31"
+date-released: "2026-12-14"
 keywords:
   - tricot
   - 1000FARMS
@@ -42,3 +44,4 @@ keywords:
   - on-farm experimentation
   - reproducibility
   - AI-ready documentation
+  - maniva

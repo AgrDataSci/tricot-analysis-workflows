@@ -64,17 +64,18 @@ print(data.frame(n = sub_sizes,
 # 5. Outputs --------------------------------------------------------------
 utils::write.csv(curve, "output/design-curve.csv", row.names = FALSE)
 
+# Okabe-Ito blue and orange, colour-blind safe, for two series without a role
 grDevices::png("output/design-curve.png", width = 1600, height = 1000, res = 200)
 op = graphics::par(mar = c(4.5, 4.5, 1, 1))
 graphics::plot(curve$n, curve$tau, type = "n", ylim = c(0, 1),
                xlab = "Participants who answer", ylab = "Share or correlation")
 graphics::polygon(c(curve$n, rev(curve$n)), c(curve$tau_lower, rev(curve$tau_upper)),
-                  col = grDevices::adjustcolor("#1E4532", 0.15), border = NA)
-graphics::lines(curve$n, curve$tau, lwd = 2, col = "#1E4532", type = "b", pch = 19)
-graphics::lines(curve$n, curve$p_winner, lwd = 2, col = "#D9952B", type = "b", pch = 15)
+                  col = grDevices::adjustcolor("#0072B2", 0.15), border = NA)
+graphics::lines(curve$n, curve$tau, lwd = 2, col = "#0072B2", type = "b", pch = 19)
+graphics::lines(curve$n, curve$p_winner, lwd = 2, col = "#E69F00", type = "b", pch = 15)
 graphics::abline(v = c(n_now, n_registered), lty = 3, col = "grey40")
 graphics::legend("bottomright", bty = "n", lwd = 2, pch = c(19, 15),
-                 col = c("#1E4532", "#D9952B"),
+                 col = c("#0072B2", "#E69F00"),
                  legend = c("Kendall tau with the true order", "Chance of finding the best item"))
 graphics::par(op)
 grDevices::dev.off()

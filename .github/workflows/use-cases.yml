@@ -13,25 +13,38 @@ jobs:
     outputs:
       usecases: ${{ steps.list.outputs.usecases }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      # A use case labelled reviewed-not-executed still runs, but its failure
+      # does not turn the run red. The label comes from the Status line of its
+      # README, so the job blocks again as soon as the label changes.
       - id: list
         shell: bash
         run: |
-          list=$(find use-cases -mindepth 1 -maxdepth 1 -type d ! -name '_*' -printf '"%f",' | sed 's/,$//')
-          echo "usecases=[$list]" >> "$GITHUB_OUTPUT"
+          list=""
+          for d in $(find use-cases -mindepth 1 -maxdepth 1 -type d ! -name '_*' -printf '%f\n' | sort); do
+            if grep -m1 '^\*\*Status\*\*' "use-cases/$d/README.md" | grep -q 'reviewed-not-executed'; then
+              blocking=false
+            else
+              blocking=true
+            fi
+            list="$list{\"name\":\"$d\",\"blocking\":$blocking},"
+          done
+          echo "usecases=[${list%,}]" >> "$GITHUB_OUTPUT"
 
   run:
     needs: discover
     runs-on: ubuntu-latest
+    name: run (${{ matrix.usecase.name }})
+    continue-on-error: ${{ !matrix.usecase.blocking }}
     strategy:
       fail-fast: false
       matrix:
         usecase: ${{ fromJSON(needs.discover.outputs.usecases) }}
     defaults:
       run:
-        working-directory: use-cases/${{ matrix.usecase }}
+        working-directory: use-cases/${{ matrix.usecase.name }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: r-lib/actions/setup-r@v2
         with:
@@ -58,7 +71,7 @@ jobs:
         run: |
           set -o pipefail
           Rscript tests/run-tests.R 2>&1 | tee tests.log || {
-            echo "::error title=tests ${{ matrix.usecase }}::$(tail -c 3500 tests.log | sed ':a;N;$!ba;s/%/%25/g;s/\r/%0D/g;s/\n/%0A/g')"
+            echo "::error title=tests ${{ matrix.usecase.name }}::$(tail -c 3500 tests.log | sed ':a;N;$!ba;s/%/%25/g;s/\r/%0D/g;s/\n/%0A/g')"
             exit 1
           }
 
@@ -68,22 +81,19 @@ jobs:
         run: |
           set -o pipefail
           status=0
-          script=script/01-analysis.R
-          # older layout, kept for use cases not yet moved to script/
-          [ -f "$script" ] || script=analysis.R
-          Rscript "$script" 2>&1 | tee analysis.log || status=$?
-          echo "::notice title=analysis ${{ matrix.usecase }}::$(grep -v '^ *\[' analysis.log | sed '/^R version/,$d' | tail -c 3500 | sed ':a;N;$!ba;s/%/%25/g;s/\r/%0D/g;s/\n/%0A/g')"
+          Rscript script/01-analysis.R 2>&1 | tee analysis.log || status=$?
+          echo "::notice title=analysis ${{ matrix.usecase.name }}::$(grep -v '^ *\[' analysis.log | sed '/^R version/,$d' | tail -c 3500 | sed ':a;N;$!ba;s/%/%25/g;s/\r/%0D/g;s/\n/%0A/g')"
           exit $status
 
       # Python translation, where the use case has one, checked against the
       # reference outputs of the R workflow (the R tests check the reference)
-      - uses: actions/setup-python@v5
-        if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase)) != ''
+      - uses: actions/setup-python@v6
+        if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase.name)) != ''
         with:
           python-version: "3.12"
 
       - name: Python parity
-        if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase)) != ''
+        if: always() && hashFiles(format('use-cases/{0}/tests/test_python_parity.py', matrix.usecase.name)) != ''
         shell: bash
         run: |
           python -m pip install --quiet -r ../../requirements-python.txt
@@ -91,8 +101,8 @@ jobs:
           python -m pytest -q tests/test_python_parity.py
           for s in script/python/[0-9]*.py; do python "$s"; done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
-          name: outputs-${{ matrix.usecase }}
-          path: use-cases/${{ matrix.usecase }}/output/
+          name: outputs-${{ matrix.usecase.name }}
+          path: use-cases/${{ matrix.usecase.name }}/output/

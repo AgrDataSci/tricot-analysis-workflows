@@ -1,0 +1,57 @@
+# Working paper for CGSpace on Deliverable 4 of the CGIAR Digital Transformation Accelerator package
+# AI Phenotyping Recommender for Late-Stage Breeding (ABC 14, functional AI-powered breeding tools
+# for late-stage variety testing across data sources). It describes this repository and points to it.
+# Built with the maniva-reports standard and renderer (https://github.com/AgrDataSci/maniva-reports),
+# working paper type and cgiar-dta theme, as the environment-data paper. See README.md in this folder.
+type: working_paper
+cover_style: working_paper
+theme: cgiar-dta
+title: "Analytical workflows for late-stage variety testing"
+subtitle: "AI-ready reasoning from on-farm data to breeding decisions"
+kicker: "Working Paper"
+date: "December 2026"
+language: en
+content: content/report.md
+
+authors:          # CITATION.cff of this repository, in its order
+  - {name: "Kauê de Sousa", institution: "Bioversity International"}
+  - {name: "Brayden Youngberg", institution: "Bioversity International"}
+  - {name: "Joost van Heerwaarden", institution: "Wageningen University"}
+  - {name: "Hugo Dorado-Betancourt", institution: "Wageningen University"}
+  - {name: "Jacob van Etten", institution: "Bioversity International"}
+institutions:
+  - Bioversity International
+  - Wageningen University
+contacts:         # the back cover. The address maniva already publishes
+  - {name: "Kauê de Sousa", institution: "Bioversity International", email: "k.desousa@cgiar.org"}
+
+logos:            # ids of logos/registry.json in maniva-reports. Wageningen University has no logo in the registry
+  - cgiar
+  - alliance-bioversity-ciat
+
+highlights: []
+
+colophon:
+  title: "Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions"
+  citation: "de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions. Working Paper. CGIAR Accelerator for Digital Transformation."   # add the Zenodo concept DOI after the first release
+  handle: ""                # CGSpace handle, empty until issued
+  licence: "CC BY 4.0"
+  acknowledgements: "This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4, by the Gates Foundation through 1000FARMS (INV-031561), and by CGIAR Breeding for Tomorrow through the project Enabling Breakthrough Product Delivery through Regional Breeding Networks, funded by the Gates Foundation through CIMMYT (subgrant BRS_2026_499). We thank the Tanzania Agricultural Research Institute (TARI) and the farmers of the groundnut trials for publishing their data openly in tricot-data, and the co-authors of the studies whose scripts are kept in the archive of the repository."
+  ai_statement: ""
+  generated_by: "This paper was generated with artificial intelligence through maniva (de Sousa et al. 2026), an open commons for agricultural research, following the maniva-reports standard. maniva is developed under the CGIAR Digital Transformation Accelerator. An AI assistant read the files of the repository and drafted the text from them. Every count in the text comes from the files of the repository at the date of the paper. The pilot ran the Python translation of the use case with the pinned ports, checked against the R reference values."
+
+approved: false   # set to true once the authors approve the text
+
+cover_photo: null
+figure_widths:     # per cent of the text width, close to the saved width of each figure, so its text prints at 7 to 8 pt
+  fig-beat-the-check.png: 53
+  fig-what-drives-choice.png: 59
+page_break_before: []
+exclude_sections: []
+output_name: tricot-analysis-workflows-working-paper-2026
+analysis_level: python-checked   # the pilot ran the use case's Python translation with the pinned ports, see script/pilot-groundnut.py
+parity_check: output/tables/reference-check.csv   # 1,601 values of the groundnut outputs against the R reference of the use case
+
+data:
+  source: "https://github.com/AgrDataSci/tricot-analysis-workflows"
+  trial_ids: [b22faa486952, 6cb1e0412309, 7525d0c24f31, f9d88801f7fa, c3c46a31b5cb]
