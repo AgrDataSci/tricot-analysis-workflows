@@ -68,6 +68,7 @@ Start from your scientific question, not from a method name.
 - `decisions/` holds the methodological decision records. Each states the default approach, the alternatives, and what the results cannot support.
 - `use-cases/` holds generic, question-first workflows with synthetic data and tests. Each use case is its own RStudio project and follows the layout of [template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis) (`data/`, `script/`, `output/`), plus `tests/`. New use cases start from `use-cases/_template/`.
 - `SKILL.md` lets AI assistants use these workflows without cloning the repository. It routes each question to a use case and decision record. `llms.txt` lists the core files.
+- `docs/` holds a short software paper and a working paper for CGSpace on the CGIAR Digital Transformation Accelerator. `CHANGELOG.md` records each release.
 - `archive/` holds the original project scripts from about ten years of work. They are kept for provenance and credit, are not maintained and are not a source of code to reuse. Use the use cases instead. AI assistants leave the archive alone unless the user asks for it.
 
 ## Running a use case
