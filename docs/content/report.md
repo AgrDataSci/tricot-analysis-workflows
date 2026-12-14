@@ -1,4 +1,4 @@
-# Analytical workflows for product testing with users in agriculture
+# Analytical workflows for late-stage variety testing
 
 ## Key highlights
 
@@ -137,7 +137,7 @@ The four Python ports are released with this deliverable, each as a Python port 
 - de Sousa K, Brown D, Steinke J, van Etten J. 2023. gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. https://doi.org/10.1016/j.softx.2023.101402
 - de Sousa K, Laporte M-A, Abate L, Abdulmalik RO, Abidin E, et al. 2025. Global multi-crop agricultural trial data supported by citizen science. tricot-data. Zenodo. https://doi.org/10.5281/zenodo.17112491
 - de Sousa K, Laporte M-A, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J. 2026. maniva. An open commons for agricultural research. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24011051
-- de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions. Version 0.1.0. https://github.com/AgrDataSci/tricot-analysis-workflows
+- de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for product testing with users in agriculture. From rankings and measurements to breeding and product decisions. Version 0.1.0. https://github.com/AgrDataSci/tricot-analysis-workflows
 - Dorado-Betancourt H, van Eeuwijk F, van Etten J, Ramirez-Villegas J, de Sousa K, Daudi H, Ndegwa M, Mendes T, van Heerwaarden J. 2026. Estimating on-farm genotypic performance and variability using ranking data. Theoretical and Applied Genetics. https://doi.org/10.1007/s00122-026-05319-1
 - Turner HL, van Etten J, Firth D, Kosmidis I. 2020. Modelling rankings in R. The PlackettLuce package. Computational Statistics 35, 1027–1057. https://doi.org/10.1007/s00180-020-00959-3
 - van Etten J, Beza E, Calderer L, van Duijvendijk K, Fadda C, Fantahun B, Kidane YG, van de Gevel J, Gupta A, Mengistu DK, Kiambi D, Mathur PN, Mercado L, Mittra S, Mollel MJ, Rosas JC, Steinke J, Suchini JG, Zimmerer KS. 2019. First experiences with a novel farmer citizen science approach. Crowdsourcing participatory variety selection through on-farm triadic comparisons of technologies (tricot). Experimental Agriculture 55(S1), 275–296. https://doi.org/10.1017/S0014479716000739

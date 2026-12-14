@@ -53,7 +53,7 @@ output:
 
 # Suggested citation
 
-> de Sousa, K.; Youngberg, B.; van Heerwaarden, J.; Dorado-Betancourt, H.; van Etten, J. (2026) Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions. Version 0.1.0. Zenodo. <https://github.com/AgrDataSci/tricot-analysis-workflows>.
+> de Sousa, K.; Youngberg, B.; van Heerwaarden, J.; Dorado-Betancourt, H.; van Etten, J. (2026) Analytical workflows for product testing with users in agriculture. From rankings and measurements to breeding and product decisions. Version 0.1.0. Zenodo. <https://github.com/AgrDataSci/tricot-analysis-workflows>.
 
 The most recent version of the workflows and this paper is always available at the repository link above.
 

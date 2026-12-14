@@ -9,7 +9,7 @@
 
 # Analytical workflows for product testing with users in agriculture
 
-*AI-ready reasoning from rankings to decisions*
+*From rankings and measurements to breeding and product decisions*
 
 > Kauê de Sousa, Brayden Youngberg, Joost van Heerwaarden, Hugo Dorado-Betancourt, Jacob van Etten
 

@@ -6,8 +6,8 @@
 type: working_paper
 cover_style: working_paper
 theme: cgiar-dta
-title: "Analytical workflows for product testing with users in agriculture"
-subtitle: "AI-ready reasoning from rankings to decisions"
+title: "Analytical workflows for late-stage variety testing"
+subtitle: "AI-ready reasoning from on-farm data to breeding decisions"
 kicker: "Working Paper"
 date: "December 2026"
 language: en
@@ -32,8 +32,8 @@ logos:            # ids of logos/registry.json in maniva-reports. Wageningen Uni
 highlights: []
 
 colophon:
-  title: "Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions"
-  citation: "de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for product testing with users in agriculture. AI-ready reasoning from rankings to decisions. Working Paper. CGIAR Accelerator for Digital Transformation."   # add the Zenodo concept DOI after the first release
+  title: "Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions"
+  citation: "de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026. Analytical workflows for late-stage variety testing. AI-ready reasoning from on-farm data to breeding decisions. Working Paper. CGIAR Accelerator for Digital Transformation."   # add the Zenodo concept DOI after the first release
   handle: ""                # CGSpace handle, empty until issued
   licence: "CC BY 4.0"
   acknowledgements: "This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4, by the Gates Foundation through 1000FARMS (INV-031561), and by CGIAR Breeding for Tomorrow through the project Enabling Breakthrough Product Delivery through Regional Breeding Networks, funded by the Gates Foundation through CIMMYT (subgrant BRS_2026_499). We thank the Tanzania Agricultural Research Institute (TARI) and the farmers of the groundnut trials for publishing their data openly in tricot-data, and the co-authors of the studies whose scripts are kept in the archive of the repository."
