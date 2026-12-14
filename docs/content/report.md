@@ -60,7 +60,7 @@ A user pastes the link of maniva into Claude or ChatGPT, attaches the trial data
 
 1. **Route.** `SKILL.md` matches the question to a use case and a decision record.
 2. **Read.** The assistant reads the decision record and the use case before it proposes a method, and asks for missing metadata such as the observer, units or planting dates.
-3. **Run in R or Python.** The assistant checks once whether R is there. Otherwise it installs the Python ports pyPlackettLuce, pygosset and pyclimatrends (de Sousa 2026a, 2026b, 2026c) at the commits pinned in the repository, runs the parity test and then the Python translation. It reports the result as a Python translation of the R workflow, checked against R, with the port versions.
+3. **Run in R or Python.** The assistant checks once whether R is there. Otherwise it installs the Python ports pyPlackettLuce, pygosset and pyclimatrends (de Sousa 2026a, 2026b, 2026c) at the versions pinned in the repository, runs the parity test and then the Python translation. It reports the result as a Python translation of the R workflow, checked against R, with the port versions.
 4. **Report.** The answer gives the status label, the n behind each estimate, its uncertainty and what the results cannot support, and credits the team and the publications behind the method.
 
 R stays the source of truth. A change starts in R and its decision record, the R reference outputs are regenerated, and only then is the Python updated until its parity test passes. Python never carries a step that R lacks. GitHub Actions runs the R tests, the analysis and the parity tests of every use case at each change. pyClimMobTools (de Sousa 2026d) reads ClimMob projects directly, so an assistant can start from the trial platform itself. Each port mirrors its R package, PlackettLuce (Turner et al. 2020), gosset (de Sousa et al. 2023), climatrends and ClimMobTools, and is tested against values computed in R.
@@ -130,10 +130,10 @@ The four Python ports are released with this deliverable, each as a Python port 
 ## References
 
 - Daudi H, Bujiku AM, Oteng-Frimpong R, Mwololo J, Ojiewo CO, Rathore A, Das B, de Sousa K, Nabateregga M, van Etten J, Shimelis H. 2026. Analysis of genotype-by-environment interaction, farmers' preferences, and gender response in groundnut breeding in Tanzania using triadic comparison of technologies. Food and Energy Security. https://doi.org/10.1002/fes3.70228
-- de Sousa K. 2026a. pyPlackettLuce. Plackett-Luce models for rankings in Python. Version 0.4.5.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pyPlackettLuce
-- de Sousa K. 2026b. pygosset. Tools for data analysis in experimental agriculture in Python. Version 2.0.1.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pygosset
-- de Sousa K. 2026c. pyclimatrends. Climate variability indices for ecological and crop models in Python. Version 1.3.0.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pyclimatrends
-- de Sousa K. 2026d. pyClimMobTools. API client for the ClimMob platform in Python. Version 1.9.0.0. Zenodo. DOI to be added. https://github.com/AgrDataSci/pyClimMobTools
+- de Sousa K. 2026a. pyPlackettLuce. Plackett-Luce models for rankings in Python. Version 0.4.5.0. Zenodo. https://doi.org/10.5281/zenodo.25199531
+- de Sousa K. 2026b. pygosset. Tools for data analysis in experimental agriculture in Python. Version 2.0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25199923
+- de Sousa K. 2026c. pyclimatrends. Climate variability indices for ecological and crop models in Python. Version 1.3.0.0. Zenodo. https://doi.org/10.5281/zenodo.25200125
+- de Sousa K. 2026d. pyClimMobTools. API client for the ClimMob platform in Python. Version 1.9.0.0. Zenodo. https://doi.org/10.5281/zenodo.25200219
 - de Sousa K, Brown D, Steinke J, van Etten J. 2023. gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. https://doi.org/10.1016/j.softx.2023.101402
 - de Sousa K, Laporte M-A, Abate L, Abdulmalik RO, Abidin E, et al. 2025. Global multi-crop agricultural trial data supported by citizen science. tricot-data. Zenodo. https://doi.org/10.5281/zenodo.17112491
 - de Sousa K, Laporte M-A, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J. 2026. maniva. An open commons for agricultural research. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24011051

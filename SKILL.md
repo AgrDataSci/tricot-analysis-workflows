@@ -68,7 +68,7 @@ What the Python translations cannot reproduce exactly is listed in the section "
 Agents run Python by default. Most agents have no R, and the checked translation gives the R results.
 
 1. Check once whether R is already there, with `Rscript --version`. Run R only when it answers and the packages under "Packages" load, or when the user asks for R. Never install R or spend turns making it work.
-2. Otherwise run Python. Install the ports at the commits the parity tests passed with, in two steps.
+2. Otherwise run Python. Install the ports at the release tags the parity tests passed with, in two steps.
    ```sh
    pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
    pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
@@ -125,7 +125,7 @@ Follow `AGENTS.md`. In short:
 
 The workflows use PlackettLuce, gosset, climatrends, qvcalc, partykit, psychotools, cluster, VarSelLCM, FactoMineR and lme4. gosset and climatrends are installed from GitHub (`AgrDataSci/gosset`, `AgrDataSci/climatrends`). Function arguments change between versions, so check the version the user has and say which version the advice applies to.
 
-In Python, the ports pyPlackettLuce, pygosset, pyclimatrends and pyClimMobTools mirror PlackettLuce 0.4.5, gosset 2.0.1, climatrends 1.3.0 and ClimMobTools 1.9.0. They are experimental and installed from GitHub at the commits pinned in `requirements-python.txt` and `requirements-pygosset.txt`. Each lists its R counterparts in `docs/r-to-python.md` and its known differences in `docs/compatibility.md`.
+In Python, the ports pyPlackettLuce, pygosset, pyclimatrends and pyClimMobTools mirror PlackettLuce 0.4.5, gosset 2.0.1, climatrends 1.3.0 and ClimMobTools 1.9.0. They are experimental and installed from GitHub at the release tags pinned in `requirements-python.txt` and `requirements-pygosset.txt`. Each release is archived on Zenodo; cite them as pyPlackettLuce (doi:10.5281/zenodo.25199531), pygosset (doi:10.5281/zenodo.25199923), pyclimatrends (doi:10.5281/zenodo.25200125) and pyClimMobTools (doi:10.5281/zenodo.25200219), with the R package each one ports. Each lists its R counterparts in `docs/r-to-python.md` and its known differences in `docs/compatibility.md`.
 
 ## Credit
 
