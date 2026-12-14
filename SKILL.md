@@ -123,7 +123,7 @@ Follow `AGENTS.md`. In short:
 
 ## Packages
 
-The workflows use PlackettLuce, gosset, climatrends, qvcalc, partykit, cluster and lme4. gosset and climatrends are installed from GitHub (`AgrDataSci/gosset`, `AgrDataSci/climatrends`). Function arguments change between versions, so check the version the user has and say which version the advice applies to.
+The workflows use PlackettLuce, gosset, climatrends, qvcalc, partykit, psychotools, cluster, VarSelLCM, FactoMineR and lme4. gosset and climatrends are installed from GitHub (`AgrDataSci/gosset`, `AgrDataSci/climatrends`). Function arguments change between versions, so check the version the user has and say which version the advice applies to.
 
 In Python, the ports pyPlackettLuce, pygosset, pyclimatrends and pyClimMobTools mirror PlackettLuce 0.4.5, gosset 2.0.1, climatrends 1.3.0 and ClimMobTools 1.9.0. They are experimental and installed from GitHub at the commits pinned in `requirements-python.txt` and `requirements-pygosset.txt`. Each lists its R counterparts in `docs/r-to-python.md` and its known differences in `docs/compatibility.md`.
 

@@ -7,8 +7,9 @@ abstract: >-
   Wageningen University. Each use case starts from a scientific question,
   links to a decision record with the default method, its alternatives and
   what the results cannot support, and runs with synthetic data and tests.
-  The repository works as a Claude skill and is readable by people and other
-  AI tools.
+  R is the source of truth, and each use case but one carries a Python
+  translation checked against R reference outputs. The repository works as a
+  skill for AI assistants and is the analysis layer of maniva.
 type: software
 authors:
   - family-names: "de Sousa"
@@ -42,3 +43,4 @@ keywords:
   - on-farm experimentation
   - reproducibility
   - AI-ready documentation
+  - maniva

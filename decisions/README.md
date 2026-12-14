@@ -14,6 +14,8 @@ Select methods according to the scientific question, statistical defensibility a
 - [Socioeconomic heterogeneity](socioeconomic-heterogeneity.md)
 - [Genetic gain and station/farm comparisons](genetic-gain.md)
 - [Consumer and concept testing](consumer-concept-testing.md)
+- [Repeatability of rankings](repeatability.md)
+- [Breakthrough products](breakthrough-product.md)
 - [Data synthesis of heterogeneous trials](data-synthesis.md)
 - [Target product profiles](product-profile.md)
 - [Quality of measured yield and farmer rankings](data-quality.md)
