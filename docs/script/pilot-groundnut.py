@@ -31,8 +31,8 @@ for d in ("figures", "figure-data", "tables"):
     os.makedirs(os.path.join(docs_out, d), exist_ok=True)
 check = "Mnanje 2009"
 
-plt.rcParams.update({"font.size": 9, "axes.titlesize": 9, "axes.labelsize": 9,
-                     "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 8,
+plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8,
+                     "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
                      "axes.spines.top": False, "axes.spines.right": False,
                      "axes.titlelocation": "left", "legend.frameon": False,
                      "savefig.dpi": 400, "savefig.bbox": "tight"})
@@ -52,21 +52,22 @@ p.to_csv(os.path.join(docs_out, "figure-data", "fig-beat-the-check.csv"), index=
 sty = {"above": dict(color="#1b9e77", marker="o", mfc="#1b9e77", label="Preferred to the check"),
        "level": dict(color="#666666", marker="o", mfc="white", label="Not distinguishable"),
        "below": dict(color="#666666", marker="v", mfc="#666666", label="Less preferred")}
-fig, ax = plt.subplots(figsize=(3.5, 5.2))
+fig, ax = plt.subplots(figsize=(2.9, 4.3))
 for c, s in sty.items():
     q = p[p.call == c]
     ax.errorbar(q.reliability, q.index, xerr=[q.reliability - q.lo, q.hi - q.reliability],
-                fmt=s["marker"], color=s["color"], mfc=s["mfc"], mec=s["color"], ms=4, lw=0.8,
+                fmt=s["marker"], color=s["color"], mfc=s["mfc"], mec=s["color"], ms=3, lw=0.7,
                 capsize=0, label=s["label"])
-ax.axvline(0.5, color="#d95f02", ls="--", lw=1)
+ax.axvline(0.5, color="#d95f02", ls="--", lw=0.9)
 ax.text(0.51, 1.5, "Mnanje 2009\n(check)", color="#a84802", fontsize=7, va="center")
 ax.set_yticks(p.index)
 ax.set_yticklabels(p.genotype)
-ax.set_xlabel("Probability of being preferred to the check")
-ax.set_title("Two entries beat the commercial check")
-ax.set_xlim(0.1, 0.85)
+ax.set_xlabel("Probability of being preferred\nto the check")
+ax.set_title("Two entries beat the check")
+ax.set_xlim(0.2, 0.8)
+ax.set_xticks([0.2, 0.4, 0.5, 0.6, 0.8])
 ax.margins(y=0.02)
-ax.legend(loc="upper center", bbox_to_anchor=(0.35, -0.11), ncol=1, handletextpad=0.3)
+ax.legend(loc="upper center", bbox_to_anchor=(0.3, -0.16), ncol=1, handletextpad=0.3)
 fig.savefig(os.path.join(docs_out, "figures", "fig-beat-the-check.png"))
 plt.close(fig)
 
@@ -82,16 +83,17 @@ lab = {"grain_color": "Grain colour", "marketability": "Marketability", "grain_s
        "disease_resistance": "Disease resistance", "vigor": "Vigour", "germination": "Germination",
        "flowering": "Flowering"}
 k = kt.sort_values("kendall_tau").reset_index(drop=True)
-fig, ax = plt.subplots(figsize=(3.5, 3.6))
-ax.hlines(k.index, 0, k.kendall_tau, color="#9e9e9e", lw=1)
-ax.plot(k.kendall_tau, k.index, "o", color="#1b9e77", ms=4.5)
+fig, ax = plt.subplots(figsize=(2.9, 3.0))
+ax.hlines(k.index, 0, k.kendall_tau, color="#9e9e9e", lw=0.8)
+ax.plot(k.kendall_tau, k.index, "o", color="#1b9e77", ms=3.5)
 for i, r in k.iterrows():
-    ax.text(r.kendall_tau + 0.015, i, f"{r.kendall_tau:.2f}", va="center", fontsize=7)
+    ax.text(r.kendall_tau + 0.02, i, f"{r.kendall_tau:.2f}", va="center", fontsize=7)
 ax.set_yticks(k.index)
 ax.set_yticklabels([f"{lab[t]} ({n:,})".replace(",", " ") for t, n in zip(k.trait, k.n)])
 ax.set_xlabel("Kendall tau with overall preference")
 ax.set_title("Colour, market and size drive choice")
 ax.set_xlim(0, 0.8)
+ax.set_xticks([0, 0.2, 0.4, 0.6, 0.8])
 ax.margins(y=0.03)
 fig.savefig(os.path.join(docs_out, "figures", "fig-what-drives-choice.png"))
 plt.close(fig)

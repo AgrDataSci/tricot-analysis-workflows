@@ -47,7 +47,7 @@
     "R",
     "Python"
   ],
-  "notes": "Funding: CGIAR Digital Transformation Accelerator, package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4; Gates Foundation, 1000FARMS (INV-031561); CIMMYT, BRS grant (BRS_2026_499).",
+  "notes": "Funding: CGIAR Digital Transformation Accelerator, package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4; Gates Foundation, 1000FARMS (INV-031561); CGIAR Breeding for Tomorrow, project Enabling Breakthrough Product Delivery through Regional Breeding Networks, Gates Foundation through CIMMYT (subgrant BRS_2026_499).",
   "related_identifiers": [
     {
       "identifier": "https://github.com/AgrDataSci/tricot-analysis-workflows",
