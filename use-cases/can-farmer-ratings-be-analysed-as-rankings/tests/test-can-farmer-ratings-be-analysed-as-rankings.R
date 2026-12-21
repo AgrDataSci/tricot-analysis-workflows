@@ -82,18 +82,39 @@ test_that("the Plackett-Luce model recovers the order men used", {
   expect_equal(rel$reliability[rel$item == "Reference"], 0.5)
 })
 
-test_that("the tree splits on gender and not on location", {
-  tree = fit_rater_tree(gp$G, covariates)
-  sv = split_variables(tree)
-  expect_equal(sv, "gender")
+test_that("the group test finds the gender difference and not a location one", {
+  # few permutations keep the test fast; the floor of P is 1 / 20
+  g = rater_group_test(gp$G, covariates$gender, nperm = 19, seed = 3)
+  l = rater_group_test(gp$G, covariates$location, nperm = 19, seed = 3)
+  expect_equal(g$p_permutation, 1 / 20)
+  expect_gt(l$p_permutation, 0.1)
+  expect_equal(g$df, l$df)
+  expect_equal(g$df, 39)
+})
+
+test_that("on the families the tree splits on gender and not on location", {
+  fam = aggregate_items(ratings, sim$families)
+  gpf = grouped_from_pairs(paired_comparisons(fam))
+  cv = raters[match(gpf$raters, raters$rater), c("gender", "location")]
+  cv[] = lapply(cv, factor)
+  rownames(cv) = NULL
+  tree = fit_rater_tree(gpf$G, cv)
+  expect_equal(unname(split_variables(tree)), "gender")
   node = as.integer(predict(tree, type = "node"))
   w = worth_by_node(tree, ref = "Reference")
+  family_truth = function(truth) tapply(truth[names(sim$families)], sim$families, mean)
   for (k in unique(node)) {
-    g = names(which.max(table(covariates$gender[node == k])))
-    truth = if (g == "woman") sim$truth$women else sim$truth$men
-    wk = w[[paste0("node_", k)]]
-    expect_gt(stats::cor(wk, truth[w$item]), 0.7)
+    g = names(which.max(table(cv$gender[node == k])))
+    truth = family_truth(if (g == "woman") sim$truth$women else sim$truth$men)
+    expect_gt(stats::cor(w[[paste0("node_", k)]], truth[w$item]), 0.7)
   }
+})
+
+test_that("worth by node works for a tree without a split", {
+  tree = fit_rater_tree(gp$G, covariates)
+  w = worth_by_node(tree, ref = "Reference")
+  expect_equal(ncol(w), 1 + length(partykit::nodeids(tree, terminal = TRUE)))
+  expect_equal(nrow(w), 40L)
 })
 
 test_that("aggregation to families keeps a usable model", {

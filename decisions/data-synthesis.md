@@ -24,7 +24,7 @@ Scores that farmers give to plots on a short scale (overall appreciation from 1 
 - Do not keep ties as tied rankings on a coarse scale. Tie sets on a five-point scale with dozens of plots are far above the order of four that PlackettLuce handles.
 - Treat each farmer by replicate as a rater.
 - When the item set is too large for the model, aggregate items to groups by the mean score per farmer (lines to NAM families in the paper) and state that the within-group order is lost.
-- Then proceed as with any rankings, Plackett-Luce worth, reliability against a reference, a tree on rater covariates (gender, location) and item covariates from station data (pladmm, see `decisions/trait-associations.md`).
+- Then proceed as with any rankings, Plackett-Luce worth, reliability against a reference, a direct test of rater groups set in advance (gender, location) with permutations among raters, a tree on rater covariates fitted on aggregated items when the raters are not many times the items, and item covariates from station data (pladmm, see `decisions/trait-associations.md`).
 
 ## Alternatives
 
