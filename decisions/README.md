@@ -19,6 +19,7 @@ Select methods according to the scientific question, statistical defensibility a
 - [Data synthesis of heterogeneous trials](data-synthesis.md)
 - [Target product profiles](product-profile.md)
 - [Quality of measured yield and farmer rankings](data-quality.md)
+- [G x E among the leading varieties](gxe-among-leaders.md)
 
 ## Source pointers
 

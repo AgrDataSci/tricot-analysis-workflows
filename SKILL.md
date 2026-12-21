@@ -30,6 +30,7 @@ Start from the user's question, not from a method name.
 | Which traits drive overall preference? | `use-cases/which-traits-drive-preference/` | `decisions/trait-associations.md` |
 | Do different groups of users prefer different varieties? | `use-cases/do-user-groups-prefer-different-varieties/` | `decisions/socioeconomic-heterogeneity.md` |
 | How do climate and environment shape performance? | `use-cases/how-does-climate-shape-performance/` | `decisions/climate-environment.md` |
+| Do the leading varieties change places between environments (seasons, sites, climate clusters)? Is there G x E among the first two or three, not only among all varieties? | `use-cases/do-the-leading-varieties-change-across-environments/` (draft, tested on synthetic data, example on public okra trials) | `decisions/gxe-among-leaders.md` |
 | Do on-farm and on-station results agree? | `use-cases/do-on-farm-and-on-station-results-agree/` | `decisions/genetic-gain.md` |
 | Which measured traits (lab or station) explain preference? | `use-cases/which-measured-traits-explain-preference/` | `decisions/trait-associations.md`, `decisions/genetic-gain.md` |
 | Are rankings repeatable? Is repeatability higher within market segments or envirotypes? How many participants until the ranking is stable? | `use-cases/are-rankings-repeatable-within-segments/` (draft, tested on synthetic data) | `decisions/repeatability.md` |
@@ -62,6 +63,7 @@ To read a ClimMob project in Python, use [pyClimMobTools](https://github.com/Agr
 
 What the Python translations cannot reproduce exactly is listed in the section "In Python" of each use-case README. In short
 - `do-user-groups-prefer-different-varieties`, the default clustering (VarSelLCM) is R only. Run it in R, or report that it was not run.
+- `do-the-leading-varieties-change-across-environments`, the tree tested on the top set needs `parm` of `pltree()`, which pyPlackettLuce 0.4.5.0 ignores. Python raises an error for it. Run it in R, or report that it was not run.
 - `do-on-farm-and-on-station-results-agree` and `which-measured-traits-explain-preference`, the mixed models are fitted by `script/python/lmm.py`, a REML fit of the lme4 model, which agrees with lme4 to about 1e-4.
 - `are-rankings-repeatable-within-segments`, k-means runs a different algorithm in Python. The partitions agree on the test data, the stability statistic differs within sampling error.
 
