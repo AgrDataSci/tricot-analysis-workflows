@@ -101,12 +101,10 @@ def test_trees(setup):
     al, P = setup["al"], setup["P"]
     ids = list(pd.unique(al["id"]))
     cov = P.set_index("id").loc[ids, ["rainfall", "farm_size"]].reset_index(drop=True)
-    # the port ignores parm, so only the tree over all varieties is translated
-    with pytest.raises(NotImplementedError):
-        top_set_tree(al["rankings"], al["id"], cov, top=setup["sets"]["first 2"], ref="Check")
-    got = top_set_tree(al["rankings"], al["id"], cov, ref="Check")["summary"]
+    got = pd.concat([
+        top_set_tree(al["rankings"], al["id"], cov, top=setup["sets"]["first 2"], ref="Check")["summary"],
+        top_set_tree(al["rankings"], al["id"], cov, ref="Check")["summary"]], ignore_index=True)
     exp = ref("trees.csv")
-    exp = exp[exp["tests_on"] == "all varieties"].reset_index(drop=True)
     for c in ["tests_on", "first_split", "lowest_p_variable"]:
         assert list(got[c]) == list(exp[c])
     assert list(got["terminal_nodes"]) == list(exp["terminal_nodes"])

@@ -1,6 +1,6 @@
 # Do the leading varieties change across environments?
 
-**Status** tested-on-synthetic-data. The Python translation in `script/python/` matches R on the same data, except the tree tested on the top set, which is R only. The okra example runs in R on public trials of tricot-data.
+**Status** tested-on-synthetic-data. The Python translation in `script/python/` matches R on the same data, the tree tested on the top set included (pyPlackettLuce 0.4.5.1 or later). The okra example runs in R on public trials of tricot-data.
 **Decision record** [G x E among the leading varieties](../../decisions/gxe-among-leaders.md), with [climate and environment](../../decisions/climate-environment.md) and [ranking](../../decisions/ranking.md)
 **Derived from** the analysis of the amaranth and okra tricot trials of the World Vegetable Center in AgrDataSci/opportunity-crops-environment (scripts 09 and 13, private until the paper is out), after a question by Jacob van Etten on G x E among the first two or three genotypes
 
@@ -105,10 +105,10 @@ python3 -m pytest tests/test_python_parity.py
 ```
 
 - `script/python/functions.py` and `script/python/01-analysis.py` mirror the R functions and workflow. The Python workflow reads `data/example-*.csv`, which `tests/make-reference.R` writes, because NumPy cannot reproduce R's random numbers.
-- `tests/test_python_parity.py` checks that Python gives the same candidates, top sets and leaders, deviances, degrees of freedom, chi-squared and permutation P-values, order of the leaders, tree over all varieties and power as R, to 1e-6.
+- `tests/test_python_parity.py` checks that Python gives the same candidates, top sets and leaders, deviances, degrees of freedom, chi-squared and permutation P-values, order of the leaders, both trees and power as R, to 1e-6.
 - Permutations and simulations take NumPy draws by default, so permutation P-values and power differ from R within sampling error. The functions accept `perms` and `simulated`, and the parity test passes them the ones R drew.
-- The tree tested on the top set is R only. pyPlackettLuce 0.4.5.0 accepts `parm` in `pltree()` and ignores it, so the tree would silently be the tree over all varieties. `top_set_tree()` raises an error when given a top set. Run it in R, or report that it was not run.
-- The okra example has no Python script. The functions it calls are all translated except the tree, which it does not use.
+- The tree tested on the top set needs pyPlackettLuce 0.4.5.1 or later. Earlier releases accepted `parm` in `pltree()` and ignored it, so the tree was silently the tree over all varieties.
+- The okra example has no Python script. The functions it calls are all translated.
 - A change goes into R first. Then run `Rscript tests/make-reference.R`, commit the reference files, and update the Python until the parity test passes.
 
 ## References

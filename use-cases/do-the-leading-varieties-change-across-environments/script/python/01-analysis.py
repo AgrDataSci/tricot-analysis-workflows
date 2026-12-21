@@ -7,12 +7,6 @@
 # Report results from this file as "Python translation of the R workflow,
 # checked against R reference outputs".
 #
-# One step is R only. The tree whose instability tests use the top set
-# (step 7) needs the argument parm of pltree(), which pyPlackettLuce
-# v0.4.5.0 accepts but ignores. This script fits the tree over all
-# varieties and reports that the top-set tree was not run. Never present
-# the tree over all varieties as the top-set tree.
-#
 # Permutations and simulations use NumPy draws, so permutation P-values and
 # power differ from R within sampling error.
 #
@@ -99,13 +93,15 @@ lbe["worth"].to_csv("output/leaders-by-environment.csv", index=False)
 lbe["pairs"].to_csv("output/leaders-pairwise.csv", index=False)
 
 # 7. Trees ------------------------------------------------------------------
-# The top-set tree is R only (see the header). The tree over all varieties
-# is fitted here.
+# The same covariates, with instability tests on the top set or on all
+# varieties. The reference is the check, outside the top set.
 ids = list(pd.unique(all_tr["id"]))
 cov = participants.set_index("id").loc[ids, ["rainfall", "farm_size"]].reset_index(drop=True)
-trees = top_set_tree(all_tr["rankings"], all_tr["id"], cov, ref="Check")["summary"]
+trees = pd.concat([
+    top_set_tree(all_tr["rankings"], all_tr["id"], cov, top=top2, ref="Check")["summary"],
+    top_set_tree(all_tr["rankings"], all_tr["id"], cov, ref="Check")["summary"]],
+    ignore_index=True)
 trees.to_csv("output/trees.csv", index=False)
-print("Top-set tree not run: it needs R (pyPlackettLuce ignores parm).")
 
 # 8. Power on the design of the data ---------------------------------------
 power = pd.concat([power_summary(power_top_set(ov["rankings"], env_ov, k_true=k, tau=0.5,

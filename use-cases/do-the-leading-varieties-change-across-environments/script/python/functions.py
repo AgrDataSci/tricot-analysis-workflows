@@ -14,14 +14,6 @@
 # Scientific intent, approach, assumptions, alternatives and limits are those
 # of script/helper/functions.R. Read them there.
 #
-# What is not translated
-#   top_set_tree() with a top set. pyPlackettLuce v0.4.5.0 accepts the
-#   argument parm of pltree() but does not use it: the instability tests
-#   still run on every parameter, so the tree would silently be the tree
-#   over all varieties. The function raises an error instead. Run the
-#   top-set tree in R. The tree over all varieties (top=None) is
-#   translated and checked.
-#
 # Permutations and simulations take NumPy draws by default, so permutation
 # p-values and power differ from R within sampling error. The functions
 # accept the permutations or simulated rankings to use (`perms`,
@@ -265,13 +257,8 @@ def leaders_by_environment(R, env, top):
 def top_set_tree(R, id, covariates, top=None, ref=None, alpha=0.05, minsize=50):
     """Plackett-Luce tree with instability tests on a set of varieties.
 
-    Only the tree over all varieties (top=None) is available in Python. The
-    port ignores parm, so a top set raises NotImplementedError.
+    Needs pyPlackettLuce 0.4.5.1 or later, the first release that uses parm.
     """
-    if top is not None:
-        raise NotImplementedError(
-            "pyPlackettLuce v0.4.5.0 ignores parm in pltree(), so the instability "
-            "tests would use every variety. Run top_set_tree() with a top set in R.")
     id = np.asarray(id, dtype=str)
     participants = list(pd.unique(id))
     pos = {p: i for i, p in enumerate(participants)}
@@ -280,6 +267,8 @@ def top_set_tree(R, id, covariates, top=None, ref=None, alpha=0.05, minsize=50):
     d.insert(0, "G", G)
     f = "G ~ " + " + ".join(covariates.columns)
     args = dict(data=d, alpha=alpha, minsize=minsize)
+    if top is not None:
+        args["parm"] = list(top)
     if ref is not None:
         args["ref"] = ref
     tree = pl.pltree(f, **args)

@@ -14,9 +14,9 @@ Changes made before this file existed are recorded in the [commit history](https
 
 - `can-farmer-ratings-be-analysed-as-rankings` failed in the use-case check since 0.1.0. The tree on the 40 lines did not split with 48 farmers, because its instability tests need many more farmers than items, and `worth_by_node()` broke on a tree without a split. Groups set in advance are now compared with `rater_group_test()`, a likelihood ratio with permutations among farmers, and the tree runs on the families. `worth_by_node()` handles a tree without a split.
 
-### Known limits
+### Changed
 
-- In the new use case the tree tested on the top set is R only. pyPlackettLuce 0.4.5.0 accepts the argument `parm` of `pltree()` and ignores it, so the Python translation raises an error for it rather than return the tree over all varieties.
+- pyPlackettLuce pinned to v0.4.5.1, which uses `parm` in `pltree()`. The Python translation of the new use case now fits the tree tested on the top set, checked against R. Every parity test passes with the new pin.
 
 ## 0.1.0 (14 December 2026)
 

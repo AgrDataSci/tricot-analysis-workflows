@@ -63,7 +63,6 @@ To read a ClimMob project in Python, use [pyClimMobTools](https://github.com/Agr
 
 What the Python translations cannot reproduce exactly is listed in the section "In Python" of each use-case README. In short
 - `do-user-groups-prefer-different-varieties`, the default clustering (VarSelLCM) is R only. Run it in R, or report that it was not run.
-- `do-the-leading-varieties-change-across-environments`, the tree tested on the top set needs `parm` of `pltree()`, which pyPlackettLuce 0.4.5.0 ignores. Python raises an error for it. Run it in R, or report that it was not run.
 - `do-on-farm-and-on-station-results-agree` and `which-measured-traits-explain-preference`, the mixed models are fitted by `script/python/lmm.py`, a REML fit of the lme4 model, which agrees with lme4 to about 1e-4.
 - `are-rankings-repeatable-within-segments`, k-means runs a different algorithm in Python. The partitions agree on the test data, the stability statistic differs within sampling error.
 
