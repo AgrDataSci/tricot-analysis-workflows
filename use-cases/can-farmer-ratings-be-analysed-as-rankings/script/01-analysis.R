@@ -65,7 +65,33 @@ covariates = raters[match(gp$raters, raters$rater), c("gender", "location")]
 covariates[] = lapply(covariates, factor)
 rownames(covariates) = NULL
 
-tree = fit_rater_tree(G, covariates, alpha = 0.01, minsize = 10)
+# groups set in advance are compared directly, with the P-value from
+# permutations of the labels among farmers, since each farmer gives many
+# pairs. This works with 48 farmers and 40 genotypes, where a tree on the
+# lines does not (see fit_rater_tree)
+group_tests = rbind(cbind(covariate = "gender", rater_group_test(G, covariates$gender)),
+                    cbind(covariate = "location", rater_group_test(G, covariates$location)))
+print(group_tests, digits = 3)
+
+# 6. When the item set is too large, aggregate to groups ------------------
+# the paper aggregated lines to NAM families. The within-family order is lost
+fam = aggregate_items(ratings, sim$families)
+Mf = paired_comparisons(fam)
+gpf = grouped_from_pairs(Mf)
+Gf = gpf$G
+mod_f = PlackettLuce(Gf)
+cat("Family pairs:", ncol(Mf),
+    "untied and scored:", round(mean(!is.na(Mf)), 3), "\n")
+print(round(sort(stats::coef(mod_f, ref = "Reference", log = TRUE), decreasing = TRUE), 2))
+
+# a tree finds which covariates split the farmers when the groups are not
+# set in advance. It is fitted on the families, 9 items for 48 farmers,
+# because its instability tests need many more farmers than items
+covariates_f = raters[match(gpf$raters, raters$rater), c("gender", "location")]
+covariates_f[] = lapply(covariates_f, factor)
+rownames(covariates_f) = NULL
+
+tree = fit_rater_tree(Gf, covariates_f, alpha = 0.01, minsize = 10)
 print(tree)
 cat("Split variables:", paste(split_variables(tree), collapse = ", "), "\n")
 
@@ -73,33 +99,25 @@ worth = worth_by_node(tree, ref = "Reference")
 print(worth, digits = 2)
 
 # how the nodes relate to the truth of the simulation. Worth per node against
-# the latent value each gender ordered by
+# the mean latent value of each family, by the order each gender used
+family_truth = function(truth) tapply(truth[names(sim$families)], sim$families, mean)
 node = as.integer(predict(tree, type = "node"))
 for (k in sort(unique(node))) {
-  g = names(which.max(table(covariates$gender[node == k])))
+  g = names(which.max(table(covariates_f$gender[node == k])))
   w = worth[[paste0("node_", k)]]
   names(w) = worth$item
-  truth = if (g == "woman") sim$truth$women else sim$truth$men
+  truth = family_truth(if (g == "woman") sim$truth$women else sim$truth$men)
   cat("node", k, "mostly", g, "farmers, correlation of worth with their truth:",
       round(stats::cor(w, truth[names(w)]), 2), "\n")
 }
-
-# 6. When the item set is too large, aggregate to groups ------------------
-# the paper aggregated lines to NAM families. The within-family order is lost
-fam = aggregate_items(ratings, sim$families)
-Mf = paired_comparisons(fam)
-Gf = grouped_from_pairs(Mf)$G
-mod_f = PlackettLuce(Gf)
-cat("Family pairs:", ncol(Mf),
-    "untied and scored:", round(mean(!is.na(Mf)), 3), "\n")
-print(round(sort(stats::coef(mod_f, ref = "Reference", log = TRUE), decreasing = TRUE), 2))
 
 # 7. Outputs --------------------------------------------------------------
 write.csv(info, "output/rating-information.csv", row.names = FALSE)
 write.csv(agree, "output/rater-agreement.csv", row.names = FALSE)
 write.csv(rel, "output/reliability.csv", row.names = FALSE)
+write.csv(group_tests, "output/rater-group-tests.csv", row.names = FALSE)
 write.csv(worth, "output/worth-by-node.csv", row.names = FALSE)
-write.csv(data.frame(rater = gp$raters, node = node, covariates),
+write.csv(data.frame(rater = gpf$raters, node = node, covariates_f),
           "output/raters-by-node.csv", row.names = FALSE)
 
 png("output/worth-by-node.png", width = 1600, height = 1800, res = 150)
@@ -108,7 +126,7 @@ o = order(worth[[nodes[1]]])
 op = par(mar = c(4, 7, 2, 1))
 plot(worth[[nodes[1]]][o], seq_len(nrow(worth)), xlim = range(unlist(worth[nodes])),
      yaxt = "n", ylab = "", xlab = "log worth against the reference", pch = 19,
-     main = "Worth per node of the farmer tree")
+     main = "Worth of families per node of the farmer tree")
 if (length(nodes) > 1) {
   for (k in 2:length(nodes)) points(worth[[nodes[k]]][o], seq_len(nrow(worth)), pch = k)
 }

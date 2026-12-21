@@ -30,6 +30,7 @@ Start from the user's question, not from a method name.
 | Which traits drive overall preference? | `use-cases/which-traits-drive-preference/` | `decisions/trait-associations.md` |
 | Do different groups of users prefer different varieties? | `use-cases/do-user-groups-prefer-different-varieties/` | `decisions/socioeconomic-heterogeneity.md` |
 | How do climate and environment shape performance? | `use-cases/how-does-climate-shape-performance/` | `decisions/climate-environment.md` |
+| Do the leading varieties change places between environments (seasons, sites, climate clusters)? Is there G x E among the first two or three, not only among all varieties? | `use-cases/do-the-leading-varieties-change-across-environments/` (draft, tested on synthetic data, example on public okra trials) | `decisions/gxe-among-leaders.md` |
 | Do on-farm and on-station results agree? | `use-cases/do-on-farm-and-on-station-results-agree/` | `decisions/genetic-gain.md` |
 | Which measured traits (lab or station) explain preference? | `use-cases/which-measured-traits-explain-preference/` | `decisions/trait-associations.md`, `decisions/genetic-gain.md` |
 | Are rankings repeatable? Is repeatability higher within market segments or envirotypes? How many participants until the ranking is stable? | `use-cases/are-rankings-repeatable-within-segments/` (draft, tested on synthetic data) | `decisions/repeatability.md` |

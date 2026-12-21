@@ -4,6 +4,20 @@ This file records every release and every correction. Corrections never replace 
 
 Changes made before this file existed are recorded in the [commit history](https://github.com/AgrDataSci/tricot-analysis-workflows/commits/main).
 
+## Unreleased
+
+### Added
+
+- Use case `do-the-leading-varieties-change-across-environments` and decision record `decisions/gxe-among-leaders.md`. It tests whether the first two, three or more varieties change places between environments, keeping every ranking and letting the other varieties vary in both models, with permutations among participants or within trials, the order of the leaders by environment, a tree tested on the top set, and a power simulation on the design of the data. Generalised from the analysis of the amaranth and okra trials of the World Vegetable Center. Synthetic data with three scenarios, R tests, a Python translation checked against R, and an example on the four public okra trials of tricot-data.
+
+### Fixed
+
+- `can-farmer-ratings-be-analysed-as-rankings` failed in the use-case check since 0.1.0. The tree on the 40 lines did not split with 48 farmers, because its instability tests need many more farmers than items, and `worth_by_node()` broke on a tree without a split. Groups set in advance are now compared with `rater_group_test()`, a likelihood ratio with permutations among farmers, and the tree runs on the families. `worth_by_node()` handles a tree without a split.
+
+### Changed
+
+- pyPlackettLuce pinned to v0.4.5.1, which uses `parm` in `pltree()`. The Python translation of the new use case now fits the tree tested on the top set, checked against R. Every parity test passes with the new pin.
+
 ## 0.1.0 (14 December 2026)
 
 First release, archived on Zenodo.

@@ -220,7 +220,76 @@ rankings_with_ties = function(ratings) {
 }
 
 
+#' Do groups of raters set in advance order the items differently?
+#'
+#' A likelihood ratio between one Plackett-Luce model per group and one
+#' model for all raters, with the P-value from permutations of the group
+#' labels among raters. Each rater contributes many paired comparisons, so
+#' the chi-squared P-value, which treats the comparisons as independent, is
+#' far too small. The permutation keeps each rater's comparisons together.
+#' Permutations are compared on the chi-squared P-value rather than on the
+#' deviance, since an item seen by one group only changes the degrees of
+#' freedom when labels are shuffled.
+#'
+#' Use it when the groups are fixed by the question (women and men, two
+#' locations). It does not need many more raters than items, unlike the
+#' instability tests of a tree.
+#'
+#' @param G grouped_rankings, one group per rater
+#' @param group vector, the group of each rater in the order of G
+#' @param nperm number of permutations
+#' @param seed random seed
+#' @return one-row data.frame with the deviance, degrees of freedom, the
+#'   chi-squared P-value (for reference only) and the permutation P-value
+rater_group_test = function(G, group, nperm = 199, seed = 1) {
+
+  group = as.character(group)
+  m0 = PlackettLuce::PlackettLuce(G)
+  ll0 = m0$loglik
+  n_items = length(stats::coef(m0))
+
+  stat = function(g) {
+    ll = 0
+    np = 0
+    for (k in unique(g)) {
+      Gk = G[g == k]
+      mk = PlackettLuce::PlackettLuce(Gk)
+      ll = ll + mk$loglik
+      np = np + length(stats::coef(mk)) - 1
+    }
+    c(deviance = 2 * (ll - ll0), df = np - (n_items - 1))
+  }
+  neglog_p = function(x) {
+    if (x[["df"]] < 1) return(0)
+    -stats::pchisq(x[["deviance"]], x[["df"]], lower.tail = FALSE, log.p = TRUE)
+  }
+
+  obs = stat(group)
+  set.seed(seed)
+  perm = vapply(seq_len(nperm), function(b) {
+    x = try(neglog_p(stat(sample(group))), silent = TRUE)
+    if (inherits(x, "try-error")) NA_real_ else x
+  }, numeric(1))
+
+  data.frame(deviance = obs[["deviance"]], df = obs[["df"]],
+             p_chisq_independent = exp(-neglog_p(obs)),
+             p_permutation = (sum(perm >= neglog_p(obs) - 1e-9, na.rm = TRUE) + 1) /
+               (sum(!is.na(perm)) + 1),
+             nperm = sum(!is.na(perm)))
+
+}
+
+
 #' Plackett-Luce tree on rater covariates
+#'
+#' The instability tests estimate a matrix with one row and column per item
+#' parameter from one contribution per rater. With about as many raters as
+#' items the matrix is close to singular and the tests are unreliable both
+#' ways. On the synthetic data, 48 farmers and 40 genotypes, a tree on the
+#' lines missed a large gender difference (P = 0.17), and with 96 farmers
+#' it found it but often split again on location, which has no effect.
+#' Fit the tree on aggregated items (families), or keep the number of
+#' raters many times the number of items.
 #'
 #' @param G grouped_rankings, one group per rater
 #' @param covariates data.frame, one row per rater in the order of G
@@ -256,7 +325,9 @@ split_variables = function(tree) {
 worth_by_node = function(tree, ref) {
 
   nodes = partykit::nodeids(tree, terminal = TRUE)
-  w = t(stats::coef(tree, ref = ref, log = TRUE))
+  # a tree without a split returns a vector, one with splits a matrix with
+  # one row per node
+  w = t(rbind(stats::coef(tree, ref = ref, log = TRUE)))
   colnames(w) = paste0("node_", nodes)
   data.frame(item = rownames(w), w, row.names = NULL)
 

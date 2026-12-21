@@ -1,0 +1,8 @@
+"case","rule","top_set","n_participants","n_rankings","deviance","df","p_chisq","p_permutation","nperm"
+"overall first 2","first 2","Variety 01, Variety 02",300,300,9.29989654313,2,0.00956209655006,0.1,9
+"overall first 3","first 3","Variety 01, Variety 02, Variety 03",300,300,10.6810668709,4,0.0303921620093,0.1,9
+"overall leaders","leaders of each environment","Variety 01, Variety 02",300,300,9.29989654313,2,0.00956209655006,0.1,9
+"overall all","all varieties","",300,300,32.4521437934,20,0.0387124065584,0.1,9
+"all traits first 2","first 2","Variety 01, Variety 02",300,900,15.6713259291,2,0.000395380105026,0.1,9
+"overall leaders, trials","leaders of each environment","Variety 01, Variety 05, Variety 02",300,300,10.6670265758,4,0.0305723833045,0.1,9
+"overall all, trials","all varieties","",300,300,19.2952547325,20,0.502715312296,0.4,9

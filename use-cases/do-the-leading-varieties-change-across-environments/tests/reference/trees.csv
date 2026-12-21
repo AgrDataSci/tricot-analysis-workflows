@@ -1,0 +1,3 @@
+"tests_on","n_participants","terminal_nodes","first_split","lowest_p_variable","lowest_p"
+"Variety 01, Variety 02",300,2,"rainfall","rainfall",0.00457771400538
+"all varieties",300,1,"none","rainfall",0.360395816981
